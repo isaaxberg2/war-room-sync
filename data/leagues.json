@@ -2646,7 +2646,7 @@
       {
        "espn_id": 3126486,
        "espn_proj": 10.07,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Deebo Samuel Sr.",
        "pos": "WR",
        "pts": 16.9,
@@ -4907,7 +4907,7 @@
       {
        "espn_id": 3126486,
        "espn_proj": 9.91,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Deebo Samuel Sr.",
        "pos": "WR",
        "pts": 16.9,
@@ -7341,7 +7341,7 @@
       {
        "espn_id": 3126486,
        "espn_proj": 9.91,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Deebo Samuel Sr.",
        "pos": "WR",
        "pts": 16.9,
@@ -8321,5 +8321,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T04:23:30+00:00"
+ "updated": "2026-11-30T05:43:56+00:00"
 }
