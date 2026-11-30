@@ -575,14 +575,14 @@
      "away_live": 111.3,
      "away_pts": 0.0,
      "home": 2,
-     "home_live": 112.9,
+     "home_live": 115.0,
      "home_pts": 0.0,
      "week": 12,
      "winner": "UNDECIDED"
     },
     {
      "away": 4,
-     "away_live": 87.5,
+     "away_live": 91.3,
      "away_pts": 0.0,
      "home": 3,
      "home_live": 107.8,
@@ -605,7 +605,7 @@
      "away_live": 165.4,
      "away_pts": 0.0,
      "home": 9,
-     "home_live": 129.1,
+     "home_live": 132.6,
      "home_pts": 0.0,
      "week": 12,
      "winner": "UNDECIDED"
@@ -1135,7 +1135,7 @@
        "injury": "ACTIVE",
        "name": "Ashton Jeanty",
        "pos": "RB",
-       "pts": 0.0,
+       "pts": 2.1,
        "slot": "RB",
        "team": "LV"
       },
@@ -1255,7 +1255,7 @@
        "injury": "ACTIVE",
        "name": "KC Concepcion",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 1.6,
        "slot": "BN",
        "team": "CLE"
       },
@@ -1671,7 +1671,7 @@
        "injury": "ACTIVE",
        "name": "Michael Mayer",
        "pos": "TE",
-       "pts": 0.0,
+       "pts": 3.8,
        "slot": "TE",
        "team": "LV"
       }
@@ -1927,7 +1927,7 @@
        "injury": "ACTIVE",
        "name": "Quinshon Judkins",
        "pos": "RB",
-       "pts": 0.0,
+       "pts": 0.6,
        "slot": "BN",
        "team": "CLE"
       },
@@ -2071,7 +2071,7 @@
        "name": "Bucky Irving",
        "pos": "RB",
        "pts": null,
-       "slot": "RB",
+       "slot": "BN",
        "team": "TB"
       },
       {
@@ -2283,7 +2283,7 @@
        "injury": "ACTIVE",
        "name": "Harold Fannin Jr.",
        "pos": "TE",
-       "pts": 0.0,
+       "pts": 3.5,
        "slot": "TE",
        "team": "CLE"
       },
@@ -3365,27 +3365,27 @@
      "away_live": 209.92,
      "away_pts": 0.0,
      "home": 10,
-     "home_live": 112.0,
+     "home_live": 114.1,
      "home_pts": 0.0,
      "week": 12,
      "winner": "UNDECIDED"
     },
     {
      "away": 2,
-     "away_live": 160.2,
+     "away_live": 162.98,
      "away_pts": 0.0,
      "home": 11,
-     "home_live": 101.1,
+     "home_live": 101.7,
      "home_pts": 0.0,
      "week": 12,
      "winner": "UNDECIDED"
     },
     {
      "away": 8,
-     "away_live": 96.74,
+     "away_live": 100.24,
      "away_pts": 0.0,
      "home": 4,
-     "home_live": 159.14,
+     "home_live": 160.44,
      "home_pts": 0.0,
      "week": 12,
      "winner": "UNDECIDED"
@@ -3772,7 +3772,7 @@
        "injury": "ACTIVE",
        "name": "KC Concepcion",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 1.6,
        "slot": "BN",
        "team": "CLE"
       },
@@ -4055,7 +4055,7 @@
        "injury": "ACTIVE",
        "name": "Deshaun Watson",
        "pos": "QB",
-       "pts": 0.0,
+       "pts": 2.78,
        "slot": "QB",
        "team": "CLE"
       }
@@ -4208,7 +4208,7 @@
        "injury": "ACTIVE",
        "name": "Dylan Sampson",
        "pos": "RB",
-       "pts": 0.0,
+       "pts": 1.1,
        "slot": "BN",
        "team": "CLE"
       },
@@ -4228,7 +4228,7 @@
        "injury": "ACTIVE",
        "name": "Jack Bech",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 1.3,
        "slot": "FLEX",
        "team": "LV"
       }
@@ -4504,7 +4504,7 @@
        "injury": "ACTIVE",
        "name": "Harold Fannin Jr.",
        "pos": "TE",
-       "pts": 0.0,
+       "pts": 3.5,
        "slot": "TE",
        "team": "CLE"
       },
@@ -4627,7 +4627,7 @@
        "injury": "ACTIVE",
        "name": "Ashton Jeanty",
        "pos": "RB",
-       "pts": 0.0,
+       "pts": 2.1,
        "slot": "RB",
        "team": "LV"
       },
@@ -4777,7 +4777,7 @@
        "injury": "ACTIVE",
        "name": "Fernando Mendoza",
        "pos": "QB",
-       "pts": 0.32,
+       "pts": 1.26,
        "slot": "BN",
        "team": "LV"
       }
@@ -4840,7 +4840,7 @@
        "injury": "ACTIVE",
        "name": "Quinshon Judkins",
        "pos": "RB",
-       "pts": 0.0,
+       "pts": 0.6,
        "slot": "FLEX",
        "team": "CLE"
       },
@@ -6122,10 +6122,10 @@
     },
     {
      "away": 4,
-     "away_live": 120.4,
+     "away_live": 123.18,
      "away_pts": 0.0,
      "home": 7,
-     "home_live": 121.02,
+     "home_live": 124.72,
      "home_pts": 0.0,
      "week": 12,
      "winner": "UNDECIDED"
@@ -6145,7 +6145,7 @@
      "away_live": 143.04,
      "away_pts": 0.0,
      "home": 9,
-     "home_live": 97.24,
+     "home_live": 101.34,
      "home_pts": 0.0,
      "week": 12,
      "winner": "UNDECIDED"
@@ -7181,7 +7181,7 @@
        "injury": "ACTIVE",
        "name": "Deshaun Watson",
        "pos": "QB",
-       "pts": 0.0,
+       "pts": 2.78,
        "slot": "QB",
        "team": "CLE"
       }
@@ -7590,7 +7590,7 @@
        "injury": "ACTIVE",
        "name": "Ashton Jeanty",
        "pos": "RB",
-       "pts": 0.0,
+       "pts": 2.1,
        "slot": "FLEX",
        "team": "LV"
       },
@@ -7680,7 +7680,7 @@
        "injury": "ACTIVE",
        "name": "KC Concepcion",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 1.6,
        "slot": "FLEX",
        "team": "CLE"
       },
@@ -7720,7 +7720,7 @@
        "injury": "ACTIVE",
        "name": "Dylan Sampson",
        "pos": "RB",
-       "pts": 0.0,
+       "pts": 1.1,
        "slot": "BN",
        "team": "CLE"
       },
@@ -7730,7 +7730,7 @@
        "injury": "ACTIVE",
        "name": "Fernando Mendoza",
        "pos": "QB",
-       "pts": 0.32,
+       "pts": 1.26,
        "slot": "BN",
        "team": "LV"
       },
@@ -7740,7 +7740,7 @@
        "injury": "ACTIVE",
        "name": "Jack Bech",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 1.3,
        "slot": "BN",
        "team": "LV"
       },
@@ -8056,7 +8056,7 @@
        "injury": "ACTIVE",
        "name": "Harold Fannin Jr.",
        "pos": "TE",
-       "pts": 0.0,
+       "pts": 3.5,
        "slot": "TE",
        "team": "CLE"
       },
@@ -8086,7 +8086,7 @@
        "injury": "ACTIVE",
        "name": "Quinshon Judkins",
        "pos": "RB",
-       "pts": 0.0,
+       "pts": 0.6,
        "slot": "RB",
        "team": "CLE"
       },
@@ -8321,5 +8321,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T01:25:07+00:00"
+ "updated": "2026-11-30T02:05:45+00:00"
 }
