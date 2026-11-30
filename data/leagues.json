@@ -1042,7 +1042,7 @@
        "injury": "ACTIVE",
        "name": "Tre Tucker",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "LV"
       },
@@ -1135,7 +1135,7 @@
        "injury": "ACTIVE",
        "name": "Ashton Jeanty",
        "pos": "RB",
-       "pts": null,
+       "pts": 0.0,
        "slot": "RB",
        "team": "LV"
       },
@@ -1255,7 +1255,7 @@
        "injury": "ACTIVE",
        "name": "KC Concepcion",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "CLE"
       },
@@ -1408,7 +1408,7 @@
        "injury": "OUT",
        "name": "Denzel Boston",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "FLEX",
        "team": "CLE"
       },
@@ -1511,7 +1511,7 @@
        "injury": "OUT",
        "name": "Brock Bowers",
        "pos": "TE",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "LV"
       },
@@ -1671,7 +1671,7 @@
        "injury": "ACTIVE",
        "name": "Michael Mayer",
        "pos": "TE",
-       "pts": null,
+       "pts": 0.0,
        "slot": "TE",
        "team": "LV"
       }
@@ -1927,7 +1927,7 @@
        "injury": "ACTIVE",
        "name": "Quinshon Judkins",
        "pos": "RB",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "CLE"
       },
@@ -2283,7 +2283,7 @@
        "injury": "ACTIVE",
        "name": "Harold Fannin Jr.",
        "pos": "TE",
-       "pts": null,
+       "pts": 0.0,
        "slot": "TE",
        "team": "CLE"
       },
@@ -2363,7 +2363,7 @@
        "injury": "ACTIVE",
        "name": "Andre Szmyt",
        "pos": "K",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "CLE"
       },
@@ -3772,7 +3772,7 @@
        "injury": "ACTIVE",
        "name": "KC Concepcion",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "CLE"
       },
@@ -4055,7 +4055,7 @@
        "injury": "ACTIVE",
        "name": "Deshaun Watson",
        "pos": "QB",
-       "pts": null,
+       "pts": 0.0,
        "slot": "QB",
        "team": "CLE"
       }
@@ -4208,7 +4208,7 @@
        "injury": "ACTIVE",
        "name": "Dylan Sampson",
        "pos": "RB",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "CLE"
       },
@@ -4228,7 +4228,7 @@
        "injury": "ACTIVE",
        "name": "Jack Bech",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "FLEX",
        "team": "LV"
       }
@@ -4271,7 +4271,7 @@
        "injury": "OUT",
        "name": "Brock Bowers",
        "pos": "TE",
-       "pts": null,
+       "pts": 0.0,
        "slot": "TE",
        "team": "LV"
       },
@@ -4504,7 +4504,7 @@
        "injury": "ACTIVE",
        "name": "Harold Fannin Jr.",
        "pos": "TE",
-       "pts": null,
+       "pts": 0.0,
        "slot": "TE",
        "team": "CLE"
       },
@@ -4627,7 +4627,7 @@
        "injury": "ACTIVE",
        "name": "Ashton Jeanty",
        "pos": "RB",
-       "pts": null,
+       "pts": 0.0,
        "slot": "RB",
        "team": "LV"
       },
@@ -4777,7 +4777,7 @@
        "injury": "ACTIVE",
        "name": "Fernando Mendoza",
        "pos": "QB",
-       "pts": null,
+       "pts": 0.32,
        "slot": "BN",
        "team": "LV"
       }
@@ -4840,7 +4840,7 @@
        "injury": "ACTIVE",
        "name": "Quinshon Judkins",
        "pos": "RB",
-       "pts": null,
+       "pts": 0.0,
        "slot": "FLEX",
        "team": "CLE"
       },
@@ -4920,7 +4920,7 @@
        "injury": "ACTIVE",
        "name": "Tre Tucker",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "LV"
       },
@@ -5256,7 +5256,7 @@
        "injury": "OUT",
        "name": "Denzel Boston",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "WR",
        "team": "CLE"
       },
@@ -6522,7 +6522,7 @@
        "injury": "OUT",
        "name": "Denzel Boston",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "CLE"
       },
@@ -6938,7 +6938,7 @@
        "injury": "ACTIVE",
        "name": "Matt Gay",
        "pos": "K",
-       "pts": null,
+       "pts": 0.0,
        "slot": "K",
        "team": "LV"
       },
@@ -7181,7 +7181,7 @@
        "injury": "ACTIVE",
        "name": "Deshaun Watson",
        "pos": "QB",
-       "pts": null,
+       "pts": 0.0,
        "slot": "QB",
        "team": "CLE"
       }
@@ -7590,7 +7590,7 @@
        "injury": "ACTIVE",
        "name": "Ashton Jeanty",
        "pos": "RB",
-       "pts": null,
+       "pts": 0.0,
        "slot": "FLEX",
        "team": "LV"
       },
@@ -7680,7 +7680,7 @@
        "injury": "ACTIVE",
        "name": "KC Concepcion",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "FLEX",
        "team": "CLE"
       },
@@ -7720,7 +7720,7 @@
        "injury": "ACTIVE",
        "name": "Dylan Sampson",
        "pos": "RB",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "CLE"
       },
@@ -7730,7 +7730,7 @@
        "injury": "ACTIVE",
        "name": "Fernando Mendoza",
        "pos": "QB",
-       "pts": null,
+       "pts": 0.32,
        "slot": "BN",
        "team": "LV"
       },
@@ -7740,7 +7740,7 @@
        "injury": "ACTIVE",
        "name": "Jack Bech",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "LV"
       },
@@ -7833,7 +7833,7 @@
        "injury": "ACTIVE",
        "name": "Tre Tucker",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "LV"
       },
@@ -8056,7 +8056,7 @@
        "injury": "ACTIVE",
        "name": "Harold Fannin Jr.",
        "pos": "TE",
-       "pts": null,
+       "pts": 0.0,
        "slot": "TE",
        "team": "CLE"
       },
@@ -8086,7 +8086,7 @@
        "injury": "ACTIVE",
        "name": "Quinshon Judkins",
        "pos": "RB",
-       "pts": null,
+       "pts": 0.0,
        "slot": "RB",
        "team": "CLE"
       },
@@ -8149,7 +8149,7 @@
        "injury": "OUT",
        "name": "Brock Bowers",
        "pos": "TE",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "LV"
       },
@@ -8321,5 +8321,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T00:42:23+00:00"
+ "updated": "2026-11-30T01:25:07+00:00"
 }
