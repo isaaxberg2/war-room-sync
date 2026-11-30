@@ -575,14 +575,14 @@
      "away_live": 111.3,
      "away_pts": 0.0,
      "home": 2,
-     "home_live": 115.0,
+     "home_live": 119.0,
      "home_pts": 0.0,
      "week": 12,
      "winner": "UNDECIDED"
     },
     {
      "away": 4,
-     "away_live": 91.3,
+     "away_live": 102.5,
      "away_pts": 0.0,
      "home": 3,
      "home_live": 107.8,
@@ -1135,7 +1135,7 @@
        "injury": "ACTIVE",
        "name": "Ashton Jeanty",
        "pos": "RB",
-       "pts": 2.1,
+       "pts": 6.1,
        "slot": "RB",
        "team": "LV"
       },
@@ -1255,7 +1255,7 @@
        "injury": "ACTIVE",
        "name": "KC Concepcion",
        "pos": "WR",
-       "pts": 1.6,
+       "pts": 9.1,
        "slot": "BN",
        "team": "CLE"
       },
@@ -1671,7 +1671,7 @@
        "injury": "ACTIVE",
        "name": "Michael Mayer",
        "pos": "TE",
-       "pts": 3.8,
+       "pts": 15.0,
        "slot": "TE",
        "team": "LV"
       }
@@ -1927,7 +1927,7 @@
        "injury": "ACTIVE",
        "name": "Quinshon Judkins",
        "pos": "RB",
-       "pts": 0.6,
+       "pts": 4.7,
        "slot": "BN",
        "team": "CLE"
       },
@@ -2363,7 +2363,7 @@
        "injury": "ACTIVE",
        "name": "Andre Szmyt",
        "pos": "K",
-       "pts": 0.0,
+       "pts": 4.0,
        "slot": "BN",
        "team": "CLE"
       },
@@ -3365,17 +3365,17 @@
      "away_live": 209.92,
      "away_pts": 0.0,
      "home": 10,
-     "home_live": 114.1,
+     "home_live": 118.1,
      "home_pts": 0.0,
      "week": 12,
      "winner": "UNDECIDED"
     },
     {
      "away": 2,
-     "away_live": 162.98,
+     "away_live": 172.2,
      "away_pts": 0.0,
      "home": 11,
-     "home_live": 101.7,
+     "home_live": 105.8,
      "home_pts": 0.0,
      "week": 12,
      "winner": "UNDECIDED"
@@ -3772,7 +3772,7 @@
        "injury": "ACTIVE",
        "name": "KC Concepcion",
        "pos": "WR",
-       "pts": 1.6,
+       "pts": 9.1,
        "slot": "BN",
        "team": "CLE"
       },
@@ -4055,7 +4055,7 @@
        "injury": "ACTIVE",
        "name": "Deshaun Watson",
        "pos": "QB",
-       "pts": 2.78,
+       "pts": 12.0,
        "slot": "QB",
        "team": "CLE"
       }
@@ -4208,7 +4208,7 @@
        "injury": "ACTIVE",
        "name": "Dylan Sampson",
        "pos": "RB",
-       "pts": 1.1,
+       "pts": 3.3,
        "slot": "BN",
        "team": "CLE"
       },
@@ -4627,7 +4627,7 @@
        "injury": "ACTIVE",
        "name": "Ashton Jeanty",
        "pos": "RB",
-       "pts": 2.1,
+       "pts": 6.1,
        "slot": "RB",
        "team": "LV"
       },
@@ -4777,7 +4777,7 @@
        "injury": "ACTIVE",
        "name": "Fernando Mendoza",
        "pos": "QB",
-       "pts": 1.26,
+       "pts": 7.44,
        "slot": "BN",
        "team": "LV"
       }
@@ -4840,7 +4840,7 @@
        "injury": "ACTIVE",
        "name": "Quinshon Judkins",
        "pos": "RB",
-       "pts": 0.6,
+       "pts": 4.7,
        "slot": "FLEX",
        "team": "CLE"
       },
@@ -6122,10 +6122,10 @@
     },
     {
      "away": 4,
-     "away_live": 123.18,
+     "away_live": 132.4,
      "away_pts": 0.0,
      "home": 7,
-     "home_live": 124.72,
+     "home_live": 136.22,
      "home_pts": 0.0,
      "week": 12,
      "winner": "UNDECIDED"
@@ -6142,10 +6142,10 @@
     },
     {
      "away": 3,
-     "away_live": 143.04,
+     "away_live": 149.04,
      "away_pts": 0.0,
      "home": 9,
-     "home_live": 101.34,
+     "home_live": 105.44,
      "home_pts": 0.0,
      "week": 12,
      "winner": "UNDECIDED"
@@ -6938,7 +6938,7 @@
        "injury": "ACTIVE",
        "name": "Matt Gay",
        "pos": "K",
-       "pts": 0.0,
+       "pts": 6.0,
        "slot": "K",
        "team": "LV"
       },
@@ -7181,7 +7181,7 @@
        "injury": "ACTIVE",
        "name": "Deshaun Watson",
        "pos": "QB",
-       "pts": 2.78,
+       "pts": 12.0,
        "slot": "QB",
        "team": "CLE"
       }
@@ -7590,7 +7590,7 @@
        "injury": "ACTIVE",
        "name": "Ashton Jeanty",
        "pos": "RB",
-       "pts": 2.1,
+       "pts": 6.1,
        "slot": "FLEX",
        "team": "LV"
       },
@@ -7680,7 +7680,7 @@
        "injury": "ACTIVE",
        "name": "KC Concepcion",
        "pos": "WR",
-       "pts": 1.6,
+       "pts": 9.1,
        "slot": "FLEX",
        "team": "CLE"
       },
@@ -7720,7 +7720,7 @@
        "injury": "ACTIVE",
        "name": "Dylan Sampson",
        "pos": "RB",
-       "pts": 1.1,
+       "pts": 3.3,
        "slot": "BN",
        "team": "CLE"
       },
@@ -7730,7 +7730,7 @@
        "injury": "ACTIVE",
        "name": "Fernando Mendoza",
        "pos": "QB",
-       "pts": 1.26,
+       "pts": 7.44,
        "slot": "BN",
        "team": "LV"
       },
@@ -8086,7 +8086,7 @@
        "injury": "ACTIVE",
        "name": "Quinshon Judkins",
        "pos": "RB",
-       "pts": 0.6,
+       "pts": 4.7,
        "slot": "RB",
        "team": "CLE"
       },
@@ -8321,5 +8321,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T02:05:45+00:00"
+ "updated": "2026-11-30T03:08:39+00:00"
 }
