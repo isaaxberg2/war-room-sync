@@ -575,14 +575,14 @@
      "away_live": 111.3,
      "away_pts": 0.0,
      "home": 2,
-     "home_live": 119.0,
+     "home_live": 126.7,
      "home_pts": 0.0,
      "week": 12,
      "winner": "UNDECIDED"
     },
     {
      "away": 4,
-     "away_live": 102.5,
+     "away_live": 105.8,
      "away_pts": 0.0,
      "home": 3,
      "home_live": 107.8,
@@ -605,7 +605,7 @@
      "away_live": 165.4,
      "away_pts": 0.0,
      "home": 9,
-     "home_live": 132.6,
+     "home_live": 140.0,
      "home_pts": 0.0,
      "week": 12,
      "winner": "UNDECIDED"
@@ -1042,7 +1042,7 @@
        "injury": "ACTIVE",
        "name": "Tre Tucker",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 3.4,
        "slot": "BN",
        "team": "LV"
       },
@@ -1135,7 +1135,7 @@
        "injury": "ACTIVE",
        "name": "Ashton Jeanty",
        "pos": "RB",
-       "pts": 6.1,
+       "pts": 13.8,
        "slot": "RB",
        "team": "LV"
       },
@@ -1255,7 +1255,7 @@
        "injury": "ACTIVE",
        "name": "KC Concepcion",
        "pos": "WR",
-       "pts": 9.1,
+       "pts": 11.3,
        "slot": "BN",
        "team": "CLE"
       },
@@ -1671,7 +1671,7 @@
        "injury": "ACTIVE",
        "name": "Michael Mayer",
        "pos": "TE",
-       "pts": 15.0,
+       "pts": 18.3,
        "slot": "TE",
        "team": "LV"
       }
@@ -1927,7 +1927,7 @@
        "injury": "ACTIVE",
        "name": "Quinshon Judkins",
        "pos": "RB",
-       "pts": 4.7,
+       "pts": 8.6,
        "slot": "BN",
        "team": "CLE"
       },
@@ -2283,7 +2283,7 @@
        "injury": "ACTIVE",
        "name": "Harold Fannin Jr.",
        "pos": "TE",
-       "pts": 3.5,
+       "pts": 10.9,
        "slot": "TE",
        "team": "CLE"
       },
@@ -2363,7 +2363,7 @@
        "injury": "ACTIVE",
        "name": "Andre Szmyt",
        "pos": "K",
-       "pts": 4.0,
+       "pts": 8.0,
        "slot": "BN",
        "team": "CLE"
       },
@@ -3365,24 +3365,24 @@
      "away_live": 209.92,
      "away_pts": 0.0,
      "home": 10,
-     "home_live": 118.1,
+     "home_live": 125.8,
      "home_pts": 0.0,
      "week": 12,
      "winner": "UNDECIDED"
     },
     {
      "away": 2,
-     "away_live": 172.2,
+     "away_live": 177.6,
      "away_pts": 0.0,
      "home": 11,
-     "home_live": 105.8,
+     "home_live": 109.7,
      "home_pts": 0.0,
      "week": 12,
      "winner": "UNDECIDED"
     },
     {
      "away": 8,
-     "away_live": 100.24,
+     "away_live": 107.64,
      "away_pts": 0.0,
      "home": 4,
      "home_live": 160.44,
@@ -3772,7 +3772,7 @@
        "injury": "ACTIVE",
        "name": "KC Concepcion",
        "pos": "WR",
-       "pts": 9.1,
+       "pts": 11.3,
        "slot": "BN",
        "team": "CLE"
       },
@@ -4052,10 +4052,10 @@
       {
        "espn_id": 3122840,
        "espn_proj": 19.04,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Deshaun Watson",
        "pos": "QB",
-       "pts": 12.0,
+       "pts": 17.4,
        "slot": "QB",
        "team": "CLE"
       }
@@ -4208,7 +4208,7 @@
        "injury": "ACTIVE",
        "name": "Dylan Sampson",
        "pos": "RB",
-       "pts": 3.3,
+       "pts": 6.1,
        "slot": "BN",
        "team": "CLE"
       },
@@ -4504,7 +4504,7 @@
        "injury": "ACTIVE",
        "name": "Harold Fannin Jr.",
        "pos": "TE",
-       "pts": 3.5,
+       "pts": 10.9,
        "slot": "TE",
        "team": "CLE"
       },
@@ -4627,7 +4627,7 @@
        "injury": "ACTIVE",
        "name": "Ashton Jeanty",
        "pos": "RB",
-       "pts": 6.1,
+       "pts": 13.8,
        "slot": "RB",
        "team": "LV"
       },
@@ -4777,7 +4777,7 @@
        "injury": "ACTIVE",
        "name": "Fernando Mendoza",
        "pos": "QB",
-       "pts": 7.44,
+       "pts": 11.96,
        "slot": "BN",
        "team": "LV"
       }
@@ -4840,7 +4840,7 @@
        "injury": "ACTIVE",
        "name": "Quinshon Judkins",
        "pos": "RB",
-       "pts": 4.7,
+       "pts": 8.6,
        "slot": "FLEX",
        "team": "CLE"
       },
@@ -4920,7 +4920,7 @@
        "injury": "ACTIVE",
        "name": "Tre Tucker",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 3.4,
        "slot": "BN",
        "team": "LV"
       },
@@ -6122,10 +6122,10 @@
     },
     {
      "away": 4,
-     "away_live": 132.4,
+     "away_live": 137.8,
      "away_pts": 0.0,
      "home": 7,
-     "home_live": 136.22,
+     "home_live": 146.12,
      "home_pts": 0.0,
      "week": 12,
      "winner": "UNDECIDED"
@@ -6142,10 +6142,10 @@
     },
     {
      "away": 3,
-     "away_live": 149.04,
+     "away_live": 156.04,
      "away_pts": 0.0,
      "home": 9,
-     "home_live": 105.44,
+     "home_live": 116.74,
      "home_pts": 0.0,
      "week": 12,
      "winner": "UNDECIDED"
@@ -6938,7 +6938,7 @@
        "injury": "ACTIVE",
        "name": "Matt Gay",
        "pos": "K",
-       "pts": 6.0,
+       "pts": 13.0,
        "slot": "K",
        "team": "LV"
       },
@@ -7178,10 +7178,10 @@
       {
        "espn_id": 3122840,
        "espn_proj": 19.04,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Deshaun Watson",
        "pos": "QB",
-       "pts": 12.0,
+       "pts": 17.4,
        "slot": "QB",
        "team": "CLE"
       }
@@ -7590,7 +7590,7 @@
        "injury": "ACTIVE",
        "name": "Ashton Jeanty",
        "pos": "RB",
-       "pts": 6.1,
+       "pts": 13.8,
        "slot": "FLEX",
        "team": "LV"
       },
@@ -7680,7 +7680,7 @@
        "injury": "ACTIVE",
        "name": "KC Concepcion",
        "pos": "WR",
-       "pts": 9.1,
+       "pts": 11.3,
        "slot": "FLEX",
        "team": "CLE"
       },
@@ -7720,7 +7720,7 @@
        "injury": "ACTIVE",
        "name": "Dylan Sampson",
        "pos": "RB",
-       "pts": 3.3,
+       "pts": 6.1,
        "slot": "BN",
        "team": "CLE"
       },
@@ -7730,7 +7730,7 @@
        "injury": "ACTIVE",
        "name": "Fernando Mendoza",
        "pos": "QB",
-       "pts": 7.44,
+       "pts": 11.96,
        "slot": "BN",
        "team": "LV"
       },
@@ -7833,7 +7833,7 @@
        "injury": "ACTIVE",
        "name": "Tre Tucker",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 3.4,
        "slot": "BN",
        "team": "LV"
       },
@@ -8056,7 +8056,7 @@
        "injury": "ACTIVE",
        "name": "Harold Fannin Jr.",
        "pos": "TE",
-       "pts": 3.5,
+       "pts": 10.9,
        "slot": "TE",
        "team": "CLE"
       },
@@ -8086,7 +8086,7 @@
        "injury": "ACTIVE",
        "name": "Quinshon Judkins",
        "pos": "RB",
-       "pts": 4.7,
+       "pts": 8.6,
        "slot": "RB",
        "team": "CLE"
       },
@@ -8321,5 +8321,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T03:08:39+00:00"
+ "updated": "2026-11-30T04:23:30+00:00"
 }
