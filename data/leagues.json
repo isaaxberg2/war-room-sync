@@ -572,20 +572,20 @@
     },
     {
      "away": 5,
-     "away_live": 111.4,
+     "away_live": 111.3,
      "away_pts": 0.0,
      "home": 2,
-     "home_live": 107.9,
+     "home_live": 112.9,
      "home_pts": 0.0,
      "week": 12,
      "winner": "UNDECIDED"
     },
     {
      "away": 4,
-     "away_live": 89.5,
+     "away_live": 87.5,
      "away_pts": 0.0,
      "home": 3,
-     "home_live": 94.5,
+     "home_live": 107.8,
      "home_pts": 0.0,
      "week": 12,
      "winner": "UNDECIDED"
@@ -615,7 +615,7 @@
      "away_live": 157.1,
      "away_pts": 0.0,
      "home": 10,
-     "home_live": 76.9,
+     "home_live": 88.2,
      "home_pts": 0.0,
      "week": 12,
      "winner": "UNDECIDED"
@@ -1275,7 +1275,7 @@
        "injury": "NORMAL",
        "name": "49ers D/ST",
        "pos": "DST",
-       "pts": 11.0,
+       "pts": 16.0,
        "slot": "DST",
        "team": "SF"
       },
@@ -1328,7 +1328,7 @@
        "injury": "ACTIVE",
        "name": "Trey McBride",
        "pos": "TE",
-       "pts": 5.4,
+       "pts": 18.7,
        "slot": "TE",
        "team": "ARI"
       },
@@ -1508,7 +1508,7 @@
       {
        "espn_id": 4432665,
        "espn_proj": 0.0,
-       "injury": "QUESTIONABLE",
+       "injury": "OUT",
        "name": "Brock Bowers",
        "pos": "TE",
        "pts": null,
@@ -1661,7 +1661,7 @@
        "injury": "NORMAL",
        "name": "Commanders D/ST",
        "pos": "DST",
-       "pts": 22.0,
+       "pts": 20.0,
        "slot": "DST",
        "team": "WAS"
       },
@@ -1744,7 +1744,7 @@
        "injury": "ACTIVE",
        "name": "Mike Evans",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 5.9,
        "slot": "BN",
        "team": "SF"
       },
@@ -1774,7 +1774,7 @@
        "injury": "ACTIVE",
        "name": "Zach Charbonnet",
        "pos": "RB",
-       "pts": 9.4,
+       "pts": 10.0,
        "slot": "BN",
        "team": "SEA"
       },
@@ -1804,7 +1804,7 @@
        "injury": "ACTIVE",
        "name": "Omarion Hampton",
        "pos": "RB",
-       "pts": 25.0,
+       "pts": 24.9,
        "slot": "RB",
        "team": "LAC"
       },
@@ -2110,7 +2110,7 @@
        "injury": "ACTIVE",
        "name": "Rachaad White",
        "pos": "RB",
-       "pts": 2.0,
+       "pts": 2.6,
        "slot": "BN",
        "team": "WAS"
       },
@@ -2323,7 +2323,7 @@
        "injury": "NORMAL",
        "name": "Seahawks D/ST",
        "pos": "DST",
-       "pts": 8.0,
+       "pts": 3.0,
        "slot": "BN",
        "team": "SEA"
       },
@@ -2406,7 +2406,7 @@
        "injury": "ACTIVE",
        "name": "Christian McCaffrey",
        "pos": "RB",
-       "pts": 7.8,
+       "pts": 19.1,
        "slot": "RB",
        "team": "SF"
       },
@@ -2649,7 +2649,7 @@
        "injury": "ACTIVE",
        "name": "Deebo Samuel Sr.",
        "pos": "WR",
-       "pts": 14.8,
+       "pts": 16.9,
        "slot": "BN",
        "team": "SF"
       },
@@ -3352,10 +3352,10 @@
     },
     {
      "away": 12,
-     "away_live": 111.7,
+     "away_live": 125.0,
      "away_pts": 0.0,
      "home": 14,
-     "home_live": 98.72,
+     "home_live": 96.72,
      "home_pts": 0.0,
      "week": 12,
      "winner": "UNDECIDED"
@@ -3372,10 +3372,10 @@
     },
     {
      "away": 2,
-     "away_live": 149.0,
+     "away_live": 160.2,
      "away_pts": 0.0,
      "home": 11,
-     "home_live": 94.36,
+     "home_live": 101.1,
      "home_pts": 0.0,
      "week": 12,
      "winner": "UNDECIDED"
@@ -3742,7 +3742,7 @@
        "injury": "ACTIVE",
        "name": "Mike Evans",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 5.9,
        "slot": "BN",
        "team": "SF"
       },
@@ -3885,7 +3885,7 @@
        "injury": "ACTIVE",
        "name": "Christian McCaffrey",
        "pos": "RB",
-       "pts": 7.8,
+       "pts": 19.1,
        "slot": "FLEX",
        "team": "SF"
       },
@@ -3895,7 +3895,7 @@
        "injury": "ACTIVE",
        "name": "Omarion Hampton",
        "pos": "RB",
-       "pts": 20.0,
+       "pts": 19.9,
        "slot": "RB",
        "team": "LAC"
       },
@@ -4175,7 +4175,7 @@
       {
        "espn_id": 2991662,
        "espn_proj": 8.29,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Mack Hollins",
        "pos": "WR",
        "pts": 12.2,
@@ -4268,7 +4268,7 @@
       {
        "espn_id": 4432665,
        "espn_proj": 0.0,
-       "injury": "QUESTIONABLE",
+       "injury": "OUT",
        "name": "Brock Bowers",
        "pos": "TE",
        "pts": null,
@@ -4910,7 +4910,7 @@
        "injury": "ACTIVE",
        "name": "Deebo Samuel Sr.",
        "pos": "WR",
-       "pts": 14.8,
+       "pts": 16.9,
        "slot": "BN",
        "team": "SF"
       },
@@ -4970,7 +4970,7 @@
        "injury": "ACTIVE",
        "name": "Mac Jones",
        "pos": "QB",
-       "pts": 10.06,
+       "pts": 16.8,
        "slot": "QB",
        "team": "SF"
       }
@@ -5013,7 +5013,7 @@
        "injury": "ACTIVE",
        "name": "Trey McBride",
        "pos": "TE",
-       "pts": 5.4,
+       "pts": 18.7,
        "slot": "TE",
        "team": "ARI"
       },
@@ -5093,7 +5093,7 @@
        "injury": "ACTIVE",
        "name": "Zach Charbonnet",
        "pos": "RB",
-       "pts": 9.4,
+       "pts": 10.0,
        "slot": "BN",
        "team": "SEA"
       },
@@ -5266,7 +5266,7 @@
        "injury": "ACTIVE",
        "name": "Keenan Allen",
        "pos": "WR",
-       "pts": 1.9,
+       "pts": 3.3,
        "slot": "BN",
        "team": "SF"
       },
@@ -5519,7 +5519,7 @@
        "injury": "NORMAL",
        "name": "Commanders D/ST",
        "pos": "DST",
-       "pts": 22.0,
+       "pts": 20.0,
        "slot": "DST",
        "team": "WAS"
       }
@@ -6112,7 +6112,7 @@
     },
     {
      "away": 10,
-     "away_live": 135.76,
+     "away_live": 145.06,
      "away_pts": 0.0,
      "home": 8,
      "home_live": 117.42,
@@ -6142,10 +6142,10 @@
     },
     {
      "away": 3,
-     "away_live": 123.34,
+     "away_live": 143.04,
      "away_pts": 0.0,
      "home": 9,
-     "home_live": 91.44,
+     "home_live": 97.24,
      "home_pts": 0.0,
      "week": 12,
      "winner": "UNDECIDED"
@@ -6828,7 +6828,7 @@
        "injury": "ACTIVE",
        "name": "Trey McBride",
        "pos": "TE",
-       "pts": 5.4,
+       "pts": 18.7,
        "slot": "TE",
        "team": "ARI"
       },
@@ -6868,7 +6868,7 @@
        "injury": "NORMAL",
        "name": "Seahawks D/ST",
        "pos": "DST",
-       "pts": 8.0,
+       "pts": 3.0,
        "slot": "BN",
        "team": "SEA"
       },
@@ -6888,7 +6888,7 @@
        "injury": "ACTIVE",
        "name": "Keenan Allen",
        "pos": "WR",
-       "pts": 1.9,
+       "pts": 3.3,
        "slot": "FLEX",
        "team": "SF"
       },
@@ -6978,7 +6978,7 @@
        "injury": "NORMAL",
        "name": "49ers D/ST",
        "pos": "DST",
-       "pts": 11.0,
+       "pts": 16.0,
        "slot": "DST",
        "team": "SF"
       },
@@ -7344,7 +7344,7 @@
        "injury": "ACTIVE",
        "name": "Deebo Samuel Sr.",
        "pos": "WR",
-       "pts": 14.8,
+       "pts": 16.9,
        "slot": "BN",
        "team": "SF"
       },
@@ -7437,7 +7437,7 @@
        "injury": "ACTIVE",
        "name": "Zach Charbonnet",
        "pos": "RB",
-       "pts": 9.4,
+       "pts": 10.0,
        "slot": "BN",
        "team": "SEA"
       },
@@ -7893,7 +7893,7 @@
        "injury": "ACTIVE",
        "name": "Rachaad White",
        "pos": "RB",
-       "pts": 2.0,
+       "pts": 2.6,
        "slot": "BN",
        "team": "WAS"
       },
@@ -7956,7 +7956,7 @@
        "injury": "ACTIVE",
        "name": "Omarion Hampton",
        "pos": "RB",
-       "pts": 20.0,
+       "pts": 19.9,
        "slot": "FLEX",
        "team": "LAC"
       },
@@ -7966,7 +7966,7 @@
        "injury": "ACTIVE",
        "name": "Mike Evans",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 5.9,
        "slot": "FLEX",
        "team": "SF"
       },
@@ -8139,14 +8139,14 @@
        "injury": "ACTIVE",
        "name": "Christian McCaffrey",
        "pos": "RB",
-       "pts": 7.8,
+       "pts": 19.1,
        "slot": "RB",
        "team": "SF"
       },
       {
        "espn_id": 4432665,
        "espn_proj": 0.0,
-       "injury": "QUESTIONABLE",
+       "injury": "OUT",
        "name": "Brock Bowers",
        "pos": "TE",
        "pts": null,
@@ -8289,7 +8289,7 @@
        "injury": "NORMAL",
        "name": "Commanders D/ST",
        "pos": "DST",
-       "pts": 22.0,
+       "pts": 20.0,
        "slot": "DST",
        "team": "WAS"
       },
@@ -8321,5 +8321,5 @@
    ]
   }
  ],
- "updated": "2026-11-29T23:56:27+00:00"
+ "updated": "2026-11-30T00:42:23+00:00"
 }
