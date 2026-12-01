@@ -572,7 +572,7 @@
     },
     {
      "away": 5,
-     "away_live": 121.5,
+     "away_live": 125.0,
      "away_pts": 0.0,
      "home": 2,
      "home_live": 126.7,
@@ -582,7 +582,7 @@
     },
     {
      "away": 4,
-     "away_live": 124.8,
+     "away_live": 132.8,
      "away_pts": 0.0,
      "home": 3,
      "home_live": 107.8,
@@ -592,7 +592,7 @@
     },
     {
      "away": 11,
-     "away_live": 99.3,
+     "away_live": 94.3,
      "away_pts": 0.0,
      "home": 8,
      "home_live": 105.0,
@@ -602,7 +602,7 @@
     },
     {
      "away": 7,
-     "away_live": 198.7,
+     "away_live": 214.4,
      "away_pts": 0.0,
      "home": 9,
      "home_live": 140.0,
@@ -615,7 +615,7 @@
      "away_live": 157.1,
      "away_pts": 0.0,
      "home": 10,
-     "home_live": 105.1,
+     "home_live": 108.6,
      "home_pts": 0.0,
      "week": 12,
      "winner": "UNDECIDED"
@@ -1465,10 +1465,10 @@
       {
        "espn_id": 4371733,
        "espn_proj": 9.48,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Kenny Gainwell",
        "pos": "RB",
-       "pts": 3.3,
+       "pts": 6.3,
        "slot": "BN",
        "team": "TB"
       },
@@ -1611,7 +1611,7 @@
        "injury": "ACTIVE",
        "name": "Bryce Young",
        "pos": "QB",
-       "pts": 19.0,
+       "pts": 27.0,
        "slot": "QB",
        "team": "CAR"
       },
@@ -1714,7 +1714,7 @@
        "injury": "ACTIVE",
        "name": "Tetairoa McMillan",
        "pos": "WR",
-       "pts": 10.2,
+       "pts": 13.7,
        "slot": "WR",
        "team": "CAR"
       },
@@ -1754,7 +1754,7 @@
        "injury": "ACTIVE",
        "name": "Chris Godwin Jr.",
        "pos": "WR",
-       "pts": 1.6,
+       "pts": 8.9,
        "slot": "BN",
        "team": "TB"
       },
@@ -1967,7 +1967,7 @@
        "injury": "ACTIVE",
        "name": "Chuba Hubbard",
        "pos": "RB",
-       "pts": 33.3,
+       "pts": 49.0,
        "slot": "FLEX",
        "team": "CAR"
       },
@@ -2070,7 +2070,7 @@
        "injury": "ACTIVE",
        "name": "Bucky Irving",
        "pos": "RB",
-       "pts": 22.3,
+       "pts": 34.7,
        "slot": "BN",
        "team": "TB"
       },
@@ -2426,7 +2426,7 @@
        "injury": "ACTIVE",
        "name": "Emeka Egbuka",
        "pos": "WR",
-       "pts": 16.9,
+       "pts": 20.4,
        "slot": "FLEX",
        "team": "TB"
       },
@@ -2729,7 +2729,7 @@
        "injury": "NORMAL",
        "name": "Buccaneers D/ST",
        "pos": "DST",
-       "pts": 1.0,
+       "pts": -4.0,
        "slot": "DST",
        "team": "TB"
       },
@@ -3342,10 +3342,10 @@
     },
     {
      "away": 6,
-     "away_live": 92.68,
+     "away_live": 98.36,
      "away_pts": 0.0,
      "home": 13,
-     "home_live": 96.64,
+     "home_live": 100.14,
      "home_pts": 0.0,
      "week": 12,
      "winner": "UNDECIDED"
@@ -3355,7 +3355,7 @@
      "away_live": 125.0,
      "away_pts": 0.0,
      "home": 14,
-     "home_live": 133.72,
+     "home_live": 154.62,
      "home_pts": 0.0,
      "week": 12,
      "winner": "UNDECIDED"
@@ -3372,7 +3372,7 @@
     },
     {
      "away": 2,
-     "away_live": 183.6,
+     "away_live": 185.6,
      "away_pts": 0.0,
      "home": 11,
      "home_live": 109.7,
@@ -3382,7 +3382,7 @@
     },
     {
      "away": 8,
-     "away_live": 152.84,
+     "away_live": 172.04,
      "away_pts": 0.0,
      "home": 4,
      "home_live": 160.44,
@@ -4025,7 +4025,7 @@
        "injury": "ACTIVE",
        "name": "Ryan Fitzgerald",
        "pos": "K",
-       "pts": 6.0,
+       "pts": 8.0,
        "slot": "K",
        "team": "CAR"
       },
@@ -4361,7 +4361,7 @@
        "injury": "ACTIVE",
        "name": "Bryce Young",
        "pos": "QB",
-       "pts": 14.48,
+       "pts": 20.16,
        "slot": "QB",
        "team": "CAR"
       },
@@ -4464,7 +4464,7 @@
        "injury": "ACTIVE",
        "name": "Emeka Egbuka",
        "pos": "WR",
-       "pts": 16.9,
+       "pts": 20.4,
        "slot": "WR",
        "team": "TB"
       },
@@ -4524,7 +4524,7 @@
        "injury": "ACTIVE",
        "name": "Chuba Hubbard",
        "pos": "RB",
-       "pts": 28.3,
+       "pts": 44.0,
        "slot": "RB",
        "team": "CAR"
       },
@@ -5216,7 +5216,7 @@
        "injury": "ACTIVE",
        "name": "Tetairoa McMillan",
        "pos": "WR",
-       "pts": 10.2,
+       "pts": 13.7,
        "slot": "FLEX",
        "team": "CAR"
       },
@@ -5296,7 +5296,7 @@
        "injury": "ACTIVE",
        "name": "Chris Godwin Jr.",
        "pos": "WR",
-       "pts": 1.6,
+       "pts": 8.9,
        "slot": "BN",
        "team": "TB"
       },
@@ -5389,7 +5389,7 @@
        "injury": "ACTIVE",
        "name": "Bucky Irving",
        "pos": "RB",
-       "pts": 17.3,
+       "pts": 29.7,
        "slot": "RB",
        "team": "TB"
       },
@@ -5439,7 +5439,7 @@
        "injury": "ACTIVE",
        "name": "Jalen Coker",
        "pos": "WR",
-       "pts": 19.7,
+       "pts": 28.2,
        "slot": "FLEX",
        "team": "CAR"
       },
@@ -6102,7 +6102,7 @@
     },
     {
      "away": 6,
-     "away_live": 179.14,
+     "away_live": 174.14,
      "away_pts": 0.0,
      "home": 2,
      "home_live": 111.1,
@@ -6112,7 +6112,7 @@
     },
     {
      "away": 10,
-     "away_live": 183.56,
+     "away_live": 202.76,
      "away_pts": 0.0,
      "home": 8,
      "home_live": 117.42,
@@ -6122,7 +6122,7 @@
     },
     {
      "away": 4,
-     "away_live": 154.7,
+     "away_live": 158.2,
      "away_pts": 0.0,
      "home": 7,
      "home_live": 146.12,
@@ -6132,7 +6132,7 @@
     },
     {
      "away": 5,
-     "away_live": 127.1,
+     "away_live": 139.5,
      "away_pts": 0.0,
      "home": 1,
      "home_live": 108.24,
@@ -6589,10 +6589,10 @@
       {
        "espn_id": 4371733,
        "espn_proj": 9.23,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Kenny Gainwell",
        "pos": "RB",
-       "pts": 3.3,
+       "pts": 6.3,
        "slot": "BN",
        "team": "TB"
       },
@@ -6765,7 +6765,7 @@
        "injury": "ACTIVE",
        "name": "Chris Godwin Jr.",
        "pos": "WR",
-       "pts": 1.6,
+       "pts": 8.9,
        "slot": "BN",
        "team": "TB"
       },
@@ -7041,7 +7041,7 @@
        "injury": "ACTIVE",
        "name": "Emeka Egbuka",
        "pos": "WR",
-       "pts": 16.9,
+       "pts": 20.4,
        "slot": "FLEX",
        "team": "TB"
       },
@@ -7224,7 +7224,7 @@
        "injury": "ACTIVE",
        "name": "Bucky Irving",
        "pos": "RB",
-       "pts": 17.3,
+       "pts": 29.7,
        "slot": "RB",
        "team": "TB"
       },
@@ -7274,7 +7274,7 @@
        "injury": "ACTIVE",
        "name": "Jalen Coker",
        "pos": "WR",
-       "pts": 19.7,
+       "pts": 28.2,
        "slot": "BN",
        "team": "CAR"
       },
@@ -7527,7 +7527,7 @@
        "injury": "NORMAL",
        "name": "Buccaneers D/ST",
        "pos": "DST",
-       "pts": 1.0,
+       "pts": -4.0,
        "slot": "DST",
        "team": "TB"
       },
@@ -8189,7 +8189,7 @@
        "injury": "ACTIVE",
        "name": "Chuba Hubbard",
        "pos": "RB",
-       "pts": 28.3,
+       "pts": 44.0,
        "slot": "FLEX",
        "team": "CAR"
       },
@@ -8299,7 +8299,7 @@
        "injury": "ACTIVE",
        "name": "Tetairoa McMillan",
        "pos": "WR",
-       "pts": 10.2,
+       "pts": 13.7,
        "slot": "WR",
        "team": "CAR"
       },
@@ -8321,5 +8321,5 @@
    ]
   }
  ],
- "updated": "2026-12-01T03:16:32+00:00"
+ "updated": "2026-12-01T05:35:49+00:00"
 }
