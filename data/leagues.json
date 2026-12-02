@@ -1077,16 +1077,6 @@
        "team": "TEN"
       },
       {
-       "espn_id": 4686422,
-       "espn_proj": 6.64,
-       "injury": "ACTIVE",
-       "name": "Xavier Hutchinson",
-       "pos": "WR",
-       "pts": null,
-       "slot": "BN",
-       "team": "HOU"
-      },
-      {
        "espn_id": 5082424,
        "espn_proj": 9.77,
        "injury": "ACTIVE",
@@ -1097,14 +1087,24 @@
        "team": "NYG"
       },
       {
-       "espn_id": -16019,
-       "espn_proj": 3.27,
+       "espn_id": 4695883,
+       "espn_proj": 12.31,
+       "injury": "ACTIVE",
+       "name": "Jalen Coker",
+       "pos": "WR",
+       "pts": null,
+       "slot": "BN",
+       "team": "CAR"
+      },
+      {
+       "espn_id": -16007,
+       "espn_proj": 7.61,
        "injury": "NORMAL",
-       "name": "Giants D/ST",
+       "name": "Broncos D/ST",
        "pos": "DST",
        "pts": null,
        "slot": "DST",
-       "team": "NYG"
+       "team": "DEN"
       }
      ],
      "streak": "W4",
@@ -1280,14 +1280,14 @@
        "team": "SF"
       },
       {
-       "espn_id": 3124679,
-       "espn_proj": 0.0,
+       "espn_id": 5081335,
+       "espn_proj": 10.29,
        "injury": "ACTIVE",
-       "name": "Jason Sanders",
+       "name": "Drew Stevens",
        "pos": "K",
        "pts": null,
        "slot": "K",
-       "team": "NYJ"
+       "team": "WAS"
       }
      ],
      "streak": "W2",
@@ -1644,6 +1644,16 @@
        "pts": null,
        "slot": "BN",
        "team": "LV"
+      },
+      {
+       "espn_id": 4576297,
+       "espn_proj": 9.69,
+       "injury": "ACTIVE",
+       "name": "AJ Barner",
+       "pos": "TE",
+       "pts": null,
+       "slot": "TE",
+       "team": "SEA"
       }
      ],
      "streak": "W1",
@@ -2722,6 +2732,16 @@
        "pts": null,
        "slot": "TE",
        "team": "JAX"
+      },
+      {
+       "espn_id": 4373626,
+       "espn_proj": 13.98,
+       "injury": "ACTIVE",
+       "name": "Tyler Allgeier",
+       "pos": "RB",
+       "pts": null,
+       "slot": "BN",
+       "team": "ARI"
       }
      ],
      "streak": "L1",
@@ -3787,16 +3807,6 @@
        "team": "NO"
       },
       {
-       "espn_id": -16019,
-       "espn_proj": 3.27,
-       "injury": "NORMAL",
-       "name": "Giants D/ST",
-       "pos": "DST",
-       "pts": null,
-       "slot": "DST",
-       "team": "NYG"
-      },
-      {
        "espn_id": 5081432,
        "espn_proj": 0.0,
        "injury": "DOUBTFUL",
@@ -3817,14 +3827,24 @@
        "team": "JAX"
       },
       {
-       "espn_id": 4869645,
-       "espn_proj": 9.48,
-       "injury": "ACTIVE",
-       "name": "Caleb Douglas",
+       "espn_id": 4429205,
+       "espn_proj": 10.52,
+       "injury": "QUESTIONABLE",
+       "name": "Jordan Addison",
        "pos": "WR",
        "pts": null,
        "slot": "BN",
-       "team": "MIA"
+       "team": "MIN"
+      },
+      {
+       "espn_id": -16021,
+       "espn_proj": 7.5,
+       "injury": "NORMAL",
+       "name": "Eagles D/ST",
+       "pos": "DST",
+       "pts": null,
+       "slot": "DST",
+       "team": "PHI"
       }
      ],
      "streak": "W8",
@@ -4954,7 +4974,7 @@
        "name": "Derrick Henry",
        "pos": "RB",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "BN",
        "team": "BAL"
       },
       {
@@ -5084,7 +5104,7 @@
        "name": "Blake Corum",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
+       "slot": "FLEX",
        "team": "LA"
       },
       {
@@ -5106,16 +5126,6 @@
        "pts": null,
        "slot": "BN",
        "team": "NYJ"
-      },
-      {
-       "espn_id": 4360438,
-       "espn_proj": null,
-       "injury": "ACTIVE",
-       "name": "Brandon Aiyuk",
-       "pos": "WR",
-       "pts": null,
-       "slot": "IR",
-       "team": "FA"
       }
      ],
      "streak": "L4",
@@ -6457,16 +6467,6 @@
        "team": "LA"
       },
       {
-       "espn_id": 3121023,
-       "espn_proj": 0.0,
-       "injury": "QUESTIONABLE",
-       "name": "Dallas Goedert",
-       "pos": "TE",
-       "pts": null,
-       "slot": "BN",
-       "team": "PHI"
-      },
-      {
        "espn_id": 4832800,
        "espn_proj": 10.95,
        "injury": "QUESTIONABLE",
@@ -6575,6 +6575,16 @@
        "pts": null,
        "slot": "BN",
        "team": "WAS"
+      },
+      {
+       "espn_id": 4373626,
+       "espn_proj": 12.59,
+       "injury": "ACTIVE",
+       "name": "Tyler Allgeier",
+       "pos": "RB",
+       "pts": null,
+       "slot": "BN",
+       "team": "ARI"
       }
      ],
      "streak": "L2",
@@ -6893,16 +6903,6 @@
        "team": "LV"
       },
       {
-       "espn_id": 8439,
-       "espn_proj": 0.0,
-       "injury": "ACTIVE",
-       "name": "Aaron Rodgers",
-       "pos": "QB",
-       "pts": null,
-       "slot": "BN",
-       "team": "FA"
-      },
-      {
        "espn_id": 4040761,
        "espn_proj": 6.08,
        "injury": "ACTIVE",
@@ -6941,6 +6941,16 @@
        "pts": null,
        "slot": "WR",
        "team": "NYG"
+      },
+      {
+       "espn_id": 4568490,
+       "espn_proj": 7.75,
+       "injury": "INJURY_RESERVE",
+       "name": "RJ Harvey",
+       "pos": "RB",
+       "pts": null,
+       "slot": "BN",
+       "team": "DEN"
       }
      ],
      "streak": "W1",
@@ -7655,16 +7665,6 @@
        "team": "DEN"
       },
       {
-       "espn_id": 5081397,
-       "espn_proj": 9.34,
-       "injury": "ACTIVE",
-       "name": "Dylan Sampson",
-       "pos": "RB",
-       "pts": null,
-       "slot": "BN",
-       "team": "CLE"
-      },
-      {
        "espn_id": 4837248,
        "espn_proj": 0.0,
        "injury": "ACTIVE",
@@ -7693,6 +7693,16 @@
        "pts": null,
        "slot": "BN",
        "team": "JAX"
+      },
+      {
+       "espn_id": -16009,
+       "espn_proj": 7.07,
+       "injury": "NORMAL",
+       "name": "Packers D/ST",
+       "pos": "DST",
+       "pts": null,
+       "slot": "BN",
+       "team": "GB"
       }
      ],
      "streak": "L1",
@@ -7838,16 +7848,6 @@
        "team": "WAS"
       },
       {
-       "espn_id": 4430802,
-       "espn_proj": 5.17,
-       "injury": "ACTIVE",
-       "name": "Darnell Washington",
-       "pos": "TE",
-       "pts": null,
-       "slot": "BN",
-       "team": "PIT"
-      },
-      {
        "espn_id": 4689936,
        "espn_proj": 9.99,
        "injury": "ACTIVE",
@@ -7876,6 +7876,16 @@
        "pts": null,
        "slot": "QB",
        "team": "NYG"
+      },
+      {
+       "espn_id": 4686248,
+       "espn_proj": 3.64,
+       "injury": "ACTIVE",
+       "name": "Nate Boerkircher",
+       "pos": "TE",
+       "pts": null,
+       "slot": "BN",
+       "team": "JAX"
       }
      ],
      "streak": "L4",
@@ -8261,5 +8271,5 @@
    ]
   }
  ],
- "updated": "2026-12-02T02:15:26+00:00"
+ "updated": "2026-12-02T08:32:14+00:00"
 }
