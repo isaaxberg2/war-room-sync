@@ -1512,7 +1512,7 @@
        "name": "Brock Bowers",
        "pos": "TE",
        "pts": null,
-       "slot": "BN",
+       "slot": "IR",
        "team": "LV"
       },
       {
@@ -1522,7 +1522,7 @@
        "name": "Garrett Wilson",
        "pos": "WR",
        "pts": null,
-       "slot": "WR",
+       "slot": "BN",
        "team": "NYJ"
       },
       {
@@ -1532,7 +1532,7 @@
        "name": "Cam Skattebo",
        "pos": "RB",
        "pts": null,
-       "slot": "RB",
+       "slot": "FLEX",
        "team": "NYG"
       },
       {
@@ -1572,7 +1572,7 @@
        "name": "Stefon Diggs",
        "pos": "WR",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "WR",
        "team": "WAS"
       },
       {
@@ -1592,18 +1592,8 @@
        "name": "Blake Corum",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
+       "slot": "RB",
        "team": "LA"
-      },
-      {
-       "espn_id": 3116365,
-       "espn_proj": 0.0,
-       "injury": "ACTIVE",
-       "name": "Mark Andrews",
-       "pos": "TE",
-       "pts": null,
-       "slot": "BN",
-       "team": "BAL"
       },
       {
        "espn_id": 4685720,
@@ -1614,16 +1604,6 @@
        "pts": null,
        "slot": "QB",
        "team": "CAR"
-      },
-      {
-       "espn_id": 3116406,
-       "espn_proj": null,
-       "injury": "QUESTIONABLE",
-       "name": "Tyreek Hill",
-       "pos": "WR",
-       "pts": null,
-       "slot": "IR",
-       "team": "FA"
       },
       {
        "espn_id": 3055899,
@@ -1646,16 +1626,6 @@
        "team": "HOU"
       },
       {
-       "espn_id": 4569682,
-       "espn_proj": 4.8,
-       "injury": "ACTIVE",
-       "name": "Audric Estime",
-       "pos": "RB",
-       "pts": null,
-       "slot": "BN",
-       "team": "NO"
-      },
-      {
        "espn_id": -16028,
        "espn_proj": 4.71,
        "injury": "NORMAL",
@@ -1672,7 +1642,7 @@
        "name": "Michael Mayer",
        "pos": "TE",
        "pts": null,
-       "slot": "TE",
+       "slot": "BN",
        "team": "LV"
       }
      ],
@@ -2584,23 +2554,13 @@
      "points_for": 1557.1000000000001,
      "roster": [
       {
-       "espn_id": 4426515,
-       "espn_proj": 0.0,
-       "injury": "INJURY_RESERVE",
-       "name": "Puka Nacua",
-       "pos": "WR",
-       "pts": null,
-       "slot": "IR",
-       "team": "LA"
-      },
-      {
        "espn_id": 4882093,
        "espn_proj": 18.32,
        "injury": "QUESTIONABLE",
        "name": "Bhayshul Tuten",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
+       "slot": "RB",
        "team": "JAX"
       },
       {
@@ -2640,7 +2600,7 @@
        "name": "Ollie Gordon II",
        "pos": "RB",
        "pts": null,
-       "slot": "RB",
+       "slot": "FLEX",
        "team": "MIA"
       },
       {
@@ -2670,7 +2630,7 @@
        "name": "Colston Loveland",
        "pos": "TE",
        "pts": null,
-       "slot": "BN",
+       "slot": "IR",
        "team": "CHI"
       },
       {
@@ -2680,7 +2640,7 @@
        "name": "Jonah Coleman",
        "pos": "RB",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "RB",
        "team": "DEN"
       },
       {
@@ -2740,7 +2700,7 @@
        "name": "Jacory Croskey-Merritt",
        "pos": "RB",
        "pts": null,
-       "slot": "RB",
+       "slot": "BN",
        "team": "WAS"
       },
       {
@@ -4052,7 +4012,7 @@
       {
        "espn_id": 3122840,
        "espn_proj": 0.0,
-       "injury": "OUT",
+       "injury": "INJURY_RESERVE",
        "name": "Deshaun Watson",
        "pos": "QB",
        "pts": null,
@@ -4435,7 +4395,7 @@
        "name": "Jonathan Taylor",
        "pos": "RB",
        "pts": null,
-       "slot": "RB",
+       "slot": "BN",
        "team": "IND"
       },
       {
@@ -4485,7 +4445,7 @@
        "name": "Jadarian Price",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
+       "slot": "RB",
        "team": "SEA"
       },
       {
@@ -6443,7 +6403,7 @@
        "name": "Puka Nacua",
        "pos": "WR",
        "pts": null,
-       "slot": "IR",
+       "slot": "BN",
        "team": "LA"
       },
       {
@@ -6513,7 +6473,7 @@
        "name": "Denzel Boston",
        "pos": "WR",
        "pts": null,
-       "slot": "BN",
+       "slot": "FLEX",
        "team": "CLE"
       },
       {
@@ -6533,7 +6493,7 @@
        "name": "A.J. Brown",
        "pos": "WR",
        "pts": null,
-       "slot": "BN",
+       "slot": "IR",
        "team": "NE"
       },
       {
@@ -6613,7 +6573,7 @@
        "name": "Jacory Croskey-Merritt",
        "pos": "RB",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "BN",
        "team": "WAS"
       }
      ],
@@ -7118,7 +7078,7 @@
       {
        "espn_id": 4569603,
        "espn_proj": 0.0,
-       "injury": "OUT",
+       "injury": "INJURY_RESERVE",
        "name": "Malik Washington",
        "pos": "WR",
        "pts": null,
@@ -7168,7 +7128,7 @@
       {
        "espn_id": 3122840,
        "espn_proj": 0.0,
-       "injury": "OUT",
+       "injury": "INJURY_RESERVE",
        "name": "Deshaun Watson",
        "pos": "QB",
        "pts": null,
@@ -7591,7 +7551,7 @@
        "name": "Tee Higgins",
        "pos": "WR",
        "pts": null,
-       "slot": "BN",
+       "slot": "WR",
        "team": "CIN"
       },
       {
@@ -7611,7 +7571,7 @@
        "name": "Luther Burden III",
        "pos": "WR",
        "pts": null,
-       "slot": "WR",
+       "slot": "FLEX",
        "team": "CHI"
       },
       {
@@ -7731,7 +7691,7 @@
        "name": "Josh Cameron",
        "pos": "WR",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "BN",
        "team": "JAX"
       }
      ],
@@ -7794,7 +7754,7 @@
        "name": "Matthew Golden",
        "pos": "WR",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "BN",
        "team": "GB"
       },
       {
@@ -7824,7 +7784,7 @@
        "name": "Jakobi Meyers",
        "pos": "WR",
        "pts": null,
-       "slot": "BN",
+       "slot": "FLEX",
        "team": "JAX"
       },
       {
@@ -8017,7 +7977,7 @@
        "name": "Rome Odunze",
        "pos": "WR",
        "pts": null,
-       "slot": "BN",
+       "slot": "WR",
        "team": "CHI"
       },
       {
@@ -8087,7 +8047,7 @@
        "name": "Garrett Wilson",
        "pos": "WR",
        "pts": null,
-       "slot": "WR",
+       "slot": "BN",
        "team": "NYJ"
       },
       {
@@ -8301,5 +8261,5 @@
    ]
   }
  ],
- "updated": "2026-12-01T20:06:14+00:00"
+ "updated": "2026-12-02T02:15:26+00:00"
 }
