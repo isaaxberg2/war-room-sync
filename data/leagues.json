@@ -1146,7 +1146,7 @@
        "name": "Chris Olave",
        "pos": "WR",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "WR",
        "team": "NO"
       },
       {
@@ -1206,7 +1206,7 @@
        "name": "Matthew Golden",
        "pos": "WR",
        "pts": null,
-       "slot": "WR",
+       "slot": "FLEX",
        "team": "GB"
       },
       {
@@ -1721,7 +1721,7 @@
       {
        "espn_id": 16737,
        "espn_proj": 15.79,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Mike Evans",
        "pos": "WR",
        "pts": null,
@@ -1841,7 +1841,7 @@
       {
        "espn_id": 5081432,
        "espn_proj": 0.0,
-       "injury": "DOUBTFUL",
+       "injury": "OUT",
        "name": "Antonio Williams",
        "pos": "WR",
        "pts": null,
@@ -1888,7 +1888,7 @@
        "name": "Javonte Williams",
        "pos": "RB",
        "pts": null,
-       "slot": "RB",
+       "slot": "FLEX",
        "team": "DAL"
       },
       {
@@ -1898,7 +1898,7 @@
        "name": "Zay Flowers",
        "pos": "WR",
        "pts": null,
-       "slot": "WR",
+       "slot": "BN",
        "team": "BAL"
       },
       {
@@ -1948,7 +1948,7 @@
        "name": "Chuba Hubbard",
        "pos": "RB",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "RB",
        "team": "CAR"
       },
       {
@@ -1988,7 +1988,7 @@
        "name": "Jordyn Tyson",
        "pos": "WR",
        "pts": null,
-       "slot": "IR",
+       "slot": "BN",
        "team": "NO"
       },
       {
@@ -1998,7 +1998,7 @@
        "name": "Devaughn Vele",
        "pos": "WR",
        "pts": null,
-       "slot": "BN",
+       "slot": "WR",
        "team": "NO"
       },
       {
@@ -2097,7 +2097,7 @@
       {
        "espn_id": 3121023,
        "espn_proj": 0.0,
-       "injury": "QUESTIONABLE",
+       "injury": "DOUBTFUL",
        "name": "Dallas Goedert",
        "pos": "TE",
        "pts": null,
@@ -2240,7 +2240,7 @@
       {
        "espn_id": 4430737,
        "espn_proj": 16.83,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Kyren Williams",
        "pos": "RB",
        "pts": null,
@@ -2260,7 +2260,7 @@
       {
        "espn_id": 5083076,
        "espn_proj": 10.58,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Harold Fannin Jr.",
        "pos": "TE",
        "pts": null,
@@ -3713,13 +3713,13 @@
        "name": "Tee Higgins",
        "pos": "WR",
        "pts": null,
-       "slot": "IR",
+       "slot": "BN",
        "team": "CIN"
       },
       {
        "espn_id": 16737,
        "espn_proj": 14.52,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Mike Evans",
        "pos": "WR",
        "pts": null,
@@ -3809,11 +3809,11 @@
       {
        "espn_id": 5081432,
        "espn_proj": 0.0,
-       "injury": "DOUBTFUL",
+       "injury": "OUT",
        "name": "Antonio Williams",
        "pos": "WR",
        "pts": null,
-       "slot": "BN",
+       "slot": "IR",
        "team": "WAS"
       },
       {
@@ -4258,7 +4258,7 @@
       {
        "espn_id": 4430737,
        "espn_proj": 16.05,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Kyren Williams",
        "pos": "RB",
        "pts": null,
@@ -4481,7 +4481,7 @@
       {
        "espn_id": 5083076,
        "espn_proj": 10.17,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Harold Fannin Jr.",
        "pos": "TE",
        "pts": null,
@@ -4732,16 +4732,6 @@
        "team": "CHI"
       },
       {
-       "espn_id": -16014,
-       "espn_proj": 4.87,
-       "injury": "NORMAL",
-       "name": "Rams D/ST",
-       "pos": "DST",
-       "pts": null,
-       "slot": "BN",
-       "team": "LA"
-      },
-      {
        "espn_id": 4366031,
        "espn_proj": 7.45,
        "injury": "ACTIVE",
@@ -4760,6 +4750,16 @@
        "pts": null,
        "slot": "BN",
        "team": "LV"
+      },
+      {
+       "espn_id": 4689936,
+       "espn_proj": 9.99,
+       "injury": "ACTIVE",
+       "name": "Jake Bates",
+       "pos": "K",
+       "pts": null,
+       "slot": "BN",
+       "team": "DET"
       }
      ],
      "streak": "L2",
@@ -5050,7 +5050,7 @@
       {
        "espn_id": 4678008,
        "espn_proj": 3.66,
-       "injury": "INJURY_RESERVE",
+       "injury": "ACTIVE",
        "name": "Jonathon Brooks",
        "pos": "RB",
        "pts": null,
@@ -5376,7 +5376,7 @@
       {
        "espn_id": 3121023,
        "espn_proj": 0.0,
-       "injury": "QUESTIONABLE",
+       "injury": "DOUBTFUL",
        "name": "Dallas Goedert",
        "pos": "TE",
        "pts": null,
@@ -6407,16 +6407,6 @@
      "points_for": 1477.24,
      "roster": [
       {
-       "espn_id": 4426515,
-       "espn_proj": 0.0,
-       "injury": "INJURY_RESERVE",
-       "name": "Puka Nacua",
-       "pos": "WR",
-       "pts": null,
-       "slot": "BN",
-       "team": "LA"
-      },
-      {
        "espn_id": 3043078,
        "espn_proj": 0.0,
        "injury": "ACTIVE",
@@ -6473,7 +6463,7 @@
        "name": "Denzel Boston",
        "pos": "WR",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "BN",
        "team": "CLE"
       },
       {
@@ -6549,7 +6539,7 @@
       {
        "espn_id": 4430737,
        "espn_proj": 16.05,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Kyren Williams",
        "pos": "RB",
        "pts": null,
@@ -6583,8 +6573,18 @@
        "name": "Tyler Allgeier",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
+       "slot": "FLEX",
        "team": "ARI"
+      },
+      {
+       "espn_id": 4360438,
+       "espn_proj": null,
+       "injury": "ACTIVE",
+       "name": "Brandon Aiyuk",
+       "pos": "WR",
+       "pts": null,
+       "slot": "BN",
+       "team": "FA"
       }
      ],
      "streak": "L2",
@@ -7289,16 +7289,6 @@
        "team": "CHI"
       },
       {
-       "espn_id": 4038815,
-       "espn_proj": 7.78,
-       "injury": "ACTIVE",
-       "name": "Rico Dowdle",
-       "pos": "RB",
-       "pts": null,
-       "slot": "BN",
-       "team": "PIT"
-      },
-      {
        "espn_id": 3126486,
        "espn_proj": 12.37,
        "injury": "QUESTIONABLE",
@@ -7327,6 +7317,26 @@
        "pts": null,
        "slot": "BN",
        "team": "JAX"
+      },
+      {
+       "espn_id": 4429160,
+       "espn_proj": 0.0,
+       "injury": "INJURY_RESERVE",
+       "name": "De'Von Achane",
+       "pos": "RB",
+       "pts": null,
+       "slot": "IR",
+       "team": "MIA"
+      },
+      {
+       "espn_id": 4429059,
+       "espn_proj": 7.05,
+       "injury": "ACTIVE",
+       "name": "Woody Marks",
+       "pos": "RB",
+       "pts": null,
+       "slot": "BN",
+       "team": "HOU"
       }
      ],
      "streak": "W5",
@@ -7434,7 +7444,7 @@
       {
        "espn_id": 5081432,
        "espn_proj": 0.0,
-       "injury": "DOUBTFUL",
+       "injury": "OUT",
        "name": "Antonio Williams",
        "pos": "WR",
        "pts": null,
@@ -7913,7 +7923,7 @@
       {
        "espn_id": 16737,
        "espn_proj": 14.52,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Mike Evans",
        "pos": "WR",
        "pts": null,
@@ -8003,7 +8013,7 @@
       {
        "espn_id": 5083076,
        "espn_proj": 10.17,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Harold Fannin Jr.",
        "pos": "TE",
        "pts": null,
@@ -8100,7 +8110,7 @@
        "name": "Brock Bowers",
        "pos": "TE",
        "pts": null,
-       "slot": "BN",
+       "slot": "TE",
        "team": "LV"
       },
       {
@@ -8120,7 +8130,7 @@
        "name": "D'Andre Swift",
        "pos": "RB",
        "pts": null,
-       "slot": "RB",
+       "slot": "FLEX",
        "team": "CHI"
       },
       {
@@ -8140,7 +8150,7 @@
        "name": "Chuba Hubbard",
        "pos": "RB",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "RB",
        "team": "CAR"
       },
       {
@@ -8150,7 +8160,7 @@
        "name": "Patrick Mahomes",
        "pos": "QB",
        "pts": null,
-       "slot": "BN",
+       "slot": "QB",
        "team": "KC"
       },
       {
@@ -8160,7 +8170,7 @@
        "name": "Jordan Mason",
        "pos": "RB",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "BN",
        "team": "MIN"
       },
       {
@@ -8210,7 +8220,7 @@
        "name": "Tetairoa McMillan",
        "pos": "WR",
        "pts": null,
-       "slot": "WR",
+       "slot": "FLEX",
        "team": "CAR"
       },
       {
@@ -8220,7 +8230,7 @@
        "name": "Davante Adams",
        "pos": "WR",
        "pts": null,
-       "slot": "BN",
+       "slot": "WR",
        "team": "LA"
       },
       {
@@ -8230,7 +8240,7 @@
        "name": "Sam Darnold",
        "pos": "QB",
        "pts": null,
-       "slot": "QB",
+       "slot": "BN",
        "team": "SEA"
       },
       {
@@ -8240,7 +8250,7 @@
        "name": "AJ Barner",
        "pos": "TE",
        "pts": null,
-       "slot": "TE",
+       "slot": "BN",
        "team": "SEA"
       },
       {
@@ -8271,5 +8281,5 @@
    ]
   }
  ],
- "updated": "2026-12-02T14:18:36+00:00"
+ "updated": "2026-12-02T20:00:34+00:00"
 }
