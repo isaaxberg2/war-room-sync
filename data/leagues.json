@@ -6879,7 +6879,7 @@
        "name": "Jonathan Taylor",
        "pos": "RB",
        "pts": null,
-       "slot": "RB",
+       "slot": "BN",
        "team": "IND"
       },
       {
@@ -6949,7 +6949,7 @@
        "name": "RJ Harvey",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
+       "slot": "RB",
        "team": "DEN"
       }
      ],
@@ -7651,7 +7651,7 @@
        "name": "Vikings D/ST",
        "pos": "DST",
        "pts": null,
-       "slot": "DST",
+       "slot": "BN",
        "team": "MIN"
       },
       {
@@ -7701,7 +7701,7 @@
        "name": "Packers D/ST",
        "pos": "DST",
        "pts": null,
-       "slot": "BN",
+       "slot": "DST",
        "team": "GB"
       }
      ],
@@ -8150,7 +8150,7 @@
        "name": "Patrick Mahomes",
        "pos": "QB",
        "pts": null,
-       "slot": "QB",
+       "slot": "BN",
        "team": "KC"
       },
       {
@@ -8184,16 +8184,6 @@
        "team": "NO"
       },
       {
-       "espn_id": 5083754,
-       "espn_proj": 6.4,
-       "injury": "ACTIVE",
-       "name": "Ryan Flournoy",
-       "pos": "WR",
-       "pts": null,
-       "slot": "BN",
-       "team": "DAL"
-      },
-      {
        "espn_id": 3917232,
        "espn_proj": 11.04,
        "injury": "ACTIVE",
@@ -8214,36 +8204,6 @@
        "team": "MIA"
       },
       {
-       "espn_id": 3117256,
-       "espn_proj": 6.96,
-       "injury": "ACTIVE",
-       "name": "Dalton Schultz",
-       "pos": "TE",
-       "pts": null,
-       "slot": "TE",
-       "team": "HOU"
-      },
-      {
-       "espn_id": 3116164,
-       "espn_proj": 6.79,
-       "injury": "ACTIVE",
-       "name": "Mike Gesicki",
-       "pos": "TE",
-       "pts": null,
-       "slot": "BN",
-       "team": "CIN"
-      },
-      {
-       "espn_id": -16028,
-       "espn_proj": 4.71,
-       "injury": "NORMAL",
-       "name": "Commanders D/ST",
-       "pos": "DST",
-       "pts": null,
-       "slot": "DST",
-       "team": "WAS"
-      },
-      {
        "espn_id": 4685472,
        "espn_proj": 13.72,
        "injury": "ACTIVE",
@@ -8262,6 +8222,46 @@
        "pts": null,
        "slot": "BN",
        "team": "LA"
+      },
+      {
+       "espn_id": 3912547,
+       "espn_proj": 17.87,
+       "injury": "ACTIVE",
+       "name": "Sam Darnold",
+       "pos": "QB",
+       "pts": null,
+       "slot": "QB",
+       "team": "SEA"
+      },
+      {
+       "espn_id": 4576297,
+       "espn_proj": 9.49,
+       "injury": "ACTIVE",
+       "name": "AJ Barner",
+       "pos": "TE",
+       "pts": null,
+       "slot": "TE",
+       "team": "SEA"
+      },
+      {
+       "espn_id": -16002,
+       "espn_proj": 7.47,
+       "injury": "NORMAL",
+       "name": "Bills D/ST",
+       "pos": "DST",
+       "pts": null,
+       "slot": "DST",
+       "team": "BUF"
+      },
+      {
+       "espn_id": 4682648,
+       "espn_proj": 10.1,
+       "injury": "ACTIVE",
+       "name": "Malachi Fields",
+       "pos": "WR",
+       "pts": null,
+       "slot": "BN",
+       "team": "NYG"
       }
      ],
      "streak": "W2",
@@ -8271,5 +8271,5 @@
    ]
   }
  ],
- "updated": "2026-12-02T08:32:14+00:00"
+ "updated": "2026-12-02T14:18:36+00:00"
 }
