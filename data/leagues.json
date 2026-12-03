@@ -6423,7 +6423,7 @@
        "name": "Rashee Rice",
        "pos": "WR",
        "pts": null,
-       "slot": "WR",
+       "slot": "FLEX",
        "team": "KC"
       },
       {
@@ -6433,7 +6433,7 @@
        "name": "Cam Skattebo",
        "pos": "RB",
        "pts": null,
-       "slot": "RB",
+       "slot": "FLEX",
        "team": "NYG"
       },
       {
@@ -6553,7 +6553,7 @@
        "name": "Tyler Allgeier",
        "pos": "RB",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "RB",
        "team": "ARI"
       },
       {
@@ -6583,7 +6583,7 @@
        "name": "Matthew Golden",
        "pos": "WR",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "WR",
        "team": "GB"
       }
      ],
@@ -7744,7 +7744,7 @@
        "name": "Saquon Barkley",
        "pos": "RB",
        "pts": null,
-       "slot": "RB",
+       "slot": "BN",
        "team": "PHI"
       },
       {
@@ -7784,7 +7784,7 @@
        "name": "Jakobi Meyers",
        "pos": "WR",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "BN",
        "team": "JAX"
       },
       {
@@ -7884,7 +7884,7 @@
        "name": "Kyren Williams",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
+       "slot": "FLEX",
        "team": "LA"
       },
       {
@@ -7894,7 +7894,7 @@
        "name": "Jacory Croskey-Merritt",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
+       "slot": "RB",
        "team": "WAS"
       }
      ],
@@ -8281,5 +8281,5 @@
    ]
   }
  ],
- "updated": "2026-12-03T02:29:16+00:00"
+ "updated": "2026-12-03T08:38:23+00:00"
 }
