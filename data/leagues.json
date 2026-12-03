@@ -2421,16 +2421,6 @@
        "team": "WAS"
       },
       {
-       "espn_id": 4035687,
-       "espn_proj": 5.9,
-       "injury": "ACTIVE",
-       "name": "Michael Pittman Jr.",
-       "pos": "WR",
-       "pts": null,
-       "slot": "IR",
-       "team": "PIT"
-      },
-      {
        "espn_id": 4248528,
        "espn_proj": 15.14,
        "injury": "QUESTIONABLE",
@@ -2501,36 +2491,6 @@
        "team": "HOU"
       },
       {
-       "espn_id": 4429059,
-       "espn_proj": 7.25,
-       "injury": "ACTIVE",
-       "name": "Woody Marks",
-       "pos": "RB",
-       "pts": null,
-       "slot": "BN",
-       "team": "HOU"
-      },
-      {
-       "espn_id": 4723820,
-       "espn_proj": 0.0,
-       "injury": "OUT",
-       "name": "Omar Cooper Jr.",
-       "pos": "WR",
-       "pts": null,
-       "slot": "BN",
-       "team": "NYJ"
-      },
-      {
-       "espn_id": -16034,
-       "espn_proj": 5.64,
-       "injury": "NORMAL",
-       "name": "Texans D/ST",
-       "pos": "DST",
-       "pts": null,
-       "slot": "DST",
-       "team": "HOU"
-      },
-      {
        "espn_id": 4038815,
        "espn_proj": 8.13,
        "injury": "ACTIVE",
@@ -2549,6 +2509,36 @@
        "pts": null,
        "slot": "TE",
        "team": "WAS"
+      },
+      {
+       "espn_id": -16004,
+       "espn_proj": 7.07,
+       "injury": "NORMAL",
+       "name": "Bengals D/ST",
+       "pos": "DST",
+       "pts": null,
+       "slot": "DST",
+       "team": "CIN"
+      },
+      {
+       "espn_id": 4047650,
+       "espn_proj": 10.92,
+       "injury": "ACTIVE",
+       "name": "DK Metcalf",
+       "pos": "WR",
+       "pts": null,
+       "slot": "BN",
+       "team": "PIT"
+      },
+      {
+       "espn_id": 5081397,
+       "espn_proj": 9.68,
+       "injury": "ACTIVE",
+       "name": "Dylan Sampson",
+       "pos": "RB",
+       "pts": null,
+       "slot": "BN",
+       "team": "CLE"
       }
      ],
      "streak": "L1",
@@ -4718,7 +4708,7 @@
        "name": "Spencer Shrader",
        "pos": "K",
        "pts": null,
-       "slot": "K",
+       "slot": "BN",
        "team": "IND"
       },
       {
@@ -4758,7 +4748,7 @@
        "name": "Jake Bates",
        "pos": "K",
        "pts": null,
-       "slot": "BN",
+       "slot": "K",
        "team": "DET"
       }
      ],
@@ -4821,7 +4811,7 @@
        "name": "Quinshon Judkins",
        "pos": "RB",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "RB",
        "team": "CLE"
       },
       {
@@ -4831,7 +4821,7 @@
        "name": "Bhayshul Tuten",
        "pos": "RB",
        "pts": null,
-       "slot": "RB",
+       "slot": "BN",
        "team": "JAX"
       },
       {
@@ -4943,6 +4933,16 @@
        "pts": null,
        "slot": "K",
        "team": "TB"
+      },
+      {
+       "espn_id": 3116389,
+       "espn_proj": 9.03,
+       "injury": "ACTIVE",
+       "name": "Samaje Perine",
+       "pos": "RB",
+       "pts": null,
+       "slot": "FLEX",
+       "team": "CIN"
       }
      ],
      "streak": "L1",
@@ -7036,16 +7036,6 @@
        "team": "HOU"
       },
       {
-       "espn_id": 4360248,
-       "espn_proj": 8.32,
-       "injury": "ACTIVE",
-       "name": "Kyle Pitts Sr.",
-       "pos": "TE",
-       "pts": null,
-       "slot": "TE",
-       "team": "ATL"
-      },
-      {
        "espn_id": 3042519,
        "espn_proj": 10.95,
        "injury": "ACTIVE",
@@ -7072,7 +7062,7 @@
        "name": "Steelers D/ST",
        "pos": "DST",
        "pts": null,
-       "slot": "DST",
+       "slot": "BN",
        "team": "PIT"
       },
       {
@@ -7082,28 +7072,8 @@
        "name": "Jared Goff",
        "pos": "QB",
        "pts": null,
-       "slot": "BN",
+       "slot": "QB",
        "team": "DET"
-      },
-      {
-       "espn_id": 4569603,
-       "espn_proj": 0.0,
-       "injury": "INJURY_RESERVE",
-       "name": "Malik Washington",
-       "pos": "WR",
-       "pts": null,
-       "slot": "BN",
-       "team": "MIA"
-      },
-      {
-       "espn_id": -16003,
-       "espn_proj": 3.45,
-       "injury": "NORMAL",
-       "name": "Bears D/ST",
-       "pos": "DST",
-       "pts": null,
-       "slot": "BN",
-       "team": "CHI"
       },
       {
        "espn_id": 4571557,
@@ -7112,7 +7082,7 @@
        "name": "Spencer Shrader",
        "pos": "K",
        "pts": null,
-       "slot": "K",
+       "slot": "BN",
        "team": "IND"
       },
       {
@@ -7126,24 +7096,54 @@
        "team": "NYJ"
       },
       {
-       "espn_id": 4696044,
-       "espn_proj": 6.77,
+       "espn_id": 4360698,
+       "espn_proj": 16.0,
        "injury": "ACTIVE",
-       "name": "Kaelon Black",
+       "name": "Joe Milton III",
+       "pos": "QB",
+       "pts": null,
+       "slot": "BN",
+       "team": "PHI"
+      },
+      {
+       "espn_id": 2576336,
+       "espn_proj": 8.44,
+       "injury": "ACTIVE",
+       "name": "Ameer Abdullah",
        "pos": "RB",
        "pts": null,
        "slot": "FLEX",
-       "team": "SF"
+       "team": "JAX"
       },
       {
-       "espn_id": 3122840,
-       "espn_proj": 0.0,
-       "injury": "INJURY_RESERVE",
-       "name": "Deshaun Watson",
-       "pos": "QB",
+       "espn_id": 5082424,
+       "espn_proj": 10.11,
+       "injury": "ACTIVE",
+       "name": "Dominic Zvada",
+       "pos": "K",
        "pts": null,
-       "slot": "QB",
-       "team": "CLE"
+       "slot": "K",
+       "team": "NYG"
+      },
+      {
+       "espn_id": -16021,
+       "espn_proj": 6.98,
+       "injury": "NORMAL",
+       "name": "Eagles D/ST",
+       "pos": "DST",
+       "pts": null,
+       "slot": "DST",
+       "team": "PHI"
+      },
+      {
+       "espn_id": 4367209,
+       "espn_proj": 7.35,
+       "injury": "QUESTIONABLE",
+       "name": "Greg Dulcich",
+       "pos": "TE",
+       "pts": null,
+       "slot": "TE",
+       "team": "MIA"
       }
      ],
      "streak": "W1",
@@ -8281,5 +8281,5 @@
    ]
   }
  ],
- "updated": "2026-12-03T08:38:23+00:00"
+ "updated": "2026-12-03T14:20:34+00:00"
 }
