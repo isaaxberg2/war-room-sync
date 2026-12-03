@@ -2224,7 +2224,7 @@
        "name": "Derrick Henry",
        "pos": "RB",
        "pts": null,
-       "slot": "RB",
+       "slot": "BN",
        "team": "BAL"
       },
       {
@@ -2244,7 +2244,7 @@
        "name": "Kyren Williams",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
+       "slot": "RB",
        "team": "LA"
       },
       {
@@ -2274,7 +2274,7 @@
        "name": "Caleb Williams",
        "pos": "QB",
        "pts": null,
-       "slot": "QB",
+       "slot": "BN",
        "team": "CHI"
       },
       {
@@ -2314,7 +2314,7 @@
        "name": "Jared Goff",
        "pos": "QB",
        "pts": null,
-       "slot": "BN",
+       "slot": "QB",
        "team": "DET"
       },
       {
@@ -5474,14 +5474,14 @@
        "team": "MIN"
       },
       {
-       "espn_id": -16028,
-       "espn_proj": 4.71,
+       "espn_id": -16002,
+       "espn_proj": 7.47,
        "injury": "NORMAL",
-       "name": "Commanders D/ST",
+       "name": "Bills D/ST",
        "pos": "DST",
        "pts": null,
        "slot": "DST",
-       "team": "WAS"
+       "team": "BUF"
       }
      ],
      "streak": "W4",
@@ -8281,5 +8281,5 @@
    ]
   }
  ],
- "updated": "2026-12-03T14:20:34+00:00"
+ "updated": "2026-12-03T20:02:23+00:00"
 }
