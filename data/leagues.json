@@ -6527,16 +6527,6 @@
        "team": "TB"
       },
       {
-       "espn_id": 4371733,
-       "espn_proj": 0.0,
-       "injury": "INJURY_RESERVE",
-       "name": "Kenny Gainwell",
-       "pos": "RB",
-       "pts": null,
-       "slot": "BN",
-       "team": "TB"
-      },
-      {
        "espn_id": 4426502,
        "espn_proj": 15.12,
        "injury": "ACTIVE",
@@ -6585,6 +6575,16 @@
        "pts": null,
        "slot": "WR",
        "team": "GB"
+      },
+      {
+       "espn_id": 3116164,
+       "espn_proj": 8.29,
+       "injury": "ACTIVE",
+       "name": "Mike Gesicki",
+       "pos": "TE",
+       "pts": null,
+       "slot": "BN",
+       "team": "CIN"
       }
      ],
      "streak": "L2",
@@ -8291,5 +8291,5 @@
    ]
   }
  ],
- "updated": "2026-12-04T07:31:45+00:00"
+ "updated": "2026-12-04T13:28:56+00:00"
 }
