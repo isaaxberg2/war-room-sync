@@ -2107,7 +2107,7 @@
       {
        "espn_id": 12483,
        "espn_proj": 14.96,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Matthew Stafford",
        "pos": "QB",
        "pts": 13.2,
@@ -5243,7 +5243,7 @@
       {
        "espn_id": 12483,
        "espn_proj": 12.01,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Matthew Stafford",
        "pos": "QB",
        "pts": 10.24,
@@ -7780,7 +7780,7 @@
       {
        "espn_id": 12483,
        "espn_proj": 12.01,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Matthew Stafford",
        "pos": "QB",
        "pts": 10.24,
@@ -8291,5 +8291,5 @@
    ]
   }
  ],
- "updated": "2026-12-04T04:53:58+00:00"
+ "updated": "2026-12-04T07:31:45+00:00"
 }
