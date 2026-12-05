@@ -6577,14 +6577,14 @@
        "team": "GB"
       },
       {
-       "espn_id": 3116164,
-       "espn_proj": 6.8,
+       "espn_id": 4360248,
+       "espn_proj": 8.51,
        "injury": "ACTIVE",
-       "name": "Mike Gesicki",
+       "name": "Kyle Pitts Sr.",
        "pos": "TE",
        "pts": null,
        "slot": "TE",
-       "team": "CIN"
+       "team": "ATL"
       }
      ],
      "streak": "L2",
@@ -8291,5 +8291,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T07:20:38+00:00"
+ "updated": "2026-12-05T13:11:18+00:00"
 }
