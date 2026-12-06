@@ -625,27 +625,27 @@
      "away_live": 102.8,
      "away_pts": 0.0,
      "home": 3,
-     "home_live": 136.1,
+     "home_live": 138.1,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
     },
     {
      "away": 8,
-     "away_live": 97.0,
+     "away_live": 108.3,
      "away_pts": 0.0,
      "home": 5,
-     "home_live": 55.8,
+     "home_live": 56.8,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
     },
     {
      "away": 9,
-     "away_live": 50.6,
+     "away_live": 61.7,
      "away_pts": 0.0,
      "home": 4,
-     "home_live": 37.1,
+     "home_live": 40.1,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
@@ -655,17 +655,17 @@
      "away_live": 67.4,
      "away_pts": 0.0,
      "home": 11,
-     "home_live": 93.7,
+     "home_live": 126.3,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
     },
     {
      "away": 1,
-     "away_live": 125.5,
+     "away_live": 128.6,
      "away_pts": 0.0,
      "home": 7,
-     "home_live": 54.1,
+     "home_live": 56.1,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
@@ -972,7 +972,7 @@
        "injury": "ACTIVE",
        "name": "Jaylen Waddle",
        "pos": "WR",
-       "pts": 10.4,
+       "pts": 10.6,
        "slot": "BN",
        "team": "DEN"
       },
@@ -1022,7 +1022,7 @@
        "injury": "ACTIVE",
        "name": "Jordan Mason",
        "pos": "RB",
-       "pts": 7.5,
+       "pts": 7.7,
        "slot": "BN",
        "team": "MIN"
       },
@@ -1032,7 +1032,7 @@
        "injury": "ACTIVE",
        "name": "T.J. Hockenson",
        "pos": "TE",
-       "pts": 7.7,
+       "pts": 10.8,
        "slot": "TE",
        "team": "MIN"
       },
@@ -1042,7 +1042,7 @@
        "injury": "ACTIVE",
        "name": "Makai Lemon",
        "pos": "WR",
-       "pts": 2.9,
+       "pts": 5.1,
        "slot": "BN",
        "team": "PHI"
       },
@@ -1082,7 +1082,7 @@
        "injury": "ACTIVE",
        "name": "Jalen Coker",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 2.0,
        "slot": "BN",
        "team": "CAR"
       },
@@ -1235,7 +1235,7 @@
        "injury": "ACTIVE",
        "name": "Kirk Cousins",
        "pos": "QB",
-       "pts": 16.6,
+       "pts": 25.6,
        "slot": "BN",
        "team": "MIN"
       },
@@ -1438,7 +1438,7 @@
        "injury": "ACTIVE",
        "name": "DeMario Douglas",
        "pos": "WR",
-       "pts": 7.3,
+       "pts": 8.8,
        "slot": "BN",
        "team": "NE"
       },
@@ -1448,7 +1448,7 @@
        "injury": "NORMAL",
        "name": "Bills D/ST",
        "pos": "DST",
-       "pts": 4.0,
+       "pts": 6.0,
        "slot": "DST",
        "team": "BUF"
       },
@@ -1601,7 +1601,7 @@
        "injury": "ACTIVE",
        "name": "Bryce Young",
        "pos": "QB",
-       "pts": 1.0,
+       "pts": 4.0,
        "slot": "QB",
        "team": "CAR"
       },
@@ -1744,7 +1744,7 @@
        "injury": "ACTIVE",
        "name": "Hunter Henry",
        "pos": "TE",
-       "pts": 9.5,
+       "pts": 11.3,
        "slot": "BN",
        "team": "NE"
       },
@@ -1824,7 +1824,7 @@
        "injury": "ACTIVE",
        "name": "Tyler Bass",
        "pos": "K",
-       "pts": 5.0,
+       "pts": 6.0,
        "slot": "K",
        "team": "BUF"
       },
@@ -1867,7 +1867,7 @@
        "injury": "ACTIVE",
        "name": "James Cook III",
        "pos": "RB",
-       "pts": 2.1,
+       "pts": 2.9,
        "slot": "RB",
        "team": "BUF"
       },
@@ -1947,7 +1947,7 @@
        "injury": "ACTIVE",
        "name": "Chuba Hubbard",
        "pos": "RB",
-       "pts": 4.0,
+       "pts": 7.2,
        "slot": "RB",
        "team": "CAR"
       },
@@ -1977,7 +1977,7 @@
        "injury": "ACTIVE",
        "name": "Will Reichard",
        "pos": "K",
-       "pts": 10.0,
+       "pts": 11.0,
        "slot": "K",
        "team": "MIN"
       },
@@ -2007,7 +2007,7 @@
        "injury": "NORMAL",
        "name": "Vikings D/ST",
        "pos": "DST",
-       "pts": 11.0,
+       "pts": 8.0,
        "slot": "DST",
        "team": "MIN"
       },
@@ -2040,7 +2040,7 @@
        "injury": "ACTIVE",
        "name": "Saquon Barkley",
        "pos": "RB",
-       "pts": 22.7,
+       "pts": 28.8,
        "slot": "RB",
        "team": "PHI"
       },
@@ -2060,7 +2060,7 @@
        "injury": "ACTIVE",
        "name": "Rhamondre Stevenson",
        "pos": "RB",
-       "pts": 6.0,
+       "pts": 8.1,
        "slot": "RB",
        "team": "NE"
       },
@@ -2120,7 +2120,7 @@
        "injury": "NORMAL",
        "name": "Eagles D/ST",
        "pos": "DST",
-       "pts": 15.0,
+       "pts": 13.0,
        "slot": "DST",
        "team": "PHI"
       },
@@ -2190,7 +2190,7 @@
        "injury": "ACTIVE",
        "name": "DeVonta Smith",
        "pos": "WR",
-       "pts": 10.9,
+       "pts": 16.0,
        "slot": "WR",
        "team": "PHI"
       }
@@ -2283,7 +2283,7 @@
        "injury": "ACTIVE",
        "name": "Aaron Jones Sr.",
        "pos": "RB",
-       "pts": 3.5,
+       "pts": 14.6,
        "slot": "RB",
        "team": "MIN"
       },
@@ -2293,7 +2293,7 @@
        "injury": "ACTIVE",
        "name": "Dalton Kincaid",
        "pos": "TE",
-       "pts": 4.6,
+       "pts": 12.3,
        "slot": "BN",
        "team": "BUF"
       },
@@ -2639,7 +2639,7 @@
        "injury": "ACTIVE",
        "name": "Jonah Coleman",
        "pos": "RB",
-       "pts": 5.7,
+       "pts": 16.3,
        "slot": "RB",
        "team": "DEN"
       },
@@ -2649,7 +2649,7 @@
        "injury": "ACTIVE",
        "name": "Justin Jefferson",
        "pos": "WR",
-       "pts": 34.5,
+       "pts": 38.6,
        "slot": "WR",
        "team": "MIN"
       },
@@ -2659,7 +2659,7 @@
        "injury": "ACTIVE",
        "name": "Josh Allen",
        "pos": "QB",
-       "pts": 11.0,
+       "pts": 19.6,
        "slot": "QB",
        "team": "BUF"
       },
@@ -2719,7 +2719,7 @@
        "injury": "ACTIVE",
        "name": "Tyler Allgeier",
        "pos": "RB",
-       "pts": 15.9,
+       "pts": 25.2,
        "slot": "FLEX",
        "team": "ARI"
       },
@@ -3362,7 +3362,7 @@
     },
     {
      "away": 13,
-     "away_live": 90.16,
+     "away_live": 108.14,
      "away_pts": 0.0,
      "home": 12,
      "home_live": 47.8,
@@ -3372,17 +3372,17 @@
     },
     {
      "away": 8,
-     "away_live": 75.7,
+     "away_live": 79.9,
      "away_pts": 0.0,
      "home": 6,
-     "home_live": 83.92,
+     "home_live": 89.06,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
     },
     {
      "away": 14,
-     "away_live": 88.82,
+     "away_live": 97.12,
      "away_pts": 0.0,
      "home": 10,
      "home_live": 141.66,
@@ -3392,17 +3392,17 @@
     },
     {
      "away": 2,
-     "away_live": 86.7,
+     "away_live": 89.8,
      "away_pts": 0.0,
      "home": 1,
-     "home_live": 124.56,
+     "home_live": 141.36,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
     },
     {
      "away": 11,
-     "away_live": 108.32,
+     "away_live": 112.82,
      "away_pts": 0.0,
      "home": 4,
      "home_live": 78.44,
@@ -3692,7 +3692,7 @@
        "injury": "ACTIVE",
        "name": "DeVonta Smith",
        "pos": "WR",
-       "pts": 10.9,
+       "pts": 16.0,
        "slot": "FLEX",
        "team": "PHI"
       },
@@ -3762,7 +3762,7 @@
        "injury": "ACTIVE",
        "name": "T.J. Hockenson",
        "pos": "TE",
-       "pts": 7.7,
+       "pts": 10.8,
        "slot": "TE",
        "team": "MIN"
       },
@@ -3772,7 +3772,7 @@
        "injury": "ACTIVE",
        "name": "Jonah Coleman",
        "pos": "RB",
-       "pts": 5.7,
+       "pts": 16.3,
        "slot": "FLEX",
        "team": "DEN"
       },
@@ -3832,7 +3832,7 @@
        "injury": "NORMAL",
        "name": "Eagles D/ST",
        "pos": "DST",
-       "pts": 15.0,
+       "pts": 13.0,
        "slot": "DST",
        "team": "PHI"
       }
@@ -3915,7 +3915,7 @@
        "injury": "ACTIVE",
        "name": "Rhamondre Stevenson",
        "pos": "RB",
-       "pts": 6.0,
+       "pts": 8.1,
        "slot": "FLEX",
        "team": "NE"
       },
@@ -3995,7 +3995,7 @@
        "injury": "ACTIVE",
        "name": "Ryan Fitzgerald",
        "pos": "K",
-       "pts": 0.0,
+       "pts": 3.0,
        "slot": "K",
        "team": "CAR"
       },
@@ -4025,7 +4025,7 @@
        "injury": "NORMAL",
        "name": "Cardinals D/ST",
        "pos": "DST",
-       "pts": 3.0,
+       "pts": 1.0,
        "slot": "DST",
        "team": "ARI"
       }
@@ -4148,7 +4148,7 @@
        "injury": "ACTIVE",
        "name": "Mack Hollins",
        "pos": "WR",
-       "pts": 3.8,
+       "pts": 6.9,
        "slot": "BN",
        "team": "NE"
       },
@@ -4231,7 +4231,7 @@
        "injury": "ACTIVE",
        "name": "Saquon Barkley",
        "pos": "RB",
-       "pts": 22.7,
+       "pts": 23.8,
        "slot": "RB",
        "team": "PHI"
       },
@@ -4261,7 +4261,7 @@
        "injury": "ACTIVE",
        "name": "Jaylen Waddle",
        "pos": "WR",
-       "pts": 10.4,
+       "pts": 10.6,
        "slot": "WR",
        "team": "DEN"
       },
@@ -4321,7 +4321,7 @@
        "injury": "NORMAL",
        "name": "Patriots D/ST",
        "pos": "DST",
-       "pts": 8.0,
+       "pts": 5.0,
        "slot": "BN",
        "team": "NE"
       },
@@ -4331,7 +4331,7 @@
        "injury": "ACTIVE",
        "name": "Bryce Young",
        "pos": "QB",
-       "pts": 0.92,
+       "pts": 3.76,
        "slot": "QB",
        "team": "CAR"
       },
@@ -4351,7 +4351,7 @@
        "injury": "ACTIVE",
        "name": "Tyler Bass",
        "pos": "K",
-       "pts": 5.0,
+       "pts": 6.0,
        "slot": "K",
        "team": "BUF"
       },
@@ -4494,7 +4494,7 @@
        "injury": "ACTIVE",
        "name": "Chuba Hubbard",
        "pos": "RB",
-       "pts": 4.0,
+       "pts": 7.2,
        "slot": "RB",
        "team": "CAR"
       },
@@ -4504,7 +4504,7 @@
        "injury": "ACTIVE",
        "name": "Dalton Kincaid",
        "pos": "TE",
-       "pts": 4.6,
+       "pts": 12.3,
        "slot": "BN",
        "team": "BUF"
       },
@@ -4524,7 +4524,7 @@
        "injury": "ACTIVE",
        "name": "Bo Nix",
        "pos": "QB",
-       "pts": 14.94,
+       "pts": 22.42,
        "slot": "BN",
        "team": "DEN"
       },
@@ -4554,7 +4554,7 @@
        "injury": "ACTIVE",
        "name": "Will Reichard",
        "pos": "K",
-       "pts": 10.0,
+       "pts": 11.0,
        "slot": "K",
        "team": "MIN"
       },
@@ -4770,7 +4770,7 @@
        "injury": "ACTIVE",
        "name": "Justin Jefferson",
        "pos": "WR",
-       "pts": 29.5,
+       "pts": 33.6,
        "slot": "WR",
        "team": "MIN"
       },
@@ -4780,7 +4780,7 @@
        "injury": "ACTIVE",
        "name": "James Cook III",
        "pos": "RB",
-       "pts": 2.1,
+       "pts": 2.9,
        "slot": "RB",
        "team": "BUF"
       },
@@ -4910,7 +4910,7 @@
        "injury": "NORMAL",
        "name": "Vikings D/ST",
        "pos": "DST",
-       "pts": 11.0,
+       "pts": 8.0,
        "slot": "DST",
        "team": "MIN"
       },
@@ -4940,7 +4940,7 @@
        "injury": "ACTIVE",
        "name": "Caleb Douglas",
        "pos": "WR",
-       "pts": 8.4,
+       "pts": 11.0,
        "slot": "FLEX",
        "team": "MIA"
       }
@@ -5053,7 +5053,7 @@
        "injury": "ACTIVE",
        "name": "Jonathon Brooks",
        "pos": "RB",
-       "pts": 0.6,
+       "pts": 2.4,
        "slot": "IR",
        "team": "CAR"
       },
@@ -5166,7 +5166,7 @@
        "injury": "ACTIVE",
        "name": "Josh Allen",
        "pos": "QB",
-       "pts": 8.96,
+       "pts": 15.64,
        "slot": "QB",
        "team": "BUF"
       },
@@ -5196,7 +5196,7 @@
        "injury": "ACTIVE",
        "name": "Aaron Jones Sr.",
        "pos": "RB",
-       "pts": 3.5,
+       "pts": 14.6,
        "slot": "RB",
        "team": "MIN"
       },
@@ -5296,7 +5296,7 @@
        "injury": "ACTIVE",
        "name": "Jordan Mason",
        "pos": "RB",
-       "pts": 7.5,
+       "pts": 7.7,
        "slot": "FLEX",
        "team": "MIN"
       }
@@ -5399,7 +5399,7 @@
        "injury": "ACTIVE",
        "name": "Jalen Coker",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 2.0,
        "slot": "FLEX",
        "team": "CAR"
       },
@@ -5449,7 +5449,7 @@
        "injury": "ACTIVE",
        "name": "DeMario Douglas",
        "pos": "WR",
-       "pts": 7.3,
+       "pts": 8.8,
        "slot": "BN",
        "team": "NE"
       },
@@ -5459,7 +5459,7 @@
        "injury": "ACTIVE",
        "name": "Tyler Allgeier",
        "pos": "RB",
-       "pts": 15.9,
+       "pts": 20.2,
        "slot": "RB",
        "team": "ARI"
       },
@@ -5469,7 +5469,7 @@
        "injury": "ACTIVE",
        "name": "Kirk Cousins",
        "pos": "QB",
-       "pts": 13.44,
+       "pts": 20.04,
        "slot": "BN",
        "team": "MIN"
       },
@@ -5479,7 +5479,7 @@
        "injury": "NORMAL",
        "name": "Bills D/ST",
        "pos": "DST",
-       "pts": 4.0,
+       "pts": 6.0,
        "slot": "DST",
        "team": "BUF"
       }
@@ -6122,20 +6122,20 @@
     },
     {
      "away": 7,
-     "away_live": 110.86,
+     "away_live": 120.56,
      "away_pts": 0.0,
      "home": 6,
-     "home_live": 127.22,
+     "home_live": 135.22,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
     },
     {
      "away": 1,
-     "away_live": 135.14,
+     "away_live": 139.44,
      "away_pts": 0.0,
      "home": 10,
-     "home_live": 62.4,
+     "home_live": 73.9,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
@@ -6145,17 +6145,17 @@
      "away_live": 95.1,
      "away_pts": 0.0,
      "home": 4,
-     "home_live": 76.92,
+     "home_live": 86.02,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
     },
     {
      "away": 3,
-     "away_live": 118.66,
+     "away_live": 136.74,
      "away_pts": 0.0,
      "home": 5,
-     "home_live": 106.76,
+     "home_live": 107.76,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
@@ -6542,7 +6542,7 @@
        "injury": "ACTIVE",
        "name": "Tyler Allgeier",
        "pos": "RB",
-       "pts": 15.9,
+       "pts": 20.2,
        "slot": "RB",
        "team": "ARI"
       },
@@ -6695,7 +6695,7 @@
        "injury": "ACTIVE",
        "name": "Hunter Henry",
        "pos": "TE",
-       "pts": 9.5,
+       "pts": 11.3,
        "slot": "BN",
        "team": "NE"
       },
@@ -6798,7 +6798,7 @@
        "injury": "ACTIVE",
        "name": "Josh Allen",
        "pos": "QB",
-       "pts": 8.96,
+       "pts": 15.64,
        "slot": "QB",
        "team": "BUF"
       },
@@ -6938,7 +6938,7 @@
        "injury": "ACTIVE",
        "name": "RJ Harvey",
        "pos": "RB",
-       "pts": 6.2,
+       "pts": 17.6,
        "slot": "RB",
        "team": "DEN"
       },
@@ -7041,7 +7041,7 @@
        "injury": "ACTIVE",
        "name": "Aaron Jones Sr.",
        "pos": "RB",
-       "pts": 3.5,
+       "pts": 14.6,
        "slot": "RB",
        "team": "MIN"
       },
@@ -7051,7 +7051,7 @@
        "injury": "ACTIVE",
        "name": "Dalton Kincaid",
        "pos": "TE",
-       "pts": 4.6,
+       "pts": 12.3,
        "slot": "BN",
        "team": "BUF"
       },
@@ -7101,7 +7101,7 @@
        "injury": "ACTIVE",
        "name": "Joe Milton III",
        "pos": "QB",
-       "pts": 6.46,
+       "pts": 13.98,
        "slot": "BN",
        "team": "PHI"
       },
@@ -7131,7 +7131,7 @@
        "injury": "NORMAL",
        "name": "Eagles D/ST",
        "pos": "DST",
-       "pts": 15.0,
+       "pts": 13.0,
        "slot": "DST",
        "team": "PHI"
       },
@@ -7224,7 +7224,7 @@
        "injury": "ACTIVE",
        "name": "Jalen Coker",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 2.0,
        "slot": "BN",
        "team": "CAR"
       },
@@ -7264,7 +7264,7 @@
        "injury": "ACTIVE",
        "name": "Will Reichard",
        "pos": "K",
-       "pts": 10.0,
+       "pts": 11.0,
        "slot": "K",
        "team": "MIN"
       },
@@ -7357,7 +7357,7 @@
        "injury": "ACTIVE",
        "name": "James Cook III",
        "pos": "RB",
-       "pts": 2.1,
+       "pts": 2.9,
        "slot": "RB",
        "team": "BUF"
       },
@@ -7417,7 +7417,7 @@
        "injury": "ACTIVE",
        "name": "Justin Jefferson",
        "pos": "WR",
-       "pts": 29.5,
+       "pts": 33.6,
        "slot": "WR",
        "team": "MIN"
       },
@@ -7457,7 +7457,7 @@
        "injury": "ACTIVE",
        "name": "T.J. Hockenson",
        "pos": "TE",
-       "pts": 7.7,
+       "pts": 10.8,
        "slot": "FLEX",
        "team": "MIN"
       },
@@ -7620,7 +7620,7 @@
        "injury": "ACTIVE",
        "name": "Rhamondre Stevenson",
        "pos": "RB",
-       "pts": 6.0,
+       "pts": 8.1,
        "slot": "FLEX",
        "team": "NE"
       },
@@ -7670,7 +7670,7 @@
        "injury": "NORMAL",
        "name": "Vikings D/ST",
        "pos": "DST",
-       "pts": 11.0,
+       "pts": 8.0,
        "slot": "DST",
        "team": "MIN"
       },
@@ -7680,7 +7680,7 @@
        "injury": "ACTIVE",
        "name": "Jonah Coleman",
        "pos": "RB",
-       "pts": 5.7,
+       "pts": 16.3,
        "slot": "RB",
        "team": "DEN"
       },
@@ -7753,7 +7753,7 @@
        "injury": "ACTIVE",
        "name": "Saquon Barkley",
        "pos": "RB",
-       "pts": 22.7,
+       "pts": 23.8,
        "slot": "BN",
        "team": "PHI"
       },
@@ -8036,7 +8036,7 @@
        "injury": "ACTIVE",
        "name": "Jaylen Waddle",
        "pos": "WR",
-       "pts": 10.4,
+       "pts": 10.6,
        "slot": "BN",
        "team": "DEN"
       },
@@ -8129,7 +8129,7 @@
        "injury": "ACTIVE",
        "name": "DeVonta Smith",
        "pos": "WR",
-       "pts": 10.9,
+       "pts": 16.0,
        "slot": "WR",
        "team": "PHI"
       },
@@ -8159,7 +8159,7 @@
        "injury": "ACTIVE",
        "name": "Chuba Hubbard",
        "pos": "RB",
-       "pts": 4.0,
+       "pts": 7.2,
        "slot": "RB",
        "team": "CAR"
       },
@@ -8179,7 +8179,7 @@
        "injury": "ACTIVE",
        "name": "Jordan Mason",
        "pos": "RB",
-       "pts": 7.5,
+       "pts": 7.7,
        "slot": "FLEX",
        "team": "MIN"
       },
@@ -8209,7 +8209,7 @@
        "injury": "ACTIVE",
        "name": "Tyler Bass",
        "pos": "K",
-       "pts": 5.0,
+       "pts": 6.0,
        "slot": "K",
        "team": "BUF"
       },
@@ -8219,7 +8219,7 @@
        "injury": "ACTIVE",
        "name": "Caleb Douglas",
        "pos": "WR",
-       "pts": 8.4,
+       "pts": 11.0,
        "slot": "BN",
        "team": "MIA"
       },
@@ -8269,7 +8269,7 @@
        "injury": "NORMAL",
        "name": "Bills D/ST",
        "pos": "DST",
-       "pts": 4.0,
+       "pts": 6.0,
        "slot": "DST",
        "team": "BUF"
       },
@@ -8291,5 +8291,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T22:59:23+00:00"
+ "updated": "2026-12-06T23:40:22+00:00"
 }
