@@ -622,7 +622,7 @@
     },
     {
      "away": 2,
-     "away_live": 28.2,
+     "away_live": 28.1,
      "away_pts": 0.0,
      "home": 3,
      "home_live": 15.1,
@@ -662,10 +662,10 @@
     },
     {
      "away": 1,
-     "away_live": 50.6,
+     "away_live": 59.4,
      "away_pts": 0.0,
      "home": 7,
-     "home_live": 6.4,
+     "home_live": 9.0,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
@@ -942,7 +942,7 @@
        "injury": "ACTIVE",
        "name": "Jahmyr Gibbs",
        "pos": "RB",
-       "pts": 2.7,
+       "pts": 2.5,
        "slot": "RB",
        "team": "DET"
       },
@@ -992,7 +992,7 @@
        "injury": "ACTIVE",
        "name": "Carnell Tate",
        "pos": "WR",
-       "pts": 16.9,
+       "pts": 25.9,
        "slot": "WR",
        "team": "TEN"
       },
@@ -1225,7 +1225,7 @@
        "injury": "ACTIVE",
        "name": "Chase Brown",
        "pos": "RB",
-       "pts": 1.4,
+       "pts": 1.3,
        "slot": "RB",
        "team": "CIN"
       },
@@ -1967,7 +1967,7 @@
        "injury": "ACTIVE",
        "name": "Trevor Lawrence",
        "pos": "QB",
-       "pts": 0.0,
+       "pts": 2.6,
        "slot": "QB",
        "team": "JAX"
       },
@@ -1987,7 +1987,7 @@
        "injury": "ACTIVE",
        "name": "Jordyn Tyson",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 3.0,
        "slot": "BN",
        "team": "NO"
       },
@@ -2050,7 +2050,7 @@
        "injury": "ACTIVE",
        "name": "Bucky Irving",
        "pos": "RB",
-       "pts": 0.9,
+       "pts": 1.2,
        "slot": "BN",
        "team": "TB"
       },
@@ -2080,7 +2080,7 @@
        "injury": "ACTIVE",
        "name": "Jakobi Meyers",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 1.8,
        "slot": "BN",
        "team": "JAX"
       },
@@ -3362,7 +3362,7 @@
     },
     {
      "away": 13,
-     "away_live": 13.3,
+     "away_live": 13.2,
      "away_pts": 0.0,
      "home": 12,
      "home_live": 22.5,
@@ -3372,17 +3372,17 @@
     },
     {
      "away": 8,
-     "away_live": 27.7,
+     "away_live": 31.7,
      "away_pts": 0.0,
      "home": 6,
-     "home_live": 18.6,
+     "home_live": 20.4,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
     },
     {
      "away": 14,
-     "away_live": 7.3,
+     "away_live": 7.6,
      "away_pts": 0.0,
      "home": 10,
      "home_live": 14.16,
@@ -3392,10 +3392,10 @@
     },
     {
      "away": 2,
-     "away_live": 27.36,
+     "away_live": 28.84,
      "away_pts": 0.0,
      "home": 1,
-     "home_live": 23.9,
+     "home_live": 26.62,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
@@ -3662,7 +3662,7 @@
        "injury": "ACTIVE",
        "name": "Jahmyr Gibbs",
        "pos": "RB",
-       "pts": 2.7,
+       "pts": 2.5,
        "slot": "RB",
        "team": "DET"
       },
@@ -3732,7 +3732,7 @@
        "injury": "ACTIVE",
        "name": "Trevor Lawrence",
        "pos": "QB",
-       "pts": 0.2,
+       "pts": 3.12,
        "slot": "QB",
        "team": "JAX"
       },
@@ -3792,7 +3792,7 @@
        "injury": "ACTIVE",
        "name": "Jordyn Tyson",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 3.0,
        "slot": "BN",
        "team": "NO"
       },
@@ -4005,7 +4005,7 @@
        "injury": "ACTIVE",
        "name": "Cam Ward",
        "pos": "QB",
-       "pts": 7.56,
+       "pts": 9.04,
        "slot": "QB",
        "team": "TEN"
       },
@@ -4381,7 +4381,7 @@
        "injury": "ACTIVE",
        "name": "Jakobi Meyers",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 1.8,
        "slot": "WR",
        "team": "JAX"
       }
@@ -4464,7 +4464,7 @@
        "injury": "ACTIVE",
        "name": "Carnell Tate",
        "pos": "WR",
-       "pts": 16.9,
+       "pts": 20.9,
        "slot": "FLEX",
        "team": "TEN"
       },
@@ -5156,7 +5156,7 @@
        "injury": "ACTIVE",
        "name": "Chase Brown",
        "pos": "RB",
-       "pts": 1.4,
+       "pts": 1.3,
        "slot": "RB",
        "team": "CIN"
       },
@@ -5349,7 +5349,7 @@
        "injury": "ACTIVE",
        "name": "Bucky Irving",
        "pos": "RB",
-       "pts": 0.9,
+       "pts": 1.2,
        "slot": "RB",
        "team": "TB"
       },
@@ -6122,10 +6122,10 @@
     },
     {
      "away": 7,
-     "away_live": 32.8,
+     "away_live": 35.72,
      "away_pts": 0.0,
      "home": 6,
-     "home_live": 23.6,
+     "home_live": 23.4,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
@@ -6152,10 +6152,10 @@
     },
     {
      "away": 3,
-     "away_live": 32.4,
+     "away_live": 36.4,
      "away_pts": 0.0,
      "home": 5,
-     "home_live": 8.16,
+     "home_live": 8.36,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
@@ -6808,7 +6808,7 @@
        "injury": "ACTIVE",
        "name": "Carnell Tate",
        "pos": "WR",
-       "pts": 16.9,
+       "pts": 20.9,
        "slot": "FLEX",
        "team": "TEN"
       },
@@ -6908,7 +6908,7 @@
        "injury": "ACTIVE",
        "name": "Devin Singletary",
        "pos": "RB",
-       "pts": 1.6,
+       "pts": 2.8,
        "slot": "BN",
        "team": "NYG"
       },
@@ -7184,7 +7184,7 @@
        "injury": "ACTIVE",
        "name": "Bucky Irving",
        "pos": "RB",
-       "pts": 0.9,
+       "pts": 1.2,
        "slot": "RB",
        "team": "TB"
       },
@@ -7254,7 +7254,7 @@
        "injury": "ACTIVE",
        "name": "Chase Brown",
        "pos": "RB",
-       "pts": 1.4,
+       "pts": 1.3,
        "slot": "FLEX",
        "team": "CIN"
       },
@@ -7427,7 +7427,7 @@
        "injury": "ACTIVE",
        "name": "Jordyn Tyson",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 3.0,
        "slot": "BN",
        "team": "NO"
       },
@@ -7437,7 +7437,7 @@
        "injury": "ACTIVE",
        "name": "Jahmyr Gibbs",
        "pos": "RB",
-       "pts": 2.7,
+       "pts": 2.5,
        "slot": "RB",
        "team": "DET"
       },
@@ -7527,7 +7527,7 @@
        "injury": "ACTIVE",
        "name": "Cam Ward",
        "pos": "QB",
-       "pts": 7.56,
+       "pts": 9.04,
        "slot": "BN",
        "team": "TEN"
       }
@@ -7640,7 +7640,7 @@
        "injury": "ACTIVE",
        "name": "Trevor Lawrence",
        "pos": "QB",
-       "pts": 0.2,
+       "pts": 3.12,
        "slot": "QB",
        "team": "JAX"
       },
@@ -7793,7 +7793,7 @@
        "injury": "ACTIVE",
        "name": "Jakobi Meyers",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 1.8,
        "slot": "BN",
        "team": "JAX"
       },
@@ -8291,5 +8291,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T18:24:48+00:00"
+ "updated": "2026-12-06T18:26:34+00:00"
 }
