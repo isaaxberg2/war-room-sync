@@ -1,4 +1,4 @@
-"""War Room sync robot v4 (v4: also saves ESPN's current-week projections, refreshed each run; runs on GitHub Actions; Nov 12, 2026: v2 added live points, every player's injury status, streaks;
+"""War Room sync robot v5 (v5, Dec 6, 2026: also saves every team's weekly lineup with ESPN points and projections, data/lineup_history.json, so the War Room can grade lineups against the best possible one; v4: v4: also saves ESPN's current-week projections, refreshed each run; runs on GitHub Actions; Nov 12, 2026: v2 added live points, every player's injury status, streaks;
 v3 adds ESPN's projections for past weeks (data/espn_history.json) so the War Room can test whose projections are more accurate).
 
 Every run it saves, into data/:
@@ -142,6 +142,45 @@ def history(lid, cur):
     return {k: len(v) for k, v in H.items()}
 
 
+def lineup_history(lid, cur):
+    """v5: every team's lineup for each week (ESPN slot, ESPN points, ESPN projection), from ESPN's box scores.
+    Finished weeks are fetched once and kept; the current week is refreshed every run. Saved in data/lineup_history.json."""
+    F = 'data/lineup_history.json'
+    LH = json.load(open(F)) if os.path.exists(F) else {}
+    mine = LH.setdefault(str(lid), {})
+    got = {}
+    for w in range(1, int(cur) + 1):
+        if w < int(cur) and mine.get(str(w)): continue
+        try:
+            r = get(f'{BASE}/segments/0/leagues/{lid}', params=[('view', 'mMatchup'), ('view', 'mMatchupScore'), ('scoringPeriodId', w)]).json()
+        except Exception as e:
+            print('lineup history', lid, 'week', w, 'skipped:', e); continue
+        wk = {}
+        for m in r.get('schedule', []):
+            if m.get('matchupPeriodId') != w: continue
+            for side in ('home', 'away'):
+                t = m.get(side) or {}
+                ros = t.get('rosterForCurrentScoringPeriod') or t.get('rosterForMatchupPeriod') or {}
+                rows = []
+                for e in ros.get('entries', []):
+                    pe = e.get('playerPoolEntry') or {}; p = pe.get('player') or {}
+                    proj = act = None
+                    for st in p.get('stats') or []:
+                        if st.get('scoringPeriodId') == w and st.get('statSplitTypeId') in (1, None):
+                            if st.get('statSourceId') == 1: proj = st.get('appliedTotal')
+                            elif st.get('statSourceId') == 0: act = st.get('appliedTotal')
+                    if act is None: act = pe.get('appliedStatTotal')
+                    rows.append(dict(name=p.get('fullName'), pos=POS.get(p.get('defaultPositionId')), team=TEAM.get(p.get('proTeamId'), ''),
+                                     slot=SLOT.get(e.get('lineupSlotId'), str(e.get('lineupSlotId'))),
+                                     pts=None if act is None else round(act, 2), proj=None if proj is None else round(proj, 2)))
+                if rows and t.get('teamId') is not None:
+                    wk[str(t['teamId'])] = dict(total=t.get('totalPoints'), roster=rows)
+        if wk: mine[str(w)] = wk
+        got[w] = len(wk)
+    json.dump(LH, open(F, 'w'), separators=(',', ':'), sort_keys=True)
+    return {k: len(v) for k, v in sorted(mine.items(), key=lambda x: int(x[0]))}
+
+
 def main():
     status = dict(ran=NOW.isoformat(timespec='seconds'), season=SEASON, cookies=bool(COOKIES), leagues={}, players=None, photos=None)
     out = []
@@ -154,6 +193,10 @@ def main():
         except Exception as e:
             status['leagues'][L.get('name') or lid] = f'ERROR {e}'
     if out: json.dump(dict(updated=status['ran'], leagues=out), open('data/leagues.json', 'w'), indent=1, sort_keys=True)
+    status['lineups'] = {}
+    for x in out:   # v5: weekly lineups for every team (a failure here never stops the rest of the run)
+        try: status['lineups'][x['name']] = lineup_history(x['id'], x['current_week'] or 1)
+        except Exception as e: status['lineups'][x['name']] = f'ERROR {e}'
     std = next((x for x in out if x.get('ppr') == 1 and next((sc['points'] for sc in x['scoring'] if sc['stat'] == 4), 4) == 4), None)   # a standard full-PPR league
     if std:
         try: status['history'] = history(std['id'], std['current_week'] or 1)
