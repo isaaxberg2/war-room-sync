@@ -2714,16 +2714,6 @@
        "team": "JAX"
       },
       {
-       "espn_id": 4430539,
-       "espn_proj": 0.0,
-       "injury": "OUT",
-       "name": "Brenton Strange",
-       "pos": "TE",
-       "pts": null,
-       "slot": "TE",
-       "team": "JAX"
-      },
-      {
        "espn_id": 4373626,
        "espn_proj": 14.01,
        "injury": "ACTIVE",
@@ -2732,6 +2722,16 @@
        "pts": null,
        "slot": "FLEX",
        "team": "ARI"
+      },
+      {
+       "espn_id": 4367209,
+       "espn_proj": 7.5,
+       "injury": "ACTIVE",
+       "name": "Greg Dulcich",
+       "pos": "TE",
+       "pts": null,
+       "slot": "TE",
+       "team": "MIA"
       }
      ],
      "streak": "L1",
@@ -4994,7 +4994,7 @@
        "name": "Malik Nabers",
        "pos": "WR",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "BN",
        "team": "NYG"
       },
       {
@@ -5064,7 +5064,7 @@
        "name": "Zach Charbonnet",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
+       "slot": "FLEX",
        "team": "SEA"
       },
       {
@@ -7581,7 +7581,7 @@
        "name": "Tee Higgins",
        "pos": "WR",
        "pts": null,
-       "slot": "BN",
+       "slot": "WR",
        "team": "CIN"
       },
       {
@@ -7591,7 +7591,7 @@
        "name": "Ladd McConkey",
        "pos": "WR",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "BN",
        "team": "LAC"
       },
       {
@@ -7601,7 +7601,7 @@
        "name": "Luther Burden III",
        "pos": "WR",
        "pts": null,
-       "slot": "WR",
+       "slot": "FLEX",
        "team": "CHI"
       },
       {
@@ -8291,5 +8291,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T01:19:45+00:00"
+ "updated": "2026-12-06T07:19:57+00:00"
 }
