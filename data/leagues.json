@@ -645,14 +645,14 @@
      "away_live": 69.6,
      "away_pts": 0.0,
      "home": 4,
-     "home_live": 62.1,
+     "home_live": 66.3,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
     },
     {
      "away": 10,
-     "away_live": 67.4,
+     "away_live": 69.6,
      "away_pts": 0.0,
      "home": 11,
      "home_live": 149.1,
@@ -1265,7 +1265,7 @@
        "injury": "NORMAL",
        "name": "Steelers D/ST",
        "pos": "DST",
-       "pts": null,
+       "pts": 10.0,
        "slot": "BN",
        "team": "PIT"
       },
@@ -1418,7 +1418,7 @@
        "injury": "ACTIVE",
        "name": "Chris Boswell",
        "pos": "K",
-       "pts": null,
+       "pts": 0.0,
        "slot": "K",
        "team": "PIT"
       },
@@ -1561,7 +1561,7 @@
        "injury": "ACTIVE",
        "name": "Jaylen Warren",
        "pos": "RB",
-       "pts": null,
+       "pts": 4.2,
        "slot": "RB",
        "team": "PIT"
       },
@@ -1621,7 +1621,7 @@
        "injury": "ACTIVE",
        "name": "Tank Dell",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "HOU"
       },
@@ -1794,7 +1794,7 @@
        "injury": "ACTIVE",
        "name": "Roman Wilson",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "IR",
        "team": "PIT"
       },
@@ -1927,7 +1927,7 @@
        "injury": "ACTIVE",
        "name": "Marvin Harrison Jr.",
        "pos": "WR",
-       "pts": null,
+       "pts": 5.3,
        "slot": "BN",
        "team": "HOU"
       },
@@ -2333,7 +2333,7 @@
        "injury": "ACTIVE",
        "name": "C.J. Stroud",
        "pos": "QB",
-       "pts": null,
+       "pts": 1.0,
        "slot": "BN",
        "team": "HOU"
       },
@@ -2396,7 +2396,7 @@
        "injury": "ACTIVE",
        "name": "Nico Collins",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "WR",
        "team": "HOU"
       },
@@ -2486,7 +2486,7 @@
        "injury": "ACTIVE",
        "name": "David Montgomery",
        "pos": "RB",
-       "pts": null,
+       "pts": 2.2,
        "slot": "RB",
        "team": "HOU"
       },
@@ -2496,7 +2496,7 @@
        "injury": "ACTIVE",
        "name": "Rico Dowdle",
        "pos": "RB",
-       "pts": null,
+       "pts": 0.3,
        "slot": "BN",
        "team": "PIT"
       },
@@ -2526,7 +2526,7 @@
        "injury": "ACTIVE",
        "name": "DK Metcalf",
        "pos": "WR",
-       "pts": null,
+       "pts": 2.7,
        "slot": "BN",
        "team": "PIT"
       },
@@ -2589,7 +2589,7 @@
        "injury": "ACTIVE",
        "name": "Ka'imi Fairbairn",
        "pos": "K",
-       "pts": null,
+       "pts": 0.0,
        "slot": "K",
        "team": "HOU"
       },
@@ -3365,17 +3365,17 @@
      "away_live": 139.88,
      "away_pts": 0.0,
      "home": 12,
-     "home_live": 48.9,
+     "home_live": 51.1,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
     },
     {
      "away": 8,
-     "away_live": 87.9,
+     "away_live": 97.9,
      "away_pts": 0.0,
      "home": 6,
-     "home_live": 106.5,
+     "home_live": 110.7,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
@@ -3392,7 +3392,7 @@
     },
     {
      "away": 2,
-     "away_live": 104.3,
+     "away_live": 107.0,
      "away_pts": 0.0,
      "home": 1,
      "home_live": 136.36,
@@ -3402,10 +3402,10 @@
     },
     {
      "away": 11,
-     "away_live": 129.52,
+     "away_live": 131.12,
      "away_pts": 0.0,
      "home": 4,
-     "home_live": 78.44,
+     "home_live": 88.44,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
@@ -3782,7 +3782,7 @@
        "injury": "ACTIVE",
        "name": "Ka'imi Fairbairn",
        "pos": "K",
-       "pts": null,
+       "pts": 0.0,
        "slot": "K",
        "team": "HOU"
       },
@@ -3875,7 +3875,7 @@
        "injury": "ACTIVE",
        "name": "Nico Collins",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "FLEX",
        "team": "HOU"
       },
@@ -3925,7 +3925,7 @@
        "injury": "ACTIVE",
        "name": "DK Metcalf",
        "pos": "WR",
-       "pts": null,
+       "pts": 2.7,
        "slot": "WR",
        "team": "PIT"
       },
@@ -4118,7 +4118,7 @@
        "injury": "NORMAL",
        "name": "Steelers D/ST",
        "pos": "DST",
-       "pts": null,
+       "pts": 10.0,
        "slot": "DST",
        "team": "PIT"
       },
@@ -4128,7 +4128,7 @@
        "injury": "ACTIVE",
        "name": "Chris Boswell",
        "pos": "K",
-       "pts": null,
+       "pts": 0.0,
        "slot": "K",
        "team": "PIT"
       },
@@ -4158,7 +4158,7 @@
        "injury": "ACTIVE",
        "name": "Xavier Hutchinson",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "HOU"
       },
@@ -4271,7 +4271,7 @@
        "injury": "ACTIVE",
        "name": "Marvin Harrison Jr.",
        "pos": "WR",
-       "pts": null,
+       "pts": 5.3,
        "slot": "BN",
        "team": "HOU"
       },
@@ -4281,7 +4281,7 @@
        "injury": "ACTIVE",
        "name": "Jaylen Warren",
        "pos": "RB",
-       "pts": null,
+       "pts": 4.2,
        "slot": "RB",
        "team": "PIT"
       },
@@ -4514,7 +4514,7 @@
        "injury": "NORMAL",
        "name": "Texans D/ST",
        "pos": "DST",
-       "pts": null,
+       "pts": 10.0,
        "slot": "DST",
        "team": "HOU"
       },
@@ -4727,7 +4727,7 @@
        "injury": "ACTIVE",
        "name": "Tank Dell",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "HOU"
       },
@@ -4890,7 +4890,7 @@
        "injury": "ACTIVE",
        "name": "Pat Freiermuth",
        "pos": "TE",
-       "pts": null,
+       "pts": 1.6,
        "slot": "TE",
        "team": "PIT"
       },
@@ -5013,7 +5013,7 @@
        "injury": "ACTIVE",
        "name": "David Montgomery",
        "pos": "RB",
-       "pts": null,
+       "pts": 2.2,
        "slot": "RB",
        "team": "HOU"
       },
@@ -5083,7 +5083,7 @@
        "injury": "ACTIVE",
        "name": "C.J. Stroud",
        "pos": "QB",
-       "pts": null,
+       "pts": 1.44,
        "slot": "BN",
        "team": "HOU"
       },
@@ -5206,7 +5206,7 @@
        "injury": "ACTIVE",
        "name": "Woody Marks",
        "pos": "RB",
-       "pts": null,
+       "pts": 0.4,
        "slot": "BN",
        "team": "HOU"
       },
@@ -6112,7 +6112,7 @@
     },
     {
      "away": 2,
-     "away_live": 29.9,
+     "away_live": 46.8,
      "away_pts": 0.0,
      "home": 8,
      "home_live": 53.52,
@@ -6492,7 +6492,7 @@
        "injury": "ACTIVE",
        "name": "David Montgomery",
        "pos": "RB",
-       "pts": null,
+       "pts": 2.2,
        "slot": "BN",
        "team": "HOU"
       },
@@ -6635,7 +6635,7 @@
        "injury": "ACTIVE",
        "name": "DK Metcalf",
        "pos": "WR",
-       "pts": null,
+       "pts": 2.7,
        "slot": "FLEX",
        "team": "PIT"
       },
@@ -6655,7 +6655,7 @@
        "injury": "ACTIVE",
        "name": "Jaylen Warren",
        "pos": "RB",
-       "pts": null,
+       "pts": 4.2,
        "slot": "RB",
        "team": "PIT"
       },
@@ -6685,7 +6685,7 @@
        "injury": "NORMAL",
        "name": "Texans D/ST",
        "pos": "DST",
-       "pts": null,
+       "pts": 10.0,
        "slot": "DST",
        "team": "HOU"
       },
@@ -6828,7 +6828,7 @@
        "injury": "ACTIVE",
        "name": "Tank Dell",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "HOU"
       },
@@ -6948,7 +6948,7 @@
        "injury": "ACTIVE",
        "name": "Chris Boswell",
        "pos": "K",
-       "pts": null,
+       "pts": 0.0,
        "slot": "K",
        "team": "PIT"
       }
@@ -6991,7 +6991,7 @@
        "injury": "ACTIVE",
        "name": "Nico Collins",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "WR",
        "team": "HOU"
       },
@@ -7031,7 +7031,7 @@
        "injury": "ACTIVE",
        "name": "Marvin Harrison Jr.",
        "pos": "WR",
-       "pts": null,
+       "pts": 5.3,
        "slot": "BN",
        "team": "HOU"
       },
@@ -7061,7 +7061,7 @@
        "injury": "NORMAL",
        "name": "Steelers D/ST",
        "pos": "DST",
-       "pts": null,
+       "pts": 10.0,
        "slot": "BN",
        "team": "PIT"
       },
@@ -7324,7 +7324,7 @@
        "injury": "ACTIVE",
        "name": "Woody Marks",
        "pos": "RB",
-       "pts": null,
+       "pts": 0.4,
        "slot": "BN",
        "team": "HOU"
       },
@@ -7334,7 +7334,7 @@
        "injury": "ACTIVE",
        "name": "Rico Dowdle",
        "pos": "RB",
-       "pts": null,
+       "pts": 0.3,
        "slot": "BN",
        "team": "PIT"
       }
@@ -7487,7 +7487,7 @@
        "injury": "ACTIVE",
        "name": "C.J. Stroud",
        "pos": "QB",
-       "pts": null,
+       "pts": 1.44,
        "slot": "BN",
        "team": "HOU"
       },
@@ -7660,7 +7660,7 @@
        "injury": "ACTIVE",
        "name": "Ka'imi Fairbairn",
        "pos": "K",
-       "pts": null,
+       "pts": 0.0,
        "slot": "K",
        "team": "HOU"
       },
@@ -8291,5 +8291,5 @@
    ]
   }
  ],
- "updated": "2026-12-07T01:22:50+00:00"
+ "updated": "2026-12-07T02:00:37+00:00"
 }
