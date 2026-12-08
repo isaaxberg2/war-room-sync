@@ -3392,7 +3392,7 @@
     },
     {
      "away": 2,
-     "away_live": 118.7,
+     "away_live": 116.7,
      "away_pts": 0.0,
      "home": 1,
      "home_live": 139.36,
@@ -4025,7 +4025,7 @@
        "injury": "NORMAL",
        "name": "Cardinals D/ST",
        "pos": "DST",
-       "pts": 8.0,
+       "pts": 6.0,
        "slot": "DST",
        "team": "ARI"
       }
@@ -8291,5 +8291,5 @@
    ]
   }
  ],
- "updated": "2026-12-08T04:23:53+00:00"
+ "updated": "2026-12-08T05:29:02+00:00"
 }
