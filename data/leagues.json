@@ -622,7 +622,7 @@
     },
     {
      "away": 2,
-     "away_live": 111.8,
+     "away_live": 112.3,
      "away_pts": 0.0,
      "home": 3,
      "home_live": 145.2,
@@ -632,10 +632,10 @@
     },
     {
      "away": 8,
-     "away_live": 110.8,
+     "away_live": 112.4,
      "away_pts": 0.0,
      "home": 5,
-     "home_live": 79.9,
+     "home_live": 98.3,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
@@ -645,14 +645,14 @@
      "away_live": 71.4,
      "away_pts": 0.0,
      "home": 4,
-     "home_live": 73.8,
+     "home_live": 84.3,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
     },
     {
      "away": 10,
-     "away_live": 80.8,
+     "away_live": 83.8,
      "away_pts": 0.0,
      "home": 11,
      "home_live": 152.1,
@@ -662,10 +662,10 @@
     },
     {
      "away": 1,
-     "away_live": 128.6,
+     "away_live": 133.6,
      "away_pts": 0.0,
      "home": 7,
-     "home_live": 89.4,
+     "home_live": 95.6,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
@@ -1102,7 +1102,7 @@
        "injury": "ACTIVE",
        "name": "Sam Darnold",
        "pos": "QB",
-       "pts": 0.0,
+       "pts": 5.0,
        "slot": "QB",
        "team": "SEA"
       }
@@ -1185,7 +1185,7 @@
        "injury": "ACTIVE",
        "name": "Dak Prescott",
        "pos": "QB",
-       "pts": 9.0,
+       "pts": 9.5,
        "slot": "QB",
        "team": "DAL"
       },
@@ -1478,7 +1478,7 @@
        "injury": "ACTIVE",
        "name": "Ryan Flournoy",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 1.4,
        "slot": "BN",
        "team": "DAL"
       }
@@ -1651,7 +1651,7 @@
        "injury": "ACTIVE",
        "name": "AJ Barner",
        "pos": "TE",
-       "pts": 0.0,
+       "pts": 10.5,
        "slot": "TE",
        "team": "SEA"
       }
@@ -1754,7 +1754,7 @@
        "injury": "ACTIVE",
        "name": "Zach Charbonnet",
        "pos": "RB",
-       "pts": 0.4,
+       "pts": 18.8,
        "slot": "RB",
        "team": "SEA"
       },
@@ -1877,7 +1877,7 @@
        "injury": "ACTIVE",
        "name": "CeeDee Lamb",
        "pos": "WR",
-       "pts": 13.7,
+       "pts": 19.4,
        "slot": "WR",
        "team": "DAL"
       },
@@ -1887,7 +1887,7 @@
        "injury": "ACTIVE",
        "name": "Javonte Williams",
        "pos": "RB",
-       "pts": 2.2,
+       "pts": 2.7,
        "slot": "FLEX",
        "team": "DAL"
       },
@@ -2150,7 +2150,7 @@
        "injury": "ACTIVE",
        "name": "George Pickens",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 1.6,
        "slot": "WR",
        "team": "DAL"
       },
@@ -2303,7 +2303,7 @@
        "injury": "NORMAL",
        "name": "Seahawks D/ST",
        "pos": "DST",
-       "pts": 8.0,
+       "pts": 9.0,
        "slot": "BN",
        "team": "SEA"
       },
@@ -2446,7 +2446,7 @@
        "injury": "ACTIVE",
        "name": "Brandon Aubrey",
        "pos": "K",
-       "pts": 1.0,
+       "pts": 4.0,
        "slot": "K",
        "team": "DAL"
       },
@@ -3365,14 +3365,14 @@
      "away_live": 139.88,
      "away_pts": 0.0,
      "home": 12,
-     "home_live": 59.0,
+     "home_live": 77.4,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
     },
     {
      "away": 8,
-     "away_live": 98.78,
+     "away_live": 98.56,
      "away_pts": 0.0,
      "home": 6,
      "home_live": 118.2,
@@ -3382,7 +3382,7 @@
     },
     {
      "away": 14,
-     "away_live": 114.42,
+     "away_live": 124.72,
      "away_pts": 0.0,
      "home": 10,
      "home_live": 141.66,
@@ -3405,7 +3405,7 @@
      "away_live": 142.32,
      "away_pts": 0.0,
      "home": 4,
-     "home_live": 95.64,
+     "home_live": 96.14,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
@@ -4068,7 +4068,7 @@
        "injury": "ACTIVE",
        "name": "Javonte Williams",
        "pos": "RB",
-       "pts": 2.2,
+       "pts": 2.7,
        "slot": "FLEX",
        "team": "DAL"
       },
@@ -4484,7 +4484,7 @@
        "injury": "ACTIVE",
        "name": "Dak Prescott",
        "pos": "QB",
-       "pts": 6.88,
+       "pts": 6.66,
        "slot": "QB",
        "team": "DAL"
       },
@@ -5063,7 +5063,7 @@
        "injury": "ACTIVE",
        "name": "Zach Charbonnet",
        "pos": "RB",
-       "pts": 0.4,
+       "pts": 18.8,
        "slot": "FLEX",
        "team": "SEA"
       },
@@ -5113,7 +5113,7 @@
        "injury": "ACTIVE",
        "name": "Ryan Flournoy",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 1.4,
        "slot": "BN",
        "team": "DAL"
       },
@@ -5319,7 +5319,7 @@
        "injury": "ACTIVE",
        "name": "CeeDee Lamb",
        "pos": "WR",
-       "pts": 13.7,
+       "pts": 19.4,
        "slot": "WR",
        "team": "DAL"
       },
@@ -5329,7 +5329,7 @@
        "injury": "ACTIVE",
        "name": "George Pickens",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 1.6,
        "slot": "WR",
        "team": "DAL"
       },
@@ -5369,7 +5369,7 @@
        "injury": "ACTIVE",
        "name": "Brandon Aubrey",
        "pos": "K",
-       "pts": 1.0,
+       "pts": 4.0,
        "slot": "K",
        "team": "DAL"
       },
@@ -6112,10 +6112,10 @@
     },
     {
      "away": 2,
-     "away_live": 57.7,
+     "away_live": 58.2,
      "away_pts": 0.0,
      "home": 8,
-     "home_live": 79.02,
+     "home_live": 77.72,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
@@ -6125,7 +6125,7 @@
      "away_live": 129.06,
      "away_pts": 0.0,
      "home": 6,
-     "home_live": 154.32,
+     "home_live": 172.72,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
@@ -6135,14 +6135,14 @@
      "away_live": 143.04,
      "away_pts": 0.0,
      "home": 10,
-     "home_live": 104.04,
+     "home_live": 117.94,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
     },
     {
      "away": 9,
-     "away_live": 102.98,
+     "away_live": 105.76,
      "away_pts": 0.0,
      "home": 4,
      "home_live": 95.92,
@@ -6155,7 +6155,7 @@
      "away_live": 150.88,
      "away_pts": 0.0,
      "home": 5,
-     "home_live": 109.76,
+     "home_live": 111.36,
      "home_pts": 0.0,
      "week": 13,
      "winner": "UNDECIDED"
@@ -6755,7 +6755,7 @@
        "injury": "ACTIVE",
        "name": "Javonte Williams",
        "pos": "RB",
-       "pts": 2.2,
+       "pts": 2.7,
        "slot": "RB",
        "team": "DAL"
       },
@@ -6818,7 +6818,7 @@
        "injury": "NORMAL",
        "name": "Seahawks D/ST",
        "pos": "DST",
-       "pts": 8.0,
+       "pts": 9.0,
        "slot": "BN",
        "team": "SEA"
       },
@@ -7174,7 +7174,7 @@
        "injury": "ACTIVE",
        "name": "George Pickens",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 1.6,
        "slot": "WR",
        "team": "DAL"
       },
@@ -7407,7 +7407,7 @@
        "injury": "ACTIVE",
        "name": "Zach Charbonnet",
        "pos": "RB",
-       "pts": 0.4,
+       "pts": 18.8,
        "slot": "FLEX",
        "team": "SEA"
       },
@@ -7813,7 +7813,7 @@
        "injury": "ACTIVE",
        "name": "CeeDee Lamb",
        "pos": "WR",
-       "pts": 13.7,
+       "pts": 19.4,
        "slot": "WR",
        "team": "DAL"
       },
@@ -7863,7 +7863,7 @@
        "injury": "NORMAL",
        "name": "Cowboys D/ST",
        "pos": "DST",
-       "pts": 10.0,
+       "pts": 3.0,
        "slot": "DST",
        "team": "DAL"
       },
@@ -7956,7 +7956,7 @@
        "injury": "ACTIVE",
        "name": "Brandon Aubrey",
        "pos": "K",
-       "pts": 1.0,
+       "pts": 4.0,
        "slot": "K",
        "team": "DAL"
       },
@@ -7966,7 +7966,7 @@
        "injury": "ACTIVE",
        "name": "Dak Prescott",
        "pos": "QB",
-       "pts": 6.88,
+       "pts": 6.66,
        "slot": "QB",
        "team": "DAL"
       },
@@ -8249,7 +8249,7 @@
        "injury": "ACTIVE",
        "name": "Sam Darnold",
        "pos": "QB",
-       "pts": 0.64,
+       "pts": 4.04,
        "slot": "QB",
        "team": "SEA"
       },
@@ -8259,7 +8259,7 @@
        "injury": "ACTIVE",
        "name": "AJ Barner",
        "pos": "TE",
-       "pts": 0.0,
+       "pts": 10.5,
        "slot": "TE",
        "team": "SEA"
       },
@@ -8291,5 +8291,5 @@
    ]
   }
  ],
- "updated": "2026-12-08T01:25:09+00:00"
+ "updated": "2026-12-08T02:14:21+00:00"
 }
