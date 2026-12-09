@@ -1385,7 +1385,7 @@
       {
        "espn_id": 4429205,
        "espn_proj": 10.27,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Jordan Addison",
        "pos": "WR",
        "pts": null,
@@ -1874,7 +1874,7 @@
       {
        "espn_id": 4241389,
        "espn_proj": 0.0,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "CeeDee Lamb",
        "pos": "WR",
        "pts": null,
@@ -1884,7 +1884,7 @@
       {
        "espn_id": 4361579,
        "espn_proj": 0.0,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Javonte Williams",
        "pos": "RB",
        "pts": null,
@@ -3819,7 +3819,7 @@
       {
        "espn_id": 4429205,
        "espn_proj": 9.73,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Jordan Addison",
        "pos": "WR",
        "pts": null,
@@ -4065,7 +4065,7 @@
       {
        "espn_id": 4361579,
        "espn_proj": 0.0,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Javonte Williams",
        "pos": "RB",
        "pts": null,
@@ -5316,11 +5316,11 @@
       {
        "espn_id": 4241389,
        "espn_proj": 0.0,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "CeeDee Lamb",
        "pos": "WR",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "BN",
        "team": "DAL"
       },
       {
@@ -5330,7 +5330,7 @@
        "name": "George Pickens",
        "pos": "WR",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "BN",
        "team": "DAL"
       },
       {
@@ -5420,7 +5420,7 @@
        "name": "Braelon Allen",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
+       "slot": "FLEX",
        "team": "NYJ"
       },
       {
@@ -5440,7 +5440,7 @@
        "name": "DeMario Douglas",
        "pos": "WR",
        "pts": null,
-       "slot": "BN",
+       "slot": "FLEX",
        "team": "NE"
       },
       {
@@ -6652,7 +6652,7 @@
       {
        "espn_id": 4429205,
        "espn_proj": 9.73,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Jordan Addison",
        "pos": "WR",
        "pts": null,
@@ -6742,7 +6742,7 @@
       {
        "espn_id": 4361579,
        "espn_proj": 0.0,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Javonte Williams",
        "pos": "RB",
        "pts": null,
@@ -7790,7 +7790,7 @@
       {
        "espn_id": 4241389,
        "espn_proj": 0.0,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "CeeDee Lamb",
        "pos": "WR",
        "pts": null,
@@ -8271,5 +8271,5 @@
    ]
   }
  ],
- "updated": "2026-12-08T19:09:11+00:00"
+ "updated": "2026-12-09T01:28:17+00:00"
 }
