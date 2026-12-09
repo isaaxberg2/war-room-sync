@@ -2012,14 +2012,14 @@
        "team": "MIN"
       },
       {
-       "espn_id": 8439,
-       "espn_proj": 0.0,
+       "espn_id": 4688380,
+       "espn_proj": 20.35,
        "injury": "ACTIVE",
-       "name": "Aaron Rodgers",
+       "name": "Cam Ward",
        "pos": "QB",
        "pts": null,
        "slot": "BN",
-       "team": "FA"
+       "team": "TEN"
       }
      ],
      "streak": "L1",
@@ -2684,16 +2684,6 @@
        "team": "CHI"
       },
       {
-       "espn_id": -16027,
-       "espn_proj": 6.18,
-       "injury": "NORMAL",
-       "name": "Buccaneers D/ST",
-       "pos": "DST",
-       "pts": null,
-       "slot": "DST",
-       "team": "TB"
-      },
-      {
        "espn_id": 4575131,
        "espn_proj": 10.82,
        "injury": "ACTIVE",
@@ -2702,16 +2692,6 @@
        "pts": null,
        "slot": "BN",
        "team": "WAS"
-      },
-      {
-       "espn_id": 4362619,
-       "espn_proj": 4.37,
-       "injury": "ACTIVE",
-       "name": "Chris Rodriguez Jr.",
-       "pos": "RB",
-       "pts": null,
-       "slot": "BN",
-       "team": "JAX"
       },
       {
        "espn_id": 4373626,
@@ -2732,6 +2712,26 @@
        "pts": null,
        "slot": "TE",
        "team": "MIA"
+      },
+      {
+       "espn_id": 4600981,
+       "espn_proj": 10.05,
+       "injury": "ACTIVE",
+       "name": "Pat Bryant",
+       "pos": "WR",
+       "pts": null,
+       "slot": "BN",
+       "team": "DEN"
+      },
+      {
+       "espn_id": -16003,
+       "espn_proj": 8.24,
+       "injury": "NORMAL",
+       "name": "Bears D/ST",
+       "pos": "DST",
+       "pts": null,
+       "slot": "DST",
+       "team": "CHI"
       }
      ],
      "streak": "W1",
@@ -3807,34 +3807,34 @@
        "team": "WAS"
       },
       {
-       "espn_id": 4362619,
-       "espn_proj": 4.26,
-       "injury": "ACTIVE",
-       "name": "Chris Rodriguez Jr.",
-       "pos": "RB",
-       "pts": null,
-       "slot": "BN",
-       "team": "JAX"
-      },
-      {
-       "espn_id": 4429205,
-       "espn_proj": 9.73,
-       "injury": "ACTIVE",
-       "name": "Jordan Addison",
-       "pos": "WR",
-       "pts": null,
-       "slot": "BN",
-       "team": "MIN"
-      },
-      {
-       "espn_id": -16021,
-       "espn_proj": 5.04,
+       "espn_id": -16003,
+       "espn_proj": 8.24,
        "injury": "NORMAL",
-       "name": "Eagles D/ST",
+       "name": "Bears D/ST",
        "pos": "DST",
        "pts": null,
        "slot": "DST",
-       "team": "PHI"
+       "team": "CHI"
+      },
+      {
+       "espn_id": 4600981,
+       "espn_proj": 9.8,
+       "injury": "ACTIVE",
+       "name": "Pat Bryant",
+       "pos": "WR",
+       "pts": null,
+       "slot": "BN",
+       "team": "DEN"
+      },
+      {
+       "espn_id": 4912274,
+       "espn_proj": 2.6,
+       "injury": "ACTIVE",
+       "name": "Sione Vaki",
+       "pos": "RB",
+       "pts": null,
+       "slot": "BN",
+       "team": "DET"
       }
      ],
      "streak": "W9",
@@ -4984,7 +4984,7 @@
        "name": "Trey McBride",
        "pos": "TE",
        "pts": null,
-       "slot": "TE",
+       "slot": "BN",
        "team": "ARI"
       },
       {
@@ -5108,14 +5108,14 @@
        "team": "DAL"
       },
       {
-       "espn_id": 4597500,
-       "espn_proj": 9.78,
+       "espn_id": 3046439,
+       "espn_proj": 7.06,
        "injury": "ACTIVE",
-       "name": "Adonai Mitchell",
-       "pos": "WR",
+       "name": "Hunter Henry",
+       "pos": "TE",
        "pts": null,
-       "slot": "BN",
-       "team": "NYJ"
+       "slot": "TE",
+       "team": "NE"
       }
      ],
      "streak": "L5",
@@ -5414,16 +5414,6 @@
        "team": "NYJ"
       },
       {
-       "espn_id": 3054850,
-       "espn_proj": 2.92,
-       "injury": "ACTIVE",
-       "name": "Alvin Kamara",
-       "pos": "RB",
-       "pts": null,
-       "slot": "BN",
-       "team": "NO"
-      },
-      {
        "espn_id": 4427095,
        "espn_proj": 8.28,
        "injury": "QUESTIONABLE",
@@ -5462,6 +5452,26 @@
        "pts": null,
        "slot": "DST",
        "team": "BUF"
+      },
+      {
+       "espn_id": 3124679,
+       "espn_proj": 10.7,
+       "injury": "ACTIVE",
+       "name": "Jason Sanders",
+       "pos": "K",
+       "pts": null,
+       "slot": "BN",
+       "team": "NYJ"
+      },
+      {
+       "espn_id": 4568490,
+       "espn_proj": 11.05,
+       "injury": "ACTIVE",
+       "name": "RJ Harvey",
+       "pos": "RB",
+       "pts": null,
+       "slot": "BN",
+       "team": "DEN"
       }
      ],
      "streak": "L1",
@@ -7675,24 +7685,24 @@
        "team": "LV"
       },
       {
-       "espn_id": 4879194,
-       "espn_proj": 5.39,
+       "espn_id": 4600981,
+       "espn_proj": 9.8,
        "injury": "ACTIVE",
-       "name": "Josh Cameron",
+       "name": "Pat Bryant",
        "pos": "WR",
        "pts": null,
        "slot": "BN",
-       "team": "JAX"
+       "team": "DEN"
       },
       {
-       "espn_id": -16009,
-       "espn_proj": 3.93,
-       "injury": "NORMAL",
-       "name": "Packers D/ST",
-       "pos": "DST",
+       "espn_id": 4912274,
+       "espn_proj": 2.6,
+       "injury": "ACTIVE",
+       "name": "Sione Vaki",
+       "pos": "RB",
        "pts": null,
        "slot": "BN",
-       "team": "GB"
+       "team": "DET"
       }
      ],
      "streak": "L2",
@@ -8154,16 +8164,6 @@
        "team": "MIN"
       },
       {
-       "espn_id": 4683062,
-       "espn_proj": 5.96,
-       "injury": "ACTIVE",
-       "name": "Xavier Worthy",
-       "pos": "WR",
-       "pts": null,
-       "slot": "BN",
-       "team": "KC"
-      },
-      {
        "espn_id": 4569559,
        "espn_proj": 8.55,
        "injury": "ACTIVE",
@@ -8214,16 +8214,6 @@
        "team": "LA"
       },
       {
-       "espn_id": 3912547,
-       "espn_proj": 12.9,
-       "injury": "ACTIVE",
-       "name": "Sam Darnold",
-       "pos": "QB",
-       "pts": null,
-       "slot": "QB",
-       "team": "SEA"
-      },
-      {
        "espn_id": 4576297,
        "espn_proj": 8.55,
        "injury": "ACTIVE",
@@ -8234,16 +8224,6 @@
        "team": "SEA"
       },
       {
-       "espn_id": -16002,
-       "espn_proj": 5.84,
-       "injury": "NORMAL",
-       "name": "Bills D/ST",
-       "pos": "DST",
-       "pts": null,
-       "slot": "DST",
-       "team": "BUF"
-      },
-      {
        "espn_id": 4682648,
        "espn_proj": 9.49,
        "injury": "ACTIVE",
@@ -8252,6 +8232,36 @@
        "pts": null,
        "slot": "BN",
        "team": "NYG"
+      },
+      {
+       "espn_id": 4685720,
+       "espn_proj": 17.68,
+       "injury": "ACTIVE",
+       "name": "Bryce Young",
+       "pos": "QB",
+       "pts": null,
+       "slot": "QB",
+       "team": "CAR"
+      },
+      {
+       "espn_id": -16003,
+       "espn_proj": 8.24,
+       "injury": "NORMAL",
+       "name": "Bears D/ST",
+       "pos": "DST",
+       "pts": null,
+       "slot": "DST",
+       "team": "CHI"
+      },
+      {
+       "espn_id": 4361432,
+       "espn_proj": 9.21,
+       "injury": "ACTIVE",
+       "name": "Romeo Doubs",
+       "pos": "WR",
+       "pts": null,
+       "slot": "BN",
+       "team": "NE"
       }
      ],
      "streak": "L1",
@@ -8261,5 +8271,5 @@
    ]
   }
  ],
- "updated": "2026-12-09T07:55:39+00:00"
+ "updated": "2026-12-09T13:47:08+00:00"
 }
