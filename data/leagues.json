@@ -5048,16 +5048,6 @@
        "team": "WAS"
       },
       {
-       "espn_id": 4678008,
-       "espn_proj": 5.35,
-       "injury": "ACTIVE",
-       "name": "Jonathon Brooks",
-       "pos": "RB",
-       "pts": null,
-       "slot": "IR",
-       "team": "CAR"
-      },
-      {
        "espn_id": 4426385,
        "espn_proj": 17.49,
        "injury": "ACTIVE",
@@ -8271,5 +8261,5 @@
    ]
   }
  ],
- "updated": "2026-12-09T01:28:17+00:00"
+ "updated": "2026-12-09T07:55:39+00:00"
 }
