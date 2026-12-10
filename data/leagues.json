@@ -2407,7 +2407,7 @@
        "name": "Emeka Egbuka",
        "pos": "WR",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "WR",
        "team": "TB"
       },
       {
@@ -2417,7 +2417,7 @@
        "name": "Jayden Daniels",
        "pos": "QB",
        "pts": null,
-       "slot": "QB",
+       "slot": "BN",
        "team": "WAS"
       },
       {
@@ -2427,7 +2427,7 @@
        "name": "Christian Watson",
        "pos": "WR",
        "pts": null,
-       "slot": "WR",
+       "slot": "FLEX",
        "team": "GB"
       },
       {
@@ -2447,7 +2447,7 @@
        "name": "Brandon Aubrey",
        "pos": "K",
        "pts": null,
-       "slot": "K",
+       "slot": "BN",
        "team": "DAL"
       },
       {
@@ -2467,7 +2467,7 @@
        "name": "Patrick Mahomes",
        "pos": "QB",
        "pts": null,
-       "slot": "BN",
+       "slot": "QB",
        "team": "KC"
       },
       {
@@ -2477,18 +2477,8 @@
        "name": "Braelon Allen",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
-       "team": "NYJ"
-      },
-      {
-       "espn_id": 4035538,
-       "espn_proj": 0.0,
-       "injury": "INJURY_RESERVE",
-       "name": "David Montgomery",
-       "pos": "RB",
-       "pts": null,
        "slot": "RB",
-       "team": "HOU"
+       "team": "NYJ"
       },
       {
        "espn_id": 4038815,
@@ -2511,16 +2501,6 @@
        "team": "WAS"
       },
       {
-       "espn_id": -16004,
-       "espn_proj": 3.36,
-       "injury": "NORMAL",
-       "name": "Bengals D/ST",
-       "pos": "DST",
-       "pts": null,
-       "slot": "DST",
-       "team": "CIN"
-      },
-      {
        "espn_id": 4047650,
        "espn_proj": 10.49,
        "injury": "ACTIVE",
@@ -2539,6 +2519,26 @@
        "pts": null,
        "slot": "BN",
        "team": "CLE"
+      },
+      {
+       "espn_id": -16005,
+       "espn_proj": 7.14,
+       "injury": "NORMAL",
+       "name": "Browns D/ST",
+       "pos": "DST",
+       "pts": null,
+       "slot": "DST",
+       "team": "CLE"
+      },
+      {
+       "espn_id": 3124679,
+       "espn_proj": 10.6,
+       "injury": "ACTIVE",
+       "name": "Jason Sanders",
+       "pos": "K",
+       "pts": null,
+       "slot": "K",
+       "team": "NYJ"
       }
      ],
      "streak": "L2",
@@ -4069,7 +4069,7 @@
        "name": "Javonte Williams",
        "pos": "RB",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "BN",
        "team": "DAL"
       },
       {
@@ -4099,7 +4099,7 @@
        "name": "Joe Burrow",
        "pos": "QB",
        "pts": null,
-       "slot": "QB",
+       "slot": "BN",
        "team": "CIN"
       },
       {
@@ -4139,7 +4139,7 @@
        "name": "Jordan Love",
        "pos": "QB",
        "pts": null,
-       "slot": "BN",
+       "slot": "QB",
        "team": "GB"
       },
       {
@@ -4179,7 +4179,7 @@
        "name": "Dylan Sampson",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
+       "slot": "FLEX",
        "team": "CLE"
       },
       {
@@ -8271,5 +8271,5 @@
    ]
   }
  ],
- "updated": "2026-12-10T01:48:10+00:00"
+ "updated": "2026-12-10T08:02:25+00:00"
 }
