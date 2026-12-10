@@ -1003,7 +1003,7 @@
        "name": "Joe Burrow",
        "pos": "QB",
        "pts": null,
-       "slot": "QB",
+       "slot": "BN",
        "team": "CIN"
       },
       {
@@ -1067,16 +1067,6 @@
        "team": "TEN"
       },
       {
-       "espn_id": 5082424,
-       "espn_proj": 8.27,
-       "injury": "ACTIVE",
-       "name": "Dominic Zvada",
-       "pos": "K",
-       "pts": null,
-       "slot": "K",
-       "team": "NYG"
-      },
-      {
        "espn_id": 4695883,
        "espn_proj": 11.67,
        "injury": "ACTIVE",
@@ -1097,14 +1087,24 @@
        "team": "DEN"
       },
       {
-       "espn_id": 3912547,
-       "espn_proj": 15.85,
+       "espn_id": 4837248,
+       "espn_proj": 22.72,
        "injury": "ACTIVE",
-       "name": "Sam Darnold",
+       "name": "Fernando Mendoza",
        "pos": "QB",
        "pts": null,
-       "slot": "BN",
-       "team": "SEA"
+       "slot": "QB",
+       "team": "LV"
+      },
+      {
+       "espn_id": 17427,
+       "espn_proj": 9.02,
+       "injury": "ACTIVE",
+       "name": "Cairo Santos",
+       "pos": "K",
+       "pts": null,
+       "slot": "K",
+       "team": "CHI"
       }
      ],
      "streak": "W5",
@@ -1136,7 +1136,7 @@
        "name": "Ashton Jeanty",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
+       "slot": "RB",
        "team": "LV"
       },
       {
@@ -1186,7 +1186,7 @@
        "name": "Dak Prescott",
        "pos": "QB",
        "pts": null,
-       "slot": "QB",
+       "slot": "BN",
        "team": "DAL"
       },
       {
@@ -1226,7 +1226,7 @@
        "name": "Chase Brown",
        "pos": "RB",
        "pts": null,
-       "slot": "RB",
+       "slot": "BN",
        "team": "CIN"
       },
       {
@@ -1236,7 +1236,7 @@
        "name": "Kirk Cousins",
        "pos": "QB",
        "pts": null,
-       "slot": "BN",
+       "slot": "QB",
        "team": "MIN"
       },
       {
@@ -1246,7 +1246,7 @@
        "name": "Spencer Shrader",
        "pos": "K",
        "pts": null,
-       "slot": "BN",
+       "slot": "K",
        "team": "IND"
       },
       {
@@ -1286,7 +1286,7 @@
        "name": "Drew Stevens",
        "pos": "K",
        "pts": null,
-       "slot": "K",
+       "slot": "BN",
        "team": "WAS"
       }
      ],
@@ -1715,7 +1715,7 @@
        "name": "TreVeyon Henderson",
        "pos": "RB",
        "pts": null,
-       "slot": "IR",
+       "slot": "BN",
        "team": "NE"
       },
       {
@@ -1759,16 +1759,6 @@
        "team": "SEA"
       },
       {
-       "espn_id": 4360689,
-       "espn_proj": 0.0,
-       "injury": "OUT",
-       "name": "Tyler Shough",
-       "pos": "QB",
-       "pts": null,
-       "slot": "QB",
-       "team": "NO"
-      },
-      {
        "espn_id": 4239993,
        "espn_proj": 14.17,
        "injury": "QUESTIONABLE",
@@ -1787,16 +1777,6 @@
        "pts": null,
        "slot": "RB",
        "team": "LAC"
-      },
-      {
-       "espn_id": 4431492,
-       "espn_proj": 2.41,
-       "injury": "ACTIVE",
-       "name": "Roman Wilson",
-       "pos": "WR",
-       "pts": null,
-       "slot": "IR",
-       "team": "PIT"
       },
       {
        "espn_id": 4431452,
@@ -1839,14 +1819,14 @@
        "team": "BUF"
       },
       {
-       "espn_id": 5081432,
-       "espn_proj": 0.0,
-       "injury": "OUT",
-       "name": "Antonio Williams",
-       "pos": "WR",
+       "espn_id": 4426338,
+       "espn_proj": 21.57,
+       "injury": "ACTIVE",
+       "name": "Bo Nix",
+       "pos": "QB",
        "pts": null,
-       "slot": "BN",
-       "team": "WAS"
+       "slot": "QB",
+       "team": "DEN"
       }
      ],
      "streak": "L4",
@@ -1868,7 +1848,7 @@
        "name": "James Cook III",
        "pos": "RB",
        "pts": null,
-       "slot": "RB",
+       "slot": "FLEX",
        "team": "BUF"
       },
       {
@@ -1878,7 +1858,7 @@
        "name": "CeeDee Lamb",
        "pos": "WR",
        "pts": null,
-       "slot": "WR",
+       "slot": "BN",
        "team": "DAL"
       },
       {
@@ -1888,7 +1868,7 @@
        "name": "Javonte Williams",
        "pos": "RB",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "BN",
        "team": "DAL"
       },
       {
@@ -1898,7 +1878,7 @@
        "name": "Zay Flowers",
        "pos": "WR",
        "pts": null,
-       "slot": "BN",
+       "slot": "WR",
        "team": "BAL"
       },
       {
@@ -1908,7 +1888,7 @@
        "name": "Quinshon Judkins",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
+       "slot": "RB",
        "team": "CLE"
       },
       {
@@ -1928,7 +1908,7 @@
        "name": "Marvin Harrison Jr.",
        "pos": "WR",
        "pts": null,
-       "slot": "BN",
+       "slot": "WR",
        "team": "HOU"
       },
       {
@@ -1968,7 +1948,7 @@
        "name": "Trevor Lawrence",
        "pos": "QB",
        "pts": null,
-       "slot": "QB",
+       "slot": "BN",
        "team": "JAX"
       },
       {
@@ -1998,7 +1978,7 @@
        "name": "Devaughn Vele",
        "pos": "WR",
        "pts": null,
-       "slot": "WR",
+       "slot": "BN",
        "team": "NO"
       },
       {
@@ -2018,7 +1998,7 @@
        "name": "Cam Ward",
        "pos": "QB",
        "pts": null,
-       "slot": "BN",
+       "slot": "QB",
        "team": "TEN"
       }
      ],
@@ -4608,7 +4588,7 @@
        "name": "A.J. Brown",
        "pos": "WR",
        "pts": null,
-       "slot": "BN",
+       "slot": "IR",
        "team": "NE"
       },
       {
@@ -4688,7 +4668,7 @@
        "name": "Broncos D/ST",
        "pos": "DST",
        "pts": null,
-       "slot": "DST",
+       "slot": "BN",
        "team": "DEN"
       },
       {
@@ -4718,7 +4698,7 @@
        "name": "Caleb Williams",
        "pos": "QB",
        "pts": null,
-       "slot": "QB",
+       "slot": "BN",
        "team": "CHI"
       },
       {
@@ -4732,24 +4712,34 @@
        "team": "HOU"
       },
       {
-       "espn_id": 4837248,
-       "espn_proj": 18.0,
+       "espn_id": 4429084,
+       "espn_proj": 16.5,
        "injury": "ACTIVE",
-       "name": "Fernando Mendoza",
+       "name": "Anthony Richardson Sr.",
        "pos": "QB",
        "pts": null,
-       "slot": "BN",
-       "team": "LV"
+       "slot": "QB",
+       "team": "IND"
       },
       {
-       "espn_id": 4689936,
-       "espn_proj": 11.08,
+       "espn_id": -16026,
+       "espn_proj": 8.06,
+       "injury": "NORMAL",
+       "name": "Seahawks D/ST",
+       "pos": "DST",
+       "pts": null,
+       "slot": "DST",
+       "team": "SEA"
+      },
+      {
+       "espn_id": 4038441,
+       "espn_proj": 10.33,
        "injury": "ACTIVE",
-       "name": "Jake Bates",
-       "pos": "K",
+       "name": "Justice Hill",
+       "pos": "RB",
        "pts": null,
        "slot": "BN",
-       "team": "DET"
+       "team": "BAL"
       }
      ],
      "streak": "W1",
@@ -6779,7 +6769,7 @@
        "name": "Trey McBride",
        "pos": "TE",
        "pts": null,
-       "slot": "TE",
+       "slot": "BN",
        "team": "ARI"
       },
       {
@@ -6809,7 +6799,7 @@
        "name": "Seahawks D/ST",
        "pos": "DST",
        "pts": null,
-       "slot": "BN",
+       "slot": "DST",
        "team": "SEA"
       },
       {
@@ -6879,18 +6869,8 @@
        "name": "Matt Gay",
        "pos": "K",
        "pts": null,
-       "slot": "BN",
+       "slot": "K",
        "team": "LV"
-      },
-      {
-       "espn_id": 4040761,
-       "espn_proj": 2.39,
-       "injury": "ACTIVE",
-       "name": "Devin Singletary",
-       "pos": "RB",
-       "pts": null,
-       "slot": "BN",
-       "team": "NYG"
       },
       {
        "espn_id": 4038441,
@@ -6909,7 +6889,7 @@
        "name": "49ers D/ST",
        "pos": "DST",
        "pts": null,
-       "slot": "DST",
+       "slot": "BN",
        "team": "SF"
       },
       {
@@ -6939,8 +6919,18 @@
        "name": "Chris Boswell",
        "pos": "K",
        "pts": null,
-       "slot": "K",
+       "slot": "BN",
        "team": "PIT"
+      },
+      {
+       "espn_id": 3121023,
+       "espn_proj": 7.67,
+       "injury": "QUESTIONABLE",
+       "name": "Dallas Goedert",
+       "pos": "TE",
+       "pts": null,
+       "slot": "TE",
+       "team": "PHI"
       }
      ],
      "streak": "W2",
@@ -7052,7 +7042,7 @@
        "name": "Steelers D/ST",
        "pos": "DST",
        "pts": null,
-       "slot": "BN",
+       "slot": "DST",
        "team": "PIT"
       },
       {
@@ -7072,7 +7062,7 @@
        "name": "Spencer Shrader",
        "pos": "K",
        "pts": null,
-       "slot": "BN",
+       "slot": "K",
        "team": "IND"
       },
       {
@@ -7082,7 +7072,7 @@
        "name": "Adonai Mitchell",
        "pos": "WR",
        "pts": null,
-       "slot": "BN",
+       "slot": "FLEX",
        "team": "NYJ"
       },
       {
@@ -7102,7 +7092,7 @@
        "name": "Ameer Abdullah",
        "pos": "RB",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "BN",
        "team": "JAX"
       },
       {
@@ -7112,7 +7102,7 @@
        "name": "Dominic Zvada",
        "pos": "K",
        "pts": null,
-       "slot": "K",
+       "slot": "BN",
        "team": "NYG"
       },
       {
@@ -7122,7 +7112,7 @@
        "name": "Eagles D/ST",
        "pos": "DST",
        "pts": null,
-       "slot": "DST",
+       "slot": "BN",
        "team": "PHI"
       },
       {
@@ -8271,5 +8261,5 @@
    ]
   }
  ],
- "updated": "2026-12-10T13:56:33+00:00"
+ "updated": "2026-12-10T19:34:28+00:00"
 }
