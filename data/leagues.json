@@ -999,7 +999,7 @@
       {
        "espn_id": 3915511,
        "espn_proj": 24.01,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Joe Burrow",
        "pos": "QB",
        "pts": null,
@@ -1162,7 +1162,7 @@
       {
        "espn_id": 4259545,
        "espn_proj": 15.92,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "D'Andre Swift",
        "pos": "RB",
        "pts": null,
@@ -1252,7 +1252,7 @@
       {
        "espn_id": 4870653,
        "espn_proj": 12.33,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "KC Concepcion",
        "pos": "WR",
        "pts": null,
@@ -1365,7 +1365,7 @@
       {
        "espn_id": 4047365,
        "espn_proj": 16.4,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Josh Jacobs",
        "pos": "RB",
        "pts": null,
@@ -1435,7 +1435,7 @@
       {
        "espn_id": 4427095,
        "espn_proj": 8.58,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "DeMario Douglas",
        "pos": "WR",
        "pts": null,
@@ -1618,7 +1618,7 @@
       {
        "espn_id": 4366031,
        "espn_proj": 8.25,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Tank Dell",
        "pos": "WR",
        "pts": null,
@@ -1721,7 +1721,7 @@
       {
        "espn_id": 16737,
        "espn_proj": 15.59,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Mike Evans",
        "pos": "WR",
        "pts": null,
@@ -2067,7 +2067,7 @@
       {
        "espn_id": 4360248,
        "espn_proj": 7.27,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Kyle Pitts Sr.",
        "pos": "TE",
        "pts": null,
@@ -2107,7 +2107,7 @@
       {
        "espn_id": 12483,
        "espn_proj": 16.69,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Matthew Stafford",
        "pos": "QB",
        "pts": null,
@@ -2187,7 +2187,7 @@
       {
        "espn_id": 4241478,
        "espn_proj": 19.69,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "DeVonta Smith",
        "pos": "WR",
        "pts": null,
@@ -2230,7 +2230,7 @@
       {
        "espn_id": 4595348,
        "espn_proj": 14.89,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Malik Nabers",
        "pos": "WR",
        "pts": null,
@@ -2270,7 +2270,7 @@
       {
        "espn_id": 4431611,
        "espn_proj": 23.51,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Caleb Williams",
        "pos": "QB",
        "pts": null,
@@ -2423,7 +2423,7 @@
       {
        "espn_id": 4248528,
        "espn_proj": 15.56,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Christian Watson",
        "pos": "WR",
        "pts": null,
@@ -3689,7 +3689,7 @@
       {
        "espn_id": 4241478,
        "espn_proj": 17.87,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "DeVonta Smith",
        "pos": "WR",
        "pts": null,
@@ -3709,7 +3709,7 @@
       {
        "espn_id": 16737,
        "espn_proj": 14.42,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Mike Evans",
        "pos": "WR",
        "pts": null,
@@ -3739,7 +3739,7 @@
       {
        "espn_id": 4870653,
        "espn_proj": 11.67,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "KC Concepcion",
        "pos": "WR",
        "pts": null,
@@ -4055,7 +4055,7 @@
       {
        "espn_id": 4259545,
        "espn_proj": 15.25,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "D'Andre Swift",
        "pos": "RB",
        "pts": null,
@@ -4095,7 +4095,7 @@
       {
        "espn_id": 3915511,
        "espn_proj": 18.57,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Joe Burrow",
        "pos": "QB",
        "pts": null,
@@ -4298,7 +4298,7 @@
       {
        "espn_id": 4047365,
        "espn_proj": 15.56,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Josh Jacobs",
        "pos": "RB",
        "pts": null,
@@ -4644,7 +4644,7 @@
       {
        "espn_id": 4248528,
        "espn_proj": 14.34,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Christian Watson",
        "pos": "WR",
        "pts": null,
@@ -4714,7 +4714,7 @@
       {
        "espn_id": 4431611,
        "espn_proj": 18.78,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Caleb Williams",
        "pos": "QB",
        "pts": null,
@@ -4724,7 +4724,7 @@
       {
        "espn_id": 4366031,
        "espn_proj": 8.03,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Tank Dell",
        "pos": "WR",
        "pts": null,
@@ -4990,7 +4990,7 @@
       {
        "espn_id": 4595348,
        "espn_proj": 13.8,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Malik Nabers",
        "pos": "WR",
        "pts": null,
@@ -5233,7 +5233,7 @@
       {
        "espn_id": 12483,
        "espn_proj": 12.67,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Matthew Stafford",
        "pos": "QB",
        "pts": null,
@@ -5416,7 +5416,7 @@
       {
        "espn_id": 4427095,
        "espn_proj": 8.28,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "DeMario Douglas",
        "pos": "WR",
        "pts": null,
@@ -6429,7 +6429,7 @@
       {
        "espn_id": 3915511,
        "espn_proj": 18.57,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Joe Burrow",
        "pos": "QB",
        "pts": null,
@@ -6477,23 +6477,13 @@
        "team": "NE"
       },
       {
-       "espn_id": 4035538,
-       "espn_proj": 0.0,
-       "injury": "INJURY_RESERVE",
-       "name": "David Montgomery",
-       "pos": "RB",
-       "pts": null,
-       "slot": "BN",
-       "team": "HOU"
-      },
-      {
        "espn_id": -16004,
        "espn_proj": 3.36,
        "injury": "NORMAL",
        "name": "Bengals D/ST",
        "pos": "DST",
        "pts": null,
-       "slot": "DST",
+       "slot": "BN",
        "team": "CIN"
       },
       {
@@ -6569,12 +6559,22 @@
       {
        "espn_id": 4360248,
        "espn_proj": 7.12,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Kyle Pitts Sr.",
        "pos": "TE",
        "pts": null,
        "slot": "TE",
        "team": "ATL"
+      },
+      {
+       "espn_id": -16030,
+       "espn_proj": 6.81,
+       "injury": "NORMAL",
+       "name": "Jaguars D/ST",
+       "pos": "DST",
+       "pts": null,
+       "slot": "DST",
+       "team": "JAX"
       }
      ],
      "streak": "W1",
@@ -6815,7 +6815,7 @@
       {
        "espn_id": 4366031,
        "espn_proj": 8.03,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Tank Dell",
        "pos": "WR",
        "pts": null,
@@ -6845,7 +6845,7 @@
       {
        "espn_id": 4248528,
        "espn_proj": 14.34,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Christian Watson",
        "pos": "WR",
        "pts": null,
@@ -6915,7 +6915,7 @@
       {
        "espn_id": 4595348,
        "espn_proj": 13.8,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Malik Nabers",
        "pos": "WR",
        "pts": null,
@@ -7181,7 +7181,7 @@
       {
        "espn_id": 4047365,
        "espn_proj": 15.56,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Josh Jacobs",
        "pos": "RB",
        "pts": null,
@@ -7261,7 +7261,7 @@
       {
        "espn_id": 4431611,
        "espn_proj": 18.78,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Caleb Williams",
        "pos": "QB",
        "pts": null,
@@ -7637,7 +7637,7 @@
       {
        "espn_id": 4870653,
        "espn_proj": 11.67,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "KC Concepcion",
        "pos": "WR",
        "pts": null,
@@ -7734,7 +7734,7 @@
        "name": "Saquon Barkley",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
+       "slot": "FLEX",
        "team": "PHI"
       },
       {
@@ -7760,7 +7760,7 @@
       {
        "espn_id": 12483,
        "espn_proj": 12.67,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Matthew Stafford",
        "pos": "QB",
        "pts": null,
@@ -7774,7 +7774,7 @@
        "name": "Jakobi Meyers",
        "pos": "WR",
        "pts": null,
-       "slot": "BN",
+       "slot": "WR",
        "team": "JAX"
       },
       {
@@ -7794,7 +7794,7 @@
        "name": "CeeDee Lamb",
        "pos": "WR",
        "pts": null,
-       "slot": "WR",
+       "slot": "BN",
        "team": "DAL"
       },
       {
@@ -7838,16 +7838,6 @@
        "team": "DET"
       },
       {
-       "espn_id": -16006,
-       "espn_proj": 0.0,
-       "injury": "NORMAL",
-       "name": "Cowboys D/ST",
-       "pos": "DST",
-       "pts": null,
-       "slot": "DST",
-       "team": "DAL"
-      },
-      {
        "espn_id": 4433970,
        "espn_proj": 12.57,
        "injury": "ACTIVE",
@@ -7858,23 +7848,13 @@
        "team": "NYG"
       },
       {
-       "espn_id": 4686248,
-       "espn_proj": 2.76,
-       "injury": "ACTIVE",
-       "name": "Nate Boerkircher",
-       "pos": "TE",
-       "pts": null,
-       "slot": "TE",
-       "team": "JAX"
-      },
-      {
        "espn_id": 4430737,
        "espn_proj": 12.18,
        "injury": "QUESTIONABLE",
        "name": "Kyren Williams",
        "pos": "RB",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "BN",
        "team": "LA"
       },
       {
@@ -7886,6 +7866,26 @@
        "pts": null,
        "slot": "RB",
        "team": "WAS"
+      },
+      {
+       "espn_id": 4243331,
+       "espn_proj": 7.65,
+       "injury": "ACTIVE",
+       "name": "Cade Otton",
+       "pos": "TE",
+       "pts": null,
+       "slot": "TE",
+       "team": "TB"
+      },
+      {
+       "espn_id": -16005,
+       "espn_proj": 7.14,
+       "injury": "NORMAL",
+       "name": "Browns D/ST",
+       "pos": "DST",
+       "pts": null,
+       "slot": "DST",
+       "team": "CLE"
       }
      ],
      "streak": "W1",
@@ -7913,7 +7913,7 @@
       {
        "espn_id": 16737,
        "espn_proj": 14.42,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Mike Evans",
        "pos": "WR",
        "pts": null,
@@ -8106,7 +8106,7 @@
       {
        "espn_id": 4241478,
        "espn_proj": 17.87,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "DeVonta Smith",
        "pos": "WR",
        "pts": null,
@@ -8116,7 +8116,7 @@
       {
        "espn_id": 4259545,
        "espn_proj": 15.25,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "D'Andre Swift",
        "pos": "RB",
        "pts": null,
@@ -8271,5 +8271,5 @@
    ]
   }
  ],
- "updated": "2026-12-09T19:10:57+00:00"
+ "updated": "2026-12-10T01:48:10+00:00"
 }
