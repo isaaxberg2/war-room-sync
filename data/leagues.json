@@ -1394,7 +1394,7 @@
       },
       {
        "espn_id": 4361432,
-       "espn_proj": 9.53,
+       "espn_proj": 9.6,
        "injury": "ACTIVE",
        "name": "Romeo Doubs",
        "pos": "WR",
@@ -1434,7 +1434,7 @@
       },
       {
        "espn_id": 4427095,
-       "espn_proj": 8.58,
+       "espn_proj": 8.62,
        "injury": "ACTIVE",
        "name": "DeMario Douglas",
        "pos": "WR",
@@ -1740,7 +1740,7 @@
       },
       {
        "espn_id": 3046439,
-       "espn_proj": 7.18,
+       "espn_proj": 7.21,
        "injury": "ACTIVE",
        "name": "Hunter Henry",
        "pos": "TE",
@@ -2036,7 +2036,7 @@
       },
       {
        "espn_id": 4569173,
-       "espn_proj": 17.61,
+       "espn_proj": 17.63,
        "injury": "ACTIVE",
        "name": "Rhamondre Stevenson",
        "pos": "RB",
@@ -3881,7 +3881,7 @@
       },
       {
        "espn_id": 4569173,
-       "espn_proj": 16.49,
+       "espn_proj": 16.51,
        "injury": "ACTIVE",
        "name": "Rhamondre Stevenson",
        "pos": "RB",
@@ -4114,7 +4114,7 @@
       },
       {
        "espn_id": 2991662,
-       "espn_proj": 8.81,
+       "espn_proj": 8.84,
        "injury": "ACTIVE",
        "name": "Mack Hollins",
        "pos": "WR",
@@ -5089,7 +5089,7 @@
       },
       {
        "espn_id": 3046439,
-       "espn_proj": 7.06,
+       "espn_proj": 7.08,
        "injury": "ACTIVE",
        "name": "Hunter Henry",
        "pos": "TE",
@@ -5405,7 +5405,7 @@
       },
       {
        "espn_id": 4427095,
-       "espn_proj": 8.28,
+       "espn_proj": 8.32,
        "injury": "ACTIVE",
        "name": "DeMario Douglas",
        "pos": "WR",
@@ -6671,7 +6671,7 @@
       },
       {
        "espn_id": 3046439,
-       "espn_proj": 7.06,
+       "espn_proj": 7.08,
        "injury": "ACTIVE",
        "name": "Hunter Henry",
        "pos": "TE",
@@ -7596,7 +7596,7 @@
       },
       {
        "espn_id": 4569173,
-       "espn_proj": 16.49,
+       "espn_proj": 16.51,
        "injury": "ACTIVE",
        "name": "Rhamondre Stevenson",
        "pos": "RB",
@@ -8245,7 +8245,7 @@
       },
       {
        "espn_id": 4361432,
-       "espn_proj": 9.21,
+       "espn_proj": 9.27,
        "injury": "ACTIVE",
        "name": "Romeo Doubs",
        "pos": "WR",
@@ -8261,5 +8261,5 @@
    ]
   }
  ],
- "updated": "2026-12-11T07:56:00+00:00"
+ "updated": "2026-12-11T13:47:25+00:00"
 }
