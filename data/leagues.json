@@ -1202,7 +1202,7 @@
       {
        "espn_id": 4701936,
        "espn_proj": 18.31,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Matthew Golden",
        "pos": "WR",
        "pts": null,
@@ -1252,7 +1252,7 @@
       {
        "espn_id": 4870653,
        "espn_proj": 12.67,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "KC Concepcion",
        "pos": "WR",
        "pts": null,
@@ -1405,7 +1405,7 @@
       {
        "espn_id": 4832800,
        "espn_proj": 11.65,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Denzel Boston",
        "pos": "WR",
        "pts": null,
@@ -1528,7 +1528,7 @@
       {
        "espn_id": 4696981,
        "espn_proj": 8.82,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Cam Skattebo",
        "pos": "RB",
        "pts": null,
@@ -2077,7 +2077,7 @@
       {
        "espn_id": 3121023,
        "espn_proj": 0.0,
-       "injury": "DOUBTFUL",
+       "injury": "OUT",
        "name": "Dallas Goedert",
        "pos": "TE",
        "pts": null,
@@ -2167,7 +2167,7 @@
       {
        "espn_id": 4241478,
        "espn_proj": 19.76,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "DeVonta Smith",
        "pos": "WR",
        "pts": null,
@@ -2210,7 +2210,7 @@
       {
        "espn_id": 4595348,
        "espn_proj": 14.89,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Malik Nabers",
        "pos": "WR",
        "pts": null,
@@ -2220,7 +2220,7 @@
       {
        "espn_id": 4430737,
        "espn_proj": 12.54,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Kyren Williams",
        "pos": "RB",
        "pts": null,
@@ -2240,7 +2240,7 @@
       {
        "espn_id": 5083076,
        "espn_proj": 11.59,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Harold Fannin Jr.",
        "pos": "TE",
        "pts": null,
@@ -2403,7 +2403,7 @@
       {
        "espn_id": 4248528,
        "espn_proj": 15.58,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Christian Watson",
        "pos": "WR",
        "pts": null,
@@ -3669,7 +3669,7 @@
       {
        "espn_id": 4241478,
        "espn_proj": 17.9,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "DeVonta Smith",
        "pos": "WR",
        "pts": null,
@@ -3719,7 +3719,7 @@
       {
        "espn_id": 4870653,
        "espn_proj": 12.02,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "KC Concepcion",
        "pos": "WR",
        "pts": null,
@@ -4075,7 +4075,7 @@
       {
        "espn_id": 4701936,
        "espn_proj": 16.63,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Matthew Golden",
        "pos": "WR",
        "pts": null,
@@ -4218,7 +4218,7 @@
       {
        "espn_id": 4430737,
        "espn_proj": 12.18,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Kyren Williams",
        "pos": "RB",
        "pts": null,
@@ -4411,7 +4411,7 @@
       {
        "espn_id": 4696981,
        "espn_proj": 8.47,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Cam Skattebo",
        "pos": "RB",
        "pts": null,
@@ -4441,7 +4441,7 @@
       {
        "espn_id": 5083076,
        "espn_proj": 11.13,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Harold Fannin Jr.",
        "pos": "TE",
        "pts": null,
@@ -4614,7 +4614,7 @@
       {
        "espn_id": 4248528,
        "espn_proj": 14.35,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Christian Watson",
        "pos": "WR",
        "pts": null,
@@ -4791,7 +4791,7 @@
        "name": "Quinshon Judkins",
        "pos": "RB",
        "pts": null,
-       "slot": "RB",
+       "slot": "BN",
        "team": "CLE"
       },
       {
@@ -4911,7 +4911,7 @@
        "name": "Samaje Perine",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
+       "slot": "RB",
        "team": "CIN"
       },
       {
@@ -4970,7 +4970,7 @@
       {
        "espn_id": 4595348,
        "espn_proj": 13.8,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Malik Nabers",
        "pos": "WR",
        "pts": null,
@@ -5193,7 +5193,7 @@
       {
        "espn_id": 4832800,
        "espn_proj": 11.19,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Denzel Boston",
        "pos": "WR",
        "pts": null,
@@ -5356,7 +5356,7 @@
       {
        "espn_id": 3121023,
        "espn_proj": 0.0,
-       "injury": "DOUBTFUL",
+       "injury": "OUT",
        "name": "Dallas Goedert",
        "pos": "TE",
        "pts": null,
@@ -6409,7 +6409,7 @@
       {
        "espn_id": 4696981,
        "espn_proj": 8.47,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Cam Skattebo",
        "pos": "RB",
        "pts": null,
@@ -6439,7 +6439,7 @@
       {
        "espn_id": 4832800,
        "espn_proj": 11.19,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Denzel Boston",
        "pos": "WR",
        "pts": null,
@@ -6539,7 +6539,7 @@
       {
        "espn_id": 4701936,
        "espn_proj": 16.63,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Matthew Golden",
        "pos": "WR",
        "pts": null,
@@ -6835,7 +6835,7 @@
       {
        "espn_id": 4248528,
        "espn_proj": 14.35,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Christian Watson",
        "pos": "WR",
        "pts": null,
@@ -6895,7 +6895,7 @@
       {
        "espn_id": 4595348,
        "espn_proj": 13.8,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Malik Nabers",
        "pos": "WR",
        "pts": null,
@@ -7627,7 +7627,7 @@
       {
        "espn_id": 4870653,
        "espn_proj": 12.02,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "KC Concepcion",
        "pos": "WR",
        "pts": null,
@@ -7840,7 +7840,7 @@
       {
        "espn_id": 4430737,
        "espn_proj": 12.18,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Kyren Williams",
        "pos": "RB",
        "pts": null,
@@ -7993,7 +7993,7 @@
       {
        "espn_id": 5083076,
        "espn_proj": 11.13,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Harold Fannin Jr.",
        "pos": "TE",
        "pts": null,
@@ -8096,7 +8096,7 @@
       {
        "espn_id": 4241478,
        "espn_proj": 17.9,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "DeVonta Smith",
        "pos": "WR",
        "pts": null,
@@ -8261,5 +8261,5 @@
    ]
   }
  ],
- "updated": "2026-12-11T19:30:52+00:00"
+ "updated": "2026-12-12T01:44:21+00:00"
 }
