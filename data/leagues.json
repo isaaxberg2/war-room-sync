@@ -4375,7 +4375,7 @@
        "name": "Jonathan Taylor",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
+       "slot": "RB",
        "team": "IND"
       },
       {
@@ -4425,7 +4425,7 @@
        "name": "Jadarian Price",
        "pos": "RB",
        "pts": null,
-       "slot": "RB",
+       "slot": "BN",
        "team": "SEA"
       },
       {
@@ -4455,7 +4455,7 @@
        "name": "Dak Prescott",
        "pos": "QB",
        "pts": null,
-       "slot": "QB",
+       "slot": "BN",
        "team": "DAL"
       },
       {
@@ -4485,7 +4485,7 @@
        "name": "Texans D/ST",
        "pos": "DST",
        "pts": null,
-       "slot": "DST",
+       "slot": "BN",
        "team": "HOU"
       },
       {
@@ -4495,7 +4495,7 @@
        "name": "Bo Nix",
        "pos": "QB",
        "pts": null,
-       "slot": "BN",
+       "slot": "QB",
        "team": "DEN"
       },
       {
@@ -4535,7 +4535,7 @@
        "name": "Jaguars D/ST",
        "pos": "DST",
        "pts": null,
-       "slot": "BN",
+       "slot": "DST",
        "team": "JAX"
       }
      ],
@@ -7897,7 +7897,7 @@
        "name": "Omarion Hampton",
        "pos": "RB",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "RB",
        "team": "LAC"
       },
       {
@@ -7947,7 +7947,7 @@
        "name": "Josh Downs",
        "pos": "WR",
        "pts": null,
-       "slot": "BN",
+       "slot": "FLEX",
        "team": "KC"
       },
       {
@@ -8027,7 +8027,7 @@
        "name": "Quinshon Judkins",
        "pos": "RB",
        "pts": null,
-       "slot": "RB",
+       "slot": "BN",
        "team": "CLE"
       },
       {
@@ -8261,5 +8261,5 @@
    ]
   }
  ],
- "updated": "2026-12-12T13:26:23+00:00"
+ "updated": "2026-12-12T19:19:19+00:00"
 }
