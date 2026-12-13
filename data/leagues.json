@@ -2550,7 +2550,7 @@
        "name": "Luther Burden III",
        "pos": "WR",
        "pts": null,
-       "slot": "BN",
+       "slot": "FLEX",
        "team": "CHI"
       },
       {
@@ -2560,7 +2560,7 @@
        "name": "Parker Washington",
        "pos": "WR",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "BN",
        "team": "JAX"
       },
       {
@@ -3663,7 +3663,7 @@
        "name": "Drake London",
        "pos": "WR",
        "pts": null,
-       "slot": "BN",
+       "slot": "WR",
        "team": "ATL"
       },
       {
@@ -3693,7 +3693,7 @@
        "name": "Mike Evans",
        "pos": "WR",
        "pts": null,
-       "slot": "WR",
+       "slot": "FLEX",
        "team": "SF"
       },
       {
@@ -3703,7 +3703,7 @@
        "name": "Parker Washington",
        "pos": "WR",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "IR",
        "team": "JAX"
       },
       {
@@ -3805,6 +3805,16 @@
        "pts": null,
        "slot": "BN",
        "team": "DET"
+      },
+      {
+       "espn_id": 4682745,
+       "espn_proj": 11.86,
+       "injury": "ACTIVE",
+       "name": "Jaylen Wright",
+       "pos": "RB",
+       "pts": null,
+       "slot": "BN",
+       "team": "MIA"
       }
      ],
      "streak": "W9",
@@ -4069,7 +4079,7 @@
        "name": "Joe Burrow",
        "pos": "QB",
        "pts": null,
-       "slot": "BN",
+       "slot": "QB",
        "team": "CIN"
       },
       {
@@ -4109,7 +4119,7 @@
        "name": "Jordan Love",
        "pos": "QB",
        "pts": null,
-       "slot": "QB",
+       "slot": "BN",
        "team": "GB"
       },
       {
@@ -6443,7 +6453,7 @@
        "name": "Denzel Boston",
        "pos": "WR",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "BN",
        "team": "CLE"
       },
       {
@@ -6453,7 +6463,7 @@
        "name": "Khalil Shakir",
        "pos": "WR",
        "pts": null,
-       "slot": "BN",
+       "slot": "FLEX",
        "team": "BUF"
       },
       {
@@ -7541,7 +7551,7 @@
        "name": "Kenneth Walker III",
        "pos": "RB",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "RB",
        "team": "KC"
       },
       {
@@ -7551,7 +7561,7 @@
        "name": "Tee Higgins",
        "pos": "WR",
        "pts": null,
-       "slot": "BN",
+       "slot": "WR",
        "team": "CIN"
       },
       {
@@ -7581,7 +7591,7 @@
        "name": "Parker Washington",
        "pos": "WR",
        "pts": null,
-       "slot": "WR",
+       "slot": "IR",
        "team": "JAX"
       },
       {
@@ -7651,7 +7661,7 @@
        "name": "Jonah Coleman",
        "pos": "RB",
        "pts": null,
-       "slot": "RB",
+       "slot": "FLEX",
        "team": "DEN"
       },
       {
@@ -7683,6 +7693,16 @@
        "pts": null,
        "slot": "BN",
        "team": "DET"
+      },
+      {
+       "espn_id": 5081397,
+       "espn_proj": 13.36,
+       "injury": "ACTIVE",
+       "name": "Dylan Sampson",
+       "pos": "RB",
+       "pts": null,
+       "slot": "BN",
+       "team": "CLE"
       }
      ],
      "streak": "L2",
@@ -8251,5 +8271,5 @@
    ]
   }
  ],
- "updated": "2026-12-13T01:51:05+00:00"
+ "updated": "2026-12-13T08:04:17+00:00"
 }
