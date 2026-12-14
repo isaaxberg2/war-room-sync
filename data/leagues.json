@@ -2127,7 +2127,7 @@
       {
        "espn_id": 4572680,
        "espn_proj": 7.92,
-       "injury": "QUESTIONABLE",
+       "injury": "DOUBTFUL",
        "name": "Tucker Kraft",
        "pos": "TE",
        "pts": 8.7,
@@ -4614,7 +4614,7 @@
       {
        "espn_id": 4572680,
        "espn_proj": 7.76,
-       "injury": "QUESTIONABLE",
+       "injury": "DOUBTFUL",
        "name": "Tucker Kraft",
        "pos": "TE",
        "pts": 8.7,
@@ -7587,7 +7587,7 @@
       {
        "espn_id": 4572680,
        "espn_proj": 7.76,
-       "injury": "QUESTIONABLE",
+       "injury": "DOUBTFUL",
        "name": "Tucker Kraft",
        "pos": "TE",
        "pts": 8.7,
@@ -8251,5 +8251,5 @@
    ]
   }
  ],
- "updated": "2026-12-14T07:19:03+00:00"
+ "updated": "2026-12-14T15:35:25+00:00"
 }
