@@ -672,30 +672,30 @@
     },
     {
      "away": 8,
-     "away_live": 89.1,
+     "away_live": 100.1,
      "away_pts": 0.0,
      "home": 2,
-     "home_live": 112.6,
+     "home_live": 122.6,
      "home_pts": 0.0,
      "week": 14,
      "winner": "UNDECIDED"
     },
     {
      "away": 3,
-     "away_live": 115.8,
+     "away_live": 110.8,
      "away_pts": 0.0,
      "home": 9,
-     "home_live": 154.3,
+     "home_live": 158.7,
      "home_pts": 0.0,
      "week": 14,
      "winner": "UNDECIDED"
     },
     {
      "away": 5,
-     "away_live": 101.0,
+     "away_live": 101.6,
      "away_pts": 0.0,
      "home": 10,
-     "home_live": 105.7,
+     "home_live": 111.3,
      "home_pts": 0.0,
      "week": 14,
      "winner": "UNDECIDED"
@@ -712,10 +712,10 @@
     },
     {
      "away": 11,
-     "away_live": 103.6,
+     "away_live": 122.3,
      "away_pts": 0.0,
      "home": 7,
-     "home_live": 163.6,
+     "home_live": 178.1,
      "home_pts": 0.0,
      "week": 14,
      "winner": "UNDECIDED"
@@ -1205,7 +1205,7 @@
        "injury": "ACTIVE",
        "name": "Matthew Golden",
        "pos": "WR",
-       "pts": 15.4,
+       "pts": 25.4,
        "slot": "FLEX",
        "team": "GB"
       },
@@ -1358,7 +1358,7 @@
        "injury": "ACTIVE",
        "name": "Josh Jacobs",
        "pos": "RB",
-       "pts": 15.2,
+       "pts": 18.1,
        "slot": "BN",
        "team": "GB"
       },
@@ -1438,7 +1438,7 @@
        "injury": "NORMAL",
        "name": "Bills D/ST",
        "pos": "DST",
-       "pts": -1.0,
+       "pts": -6.0,
        "slot": "DST",
        "team": "BUF"
       },
@@ -1784,7 +1784,7 @@
        "injury": "ACTIVE",
        "name": "Tyler Bass",
        "pos": "K",
-       "pts": -1.0,
+       "pts": -2.0,
        "slot": "K",
        "team": "BUF"
       },
@@ -1794,7 +1794,7 @@
        "injury": "ACTIVE",
        "name": "Khalil Shakir",
        "pos": "WR",
-       "pts": 19.7,
+       "pts": 21.3,
        "slot": "FLEX",
        "team": "BUF"
       },
@@ -1827,7 +1827,7 @@
        "injury": "ACTIVE",
        "name": "James Cook III",
        "pos": "RB",
-       "pts": 12.2,
+       "pts": 26.7,
        "slot": "FLEX",
        "team": "BUF"
       },
@@ -2120,14 +2120,14 @@
        "injury": "ACTIVE",
        "name": "Jordan Love",
        "pos": "QB",
-       "pts": 27.0,
+       "pts": 38.0,
        "slot": "QB",
        "team": "GB"
       },
       {
        "espn_id": 4572680,
        "espn_proj": 7.92,
-       "injury": "OUT",
+       "injury": "QUESTIONABLE",
        "name": "Tucker Kraft",
        "pos": "TE",
        "pts": 8.7,
@@ -2213,7 +2213,7 @@
        "injury": "ACTIVE",
        "name": "DJ Moore",
        "pos": "WR",
-       "pts": 15.6,
+       "pts": 20.0,
        "slot": "FLEX",
        "team": "BUF"
       },
@@ -2253,7 +2253,7 @@
        "injury": "ACTIVE",
        "name": "Dalton Kincaid",
        "pos": "TE",
-       "pts": 5.4,
+       "pts": 7.8,
        "slot": "BN",
        "team": "BUF"
       },
@@ -2386,7 +2386,7 @@
        "injury": "ACTIVE",
        "name": "Christian Watson",
        "pos": "WR",
-       "pts": 11.2,
+       "pts": 16.8,
        "slot": "FLEX",
        "team": "GB"
       },
@@ -2619,7 +2619,7 @@
        "injury": "ACTIVE",
        "name": "Josh Allen",
        "pos": "QB",
-       "pts": 25.2,
+       "pts": 43.9,
        "slot": "QB",
        "team": "BUF"
       },
@@ -3372,17 +3372,17 @@
     },
     {
      "away": 10,
-     "away_live": 137.8,
+     "away_live": 143.4,
      "away_pts": 0.0,
      "home": 13,
-     "home_live": 124.16,
+     "home_live": 140.34,
      "home_pts": 0.0,
      "week": 14,
      "winner": "UNDECIDED"
     },
     {
      "away": 6,
-     "away_live": 91.68,
+     "away_live": 96.58,
      "away_pts": 0.0,
      "home": 12,
      "home_live": 180.56,
@@ -3395,7 +3395,7 @@
      "away_live": 109.14,
      "away_pts": 0.0,
      "home": 14,
-     "home_live": 132.34,
+     "home_live": 128.94,
      "home_pts": 0.0,
      "week": 14,
      "winner": "UNDECIDED"
@@ -3405,7 +3405,7 @@
      "away_live": 96.14,
      "away_pts": 0.0,
      "home": 4,
-     "home_live": 82.78,
+     "home_live": 92.78,
      "home_pts": 0.0,
      "week": 14,
      "winner": "UNDECIDED"
@@ -3415,7 +3415,7 @@
      "away_live": 146.46,
      "away_pts": 0.0,
      "home": 11,
-     "home_live": 117.48,
+     "home_live": 131.98,
      "home_pts": 0.0,
      "week": 14,
      "winner": "UNDECIDED"
@@ -3712,7 +3712,7 @@
        "injury": "ACTIVE",
        "name": "DJ Moore",
        "pos": "WR",
-       "pts": 15.6,
+       "pts": 20.0,
        "slot": "BN",
        "team": "BUF"
       },
@@ -4068,7 +4068,7 @@
        "injury": "ACTIVE",
        "name": "Matthew Golden",
        "pos": "WR",
-       "pts": 15.4,
+       "pts": 25.4,
        "slot": "WR",
        "team": "GB"
       },
@@ -4098,7 +4098,7 @@
        "injury": "ACTIVE",
        "name": "Jordan Love",
        "pos": "QB",
-       "pts": 21.48,
+       "pts": 29.28,
        "slot": "BN",
        "team": "GB"
       },
@@ -4261,7 +4261,7 @@
        "injury": "ACTIVE",
        "name": "Josh Jacobs",
        "pos": "RB",
-       "pts": 15.2,
+       "pts": 18.1,
        "slot": "FLEX",
        "team": "GB"
       },
@@ -4311,7 +4311,7 @@
        "injury": "ACTIVE",
        "name": "Tyler Bass",
        "pos": "K",
-       "pts": 2.0,
+       "pts": 4.0,
        "slot": "K",
        "team": "BUF"
       },
@@ -4464,7 +4464,7 @@
        "injury": "ACTIVE",
        "name": "Dalton Kincaid",
        "pos": "TE",
-       "pts": 5.4,
+       "pts": 7.8,
        "slot": "BN",
        "team": "BUF"
       },
@@ -4607,14 +4607,14 @@
        "injury": "ACTIVE",
        "name": "Christian Watson",
        "pos": "WR",
-       "pts": 11.2,
+       "pts": 16.8,
        "slot": "WR",
        "team": "GB"
       },
       {
        "espn_id": 4572680,
        "espn_proj": 7.76,
-       "injury": "OUT",
+       "injury": "QUESTIONABLE",
        "name": "Tucker Kraft",
        "pos": "TE",
        "pts": 8.7,
@@ -4750,7 +4750,7 @@
        "injury": "ACTIVE",
        "name": "James Cook III",
        "pos": "RB",
-       "pts": 12.2,
+       "pts": 26.7,
        "slot": "RB",
        "team": "BUF"
       },
@@ -5136,7 +5136,7 @@
        "injury": "ACTIVE",
        "name": "Josh Allen",
        "pos": "QB",
-       "pts": 18.96,
+       "pts": 35.14,
        "slot": "QB",
        "team": "BUF"
       },
@@ -5359,7 +5359,7 @@
        "injury": "ACTIVE",
        "name": "Khalil Shakir",
        "pos": "WR",
-       "pts": 19.7,
+       "pts": 21.3,
        "slot": "WR",
        "team": "BUF"
       },
@@ -5429,7 +5429,7 @@
        "injury": "NORMAL",
        "name": "Bills D/ST",
        "pos": "DST",
-       "pts": -1.0,
+       "pts": -6.0,
        "slot": "DST",
        "team": "BUF"
       },
@@ -6145,14 +6145,14 @@
      "away_live": 169.54,
      "away_pts": 0.0,
      "home": 1,
-     "home_live": 112.38,
+     "home_live": 123.98,
      "home_pts": 0.0,
      "week": 14,
      "winner": "UNDECIDED"
     },
     {
      "away": 6,
-     "away_live": 128.58,
+     "away_live": 143.08,
      "away_pts": 0.0,
      "home": 9,
      "home_live": 102.86,
@@ -6162,20 +6162,20 @@
     },
     {
      "away": 10,
-     "away_live": 135.98,
+     "away_live": 137.98,
      "away_pts": 0.0,
      "home": 3,
-     "home_live": 141.56,
+     "home_live": 163.34,
      "home_pts": 0.0,
      "week": 14,
      "winner": "UNDECIDED"
     },
     {
      "away": 4,
-     "away_live": 111.24,
+     "away_live": 115.64,
      "away_pts": 0.0,
      "home": 5,
-     "home_live": 136.08,
+     "home_live": 138.98,
      "home_pts": 0.0,
      "week": 14,
      "winner": "UNDECIDED"
@@ -6442,7 +6442,7 @@
        "injury": "ACTIVE",
        "name": "Khalil Shakir",
        "pos": "WR",
-       "pts": 19.7,
+       "pts": 21.3,
        "slot": "FLEX",
        "team": "BUF"
       },
@@ -6532,7 +6532,7 @@
        "injury": "ACTIVE",
        "name": "Matthew Golden",
        "pos": "WR",
-       "pts": 15.4,
+       "pts": 25.4,
        "slot": "WR",
        "team": "GB"
       },
@@ -6685,7 +6685,7 @@
        "injury": "ACTIVE",
        "name": "Jordan Love",
        "pos": "QB",
-       "pts": 21.48,
+       "pts": 29.28,
        "slot": "BN",
        "team": "GB"
       },
@@ -6768,7 +6768,7 @@
        "injury": "ACTIVE",
        "name": "Josh Allen",
        "pos": "QB",
-       "pts": 18.96,
+       "pts": 35.14,
        "slot": "QB",
        "team": "BUF"
       },
@@ -6818,7 +6818,7 @@
        "injury": "ACTIVE",
        "name": "Christian Watson",
        "pos": "WR",
-       "pts": 11.2,
+       "pts": 16.8,
        "slot": "WR",
        "team": "GB"
       },
@@ -6991,7 +6991,7 @@
        "injury": "ACTIVE",
        "name": "DJ Moore",
        "pos": "WR",
-       "pts": 15.6,
+       "pts": 20.0,
        "slot": "WR",
        "team": "BUF"
       },
@@ -7021,7 +7021,7 @@
        "injury": "ACTIVE",
        "name": "Dalton Kincaid",
        "pos": "TE",
-       "pts": 5.4,
+       "pts": 7.8,
        "slot": "BN",
        "team": "BUF"
       },
@@ -7164,7 +7164,7 @@
        "injury": "ACTIVE",
        "name": "Josh Jacobs",
        "pos": "RB",
-       "pts": 15.2,
+       "pts": 18.1,
        "slot": "RB",
        "team": "GB"
       },
@@ -7317,7 +7317,7 @@
        "injury": "ACTIVE",
        "name": "James Cook III",
        "pos": "RB",
-       "pts": 12.2,
+       "pts": 26.7,
        "slot": "RB",
        "team": "BUF"
       },
@@ -7587,7 +7587,7 @@
       {
        "espn_id": 4572680,
        "espn_proj": 7.76,
-       "injury": "OUT",
+       "injury": "QUESTIONABLE",
        "name": "Tucker Kraft",
        "pos": "TE",
        "pts": 8.7,
@@ -8159,7 +8159,7 @@
        "injury": "ACTIVE",
        "name": "Tyler Bass",
        "pos": "K",
-       "pts": 2.0,
+       "pts": 4.0,
        "slot": "K",
        "team": "BUF"
       },
@@ -8251,5 +8251,5 @@
    ]
   }
  ],
- "updated": "2026-12-14T03:44:59+00:00"
+ "updated": "2026-12-14T07:19:03+00:00"
 }
