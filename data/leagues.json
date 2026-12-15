@@ -692,7 +692,7 @@
     },
     {
      "away": 5,
-     "away_live": 101.6,
+     "away_live": 112.6,
      "away_pts": 0.0,
      "home": 10,
      "home_live": 111.3,
@@ -702,7 +702,7 @@
     },
     {
      "away": 4,
-     "away_live": 110.9,
+     "away_live": 111.5,
      "away_pts": 0.0,
      "home": 1,
      "home_live": 122.5,
@@ -1265,7 +1265,7 @@
        "injury": "NORMAL",
        "name": "Steelers D/ST",
        "pos": "DST",
-       "pts": null,
+       "pts": 12.0,
        "slot": "BN",
        "team": "PIT"
       },
@@ -1408,7 +1408,7 @@
        "injury": "ACTIVE",
        "name": "Chris Boswell",
        "pos": "K",
-       "pts": null,
+       "pts": 0.0,
        "slot": "K",
        "team": "PIT"
       },
@@ -1541,7 +1541,7 @@
        "injury": "ACTIVE",
        "name": "Jaylen Warren",
        "pos": "RB",
-       "pts": null,
+       "pts": 0.6,
        "slot": "RB",
        "team": "PIT"
       },
@@ -1558,7 +1558,7 @@
       {
        "espn_id": 4429023,
        "espn_proj": 0.0,
-       "injury": "OUT",
+       "injury": "ACTIVE",
        "name": "MarShawn Lloyd",
        "pos": "RB",
        "pts": 0.0,
@@ -1701,7 +1701,7 @@
       {
        "espn_id": 16737,
        "espn_proj": 15.59,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Mike Evans",
        "pos": "WR",
        "pts": 2.8,
@@ -1774,7 +1774,7 @@
        "injury": "NORMAL",
        "name": "Jaguars D/ST",
        "pos": "DST",
-       "pts": null,
+       "pts": 11.0,
        "slot": "DST",
        "team": "JAX"
       },
@@ -1927,7 +1927,7 @@
        "injury": "ACTIVE",
        "name": "Trevor Lawrence",
        "pos": "QB",
-       "pts": null,
+       "pts": -3.9,
        "slot": "BN",
        "team": "JAX"
       },
@@ -2040,7 +2040,7 @@
        "injury": "ACTIVE",
        "name": "Jakobi Meyers",
        "pos": "WR",
-       "pts": null,
+       "pts": 1.8,
        "slot": "BN",
        "team": "JAX"
       },
@@ -2127,7 +2127,7 @@
       {
        "espn_id": 4572680,
        "espn_proj": 7.92,
-       "injury": "DOUBTFUL",
+       "injury": "OUT",
        "name": "Tucker Kraft",
        "pos": "TE",
        "pts": 8.7,
@@ -2283,7 +2283,7 @@
        "injury": "ACTIVE",
        "name": "Cam Little",
        "pos": "K",
-       "pts": null,
+       "pts": 0.0,
        "slot": "K",
        "team": "JAX"
       },
@@ -2396,7 +2396,7 @@
        "injury": "ACTIVE",
        "name": "J.K. Dobbins",
        "pos": "RB",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "JAX"
       },
@@ -2443,10 +2443,10 @@
       {
        "espn_id": 4038815,
        "espn_proj": 7.39,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Rico Dowdle",
        "pos": "RB",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "PIT"
       },
@@ -2466,7 +2466,7 @@
        "injury": "ACTIVE",
        "name": "DK Metcalf",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "PIT"
       },
@@ -2516,10 +2516,10 @@
       {
        "espn_id": 4882093,
        "espn_proj": 12.96,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Bhayshul Tuten",
        "pos": "RB",
-       "pts": null,
+       "pts": 1.1,
        "slot": "BN",
        "team": "JAX"
       },
@@ -2539,7 +2539,7 @@
        "injury": "OUT",
        "name": "Parker Washington",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "JAX"
       },
@@ -2566,7 +2566,7 @@
       {
        "espn_id": 3126486,
        "espn_proj": 12.71,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Deebo Samuel Sr.",
        "pos": "WR",
        "pts": 14.2,
@@ -3382,7 +3382,7 @@
     },
     {
      "away": 6,
-     "away_live": 96.58,
+     "away_live": 98.98,
      "away_pts": 0.0,
      "home": 12,
      "home_live": 180.56,
@@ -3405,14 +3405,14 @@
      "away_live": 96.14,
      "away_pts": 0.0,
      "home": 4,
-     "home_live": 92.78,
+     "home_live": 104.78,
      "home_pts": 0.0,
      "week": 14,
      "winner": "UNDECIDED"
     },
     {
      "away": 8,
-     "away_live": 146.46,
+     "away_live": 157.46,
      "away_pts": 0.0,
      "home": 11,
      "home_live": 131.98,
@@ -3669,7 +3669,7 @@
       {
        "espn_id": 16737,
        "espn_proj": 14.42,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Mike Evans",
        "pos": "WR",
        "pts": 2.8,
@@ -3682,7 +3682,7 @@
        "injury": "OUT",
        "name": "Parker Washington",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "IR",
        "team": "JAX"
       },
@@ -3692,7 +3692,7 @@
        "injury": "ACTIVE",
        "name": "Trevor Lawrence",
        "pos": "QB",
-       "pts": null,
+       "pts": -3.58,
        "slot": "BN",
        "team": "JAX"
       },
@@ -3875,7 +3875,7 @@
        "injury": "ACTIVE",
        "name": "DK Metcalf",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "PIT"
       },
@@ -4078,7 +4078,7 @@
        "injury": "NORMAL",
        "name": "Steelers D/ST",
        "pos": "DST",
-       "pts": null,
+       "pts": 12.0,
        "slot": "DST",
        "team": "PIT"
       },
@@ -4088,7 +4088,7 @@
        "injury": "ACTIVE",
        "name": "Chris Boswell",
        "pos": "K",
-       "pts": null,
+       "pts": 0.0,
        "slot": "K",
        "team": "PIT"
       },
@@ -4148,7 +4148,7 @@
        "injury": "ACTIVE",
        "name": "Josh Cameron",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "FLEX",
        "team": "JAX"
       },
@@ -4241,7 +4241,7 @@
        "injury": "ACTIVE",
        "name": "Jaylen Warren",
        "pos": "RB",
-       "pts": null,
+       "pts": 0.6,
        "slot": "RB",
        "team": "PIT"
       },
@@ -4341,7 +4341,7 @@
        "injury": "ACTIVE",
        "name": "Jakobi Meyers",
        "pos": "WR",
-       "pts": null,
+       "pts": 1.8,
        "slot": "WR",
        "team": "JAX"
       }
@@ -4491,7 +4491,7 @@
       {
        "espn_id": 3055899,
        "espn_proj": 0.0,
-       "injury": "OUT",
+       "injury": "ACTIVE",
        "name": "Harrison Butker",
        "pos": "K",
        "pts": 0.0,
@@ -4524,7 +4524,7 @@
        "injury": "NORMAL",
        "name": "Jaguars D/ST",
        "pos": "DST",
-       "pts": null,
+       "pts": 11.0,
        "slot": "DST",
        "team": "JAX"
       }
@@ -4614,7 +4614,7 @@
       {
        "espn_id": 4572680,
        "espn_proj": 7.76,
-       "injury": "DOUBTFUL",
+       "injury": "OUT",
        "name": "Tucker Kraft",
        "pos": "TE",
        "pts": 8.7,
@@ -4787,10 +4787,10 @@
       {
        "espn_id": 4882093,
        "espn_proj": 12.32,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Bhayshul Tuten",
        "pos": "RB",
-       "pts": null,
+       "pts": 1.1,
        "slot": "BN",
        "team": "JAX"
       },
@@ -4837,7 +4837,7 @@
       {
        "espn_id": 3126486,
        "espn_proj": 12.28,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Deebo Samuel Sr.",
        "pos": "WR",
        "pts": 14.2,
@@ -4860,7 +4860,7 @@
        "injury": "ACTIVE",
        "name": "Pat Freiermuth",
        "pos": "TE",
-       "pts": null,
+       "pts": 0.0,
        "slot": "TE",
        "team": "PIT"
       },
@@ -4870,7 +4870,7 @@
        "injury": "ACTIVE",
        "name": "Brenton Strange",
        "pos": "TE",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "JAX"
       },
@@ -5256,7 +5256,7 @@
        "injury": "ACTIVE",
        "name": "Cam Little",
        "pos": "K",
-       "pts": null,
+       "pts": 0.0,
        "slot": "K",
        "team": "JAX"
       },
@@ -6135,17 +6135,17 @@
      "away_live": 104.94,
      "away_pts": 0.0,
      "home": 2,
-     "home_live": 69.26,
+     "home_live": 69.86,
      "home_pts": 0.0,
      "week": 14,
      "winner": "UNDECIDED"
     },
     {
      "away": 8,
-     "away_live": 169.54,
+     "away_live": 171.34,
      "away_pts": 0.0,
      "home": 1,
-     "home_live": 123.98,
+     "home_live": 134.98,
      "home_pts": 0.0,
      "week": 14,
      "winner": "UNDECIDED"
@@ -6172,10 +6172,10 @@
     },
     {
      "away": 4,
-     "away_live": 115.64,
+     "away_live": 127.64,
      "away_pts": 0.0,
      "home": 5,
-     "home_live": 138.98,
+     "home_live": 140.08,
      "home_pts": 0.0,
      "week": 14,
      "winner": "UNDECIDED"
@@ -6552,7 +6552,7 @@
        "injury": "NORMAL",
        "name": "Jaguars D/ST",
        "pos": "DST",
-       "pts": null,
+       "pts": 11.0,
        "slot": "DST",
        "team": "JAX"
       }
@@ -6605,7 +6605,7 @@
        "injury": "ACTIVE",
        "name": "DK Metcalf",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "FLEX",
        "team": "PIT"
       },
@@ -6625,7 +6625,7 @@
        "injury": "ACTIVE",
        "name": "Jaylen Warren",
        "pos": "RB",
-       "pts": null,
+       "pts": 0.6,
        "slot": "RB",
        "team": "PIT"
       },
@@ -6702,7 +6702,7 @@
       {
        "espn_id": 3055899,
        "espn_proj": 0.0,
-       "injury": "OUT",
+       "injury": "ACTIVE",
        "name": "Harrison Butker",
        "pos": "K",
        "pts": 0.0,
@@ -6898,7 +6898,7 @@
        "injury": "ACTIVE",
        "name": "Chris Boswell",
        "pos": "K",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "PIT"
       },
@@ -6918,7 +6918,7 @@
        "injury": "ACTIVE",
        "name": "Pat Freiermuth",
        "pos": "TE",
-       "pts": null,
+       "pts": 0.0,
        "slot": "TE",
        "team": "PIT"
       }
@@ -7031,7 +7031,7 @@
        "injury": "NORMAL",
        "name": "Steelers D/ST",
        "pos": "DST",
-       "pts": null,
+       "pts": 12.0,
        "slot": "DST",
        "team": "PIT"
       },
@@ -7081,7 +7081,7 @@
        "injury": "ACTIVE",
        "name": "Ameer Abdullah",
        "pos": "RB",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "JAX"
       },
@@ -7191,10 +7191,10 @@
       {
        "espn_id": 4882093,
        "espn_proj": 12.32,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Bhayshul Tuten",
        "pos": "RB",
-       "pts": null,
+       "pts": 1.1,
        "slot": "FLEX",
        "team": "JAX"
       },
@@ -7241,7 +7241,7 @@
       {
        "espn_id": 3126486,
        "espn_proj": 12.28,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Deebo Samuel Sr.",
        "pos": "WR",
        "pts": 14.2,
@@ -7259,16 +7259,6 @@
        "team": "DEN"
       },
       {
-       "espn_id": 4362619,
-       "espn_proj": 0.0,
-       "injury": "ACTIVE",
-       "name": "Chris Rodriguez Jr.",
-       "pos": "RB",
-       "pts": null,
-       "slot": "BN",
-       "team": "JAX"
-      },
-      {
        "espn_id": 4429059,
        "espn_proj": 10.14,
        "injury": "ACTIVE",
@@ -7281,10 +7271,10 @@
       {
        "espn_id": 4038815,
        "espn_proj": 7.08,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Rico Dowdle",
        "pos": "RB",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "PIT"
       },
@@ -7437,7 +7427,7 @@
        "injury": "ACTIVE",
        "name": "Cam Little",
        "pos": "K",
-       "pts": null,
+       "pts": 0.0,
        "slot": "K",
        "team": "JAX"
       },
@@ -7570,7 +7560,7 @@
        "injury": "OUT",
        "name": "Parker Washington",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "IR",
        "team": "JAX"
       },
@@ -7587,7 +7577,7 @@
       {
        "espn_id": 4572680,
        "espn_proj": 7.76,
-       "injury": "DOUBTFUL",
+       "injury": "OUT",
        "name": "Tucker Kraft",
        "pos": "TE",
        "pts": 8.7,
@@ -7600,7 +7590,7 @@
        "injury": "ACTIVE",
        "name": "Trevor Lawrence",
        "pos": "QB",
-       "pts": null,
+       "pts": -3.58,
        "slot": "BN",
        "team": "JAX"
       },
@@ -7753,7 +7743,7 @@
        "injury": "ACTIVE",
        "name": "Jakobi Meyers",
        "pos": "WR",
-       "pts": null,
+       "pts": 1.8,
        "slot": "WR",
        "team": "JAX"
       },
@@ -7783,7 +7773,7 @@
        "injury": "ACTIVE",
        "name": "Brenton Strange",
        "pos": "TE",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "JAX"
       },
@@ -7893,7 +7883,7 @@
       {
        "espn_id": 16737,
        "espn_proj": 14.42,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Mike Evans",
        "pos": "WR",
        "pts": 2.8,
@@ -8251,5 +8241,5 @@
    ]
   }
  ],
- "updated": "2026-12-14T15:35:25+00:00"
+ "updated": "2026-12-15T01:30:06+00:00"
 }
