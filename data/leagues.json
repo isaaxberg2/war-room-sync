@@ -1033,7 +1033,7 @@
        "name": "Travis Etienne Jr.",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
+       "slot": "FLEX",
        "team": "NO"
       },
       {
@@ -1083,7 +1083,7 @@
        "name": "T.J. Hockenson",
        "pos": "TE",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "BN",
        "team": "MIN"
       },
       {
@@ -1212,7 +1212,7 @@
       {
        "espn_id": 4259545,
        "espn_proj": 14.84,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "D'Andre Swift",
        "pos": "RB",
        "pts": null,
@@ -2107,7 +2107,7 @@
       {
        "espn_id": 3121023,
        "espn_proj": 7.06,
-       "injury": "DOUBTFUL",
+       "injury": "QUESTIONABLE",
        "name": "Dallas Goedert",
        "pos": "TE",
        "pts": null,
@@ -2570,7 +2570,7 @@
        "name": "Bhayshul Tuten",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
+       "slot": "RB",
        "team": "JAX"
       },
       {
@@ -2580,7 +2580,7 @@
        "name": "Luther Burden III",
        "pos": "WR",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "BN",
        "team": "CHI"
       },
       {
@@ -2590,7 +2590,7 @@
        "name": "Parker Washington",
        "pos": "WR",
        "pts": null,
-       "slot": "BN",
+       "slot": "WR",
        "team": "JAX"
       },
       {
@@ -2610,7 +2610,7 @@
        "name": "Ollie Gordon II",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
+       "slot": "RB",
        "team": "MIA"
       },
       {
@@ -2650,7 +2650,7 @@
        "name": "Jonah Coleman",
        "pos": "RB",
        "pts": null,
-       "slot": "RB",
+       "slot": "FLEX",
        "team": "DEN"
       },
       {
@@ -2690,7 +2690,7 @@
        "name": "Rome Odunze",
        "pos": "WR",
        "pts": null,
-       "slot": "WR",
+       "slot": "BN",
        "team": "CHI"
       },
       {
@@ -2740,7 +2740,7 @@
        "name": "Sione Vaki",
        "pos": "RB",
        "pts": null,
-       "slot": "RB",
+       "slot": "BN",
        "team": "DET"
       }
      ],
@@ -3733,7 +3733,7 @@
        "name": "Jahmyr Gibbs",
        "pos": "RB",
        "pts": null,
-       "slot": "IR",
+       "slot": "RB",
        "team": "DET"
       },
       {
@@ -3743,7 +3743,7 @@
        "name": "Kenneth Walker III",
        "pos": "RB",
        "pts": null,
-       "slot": "RB",
+       "slot": "FLEX",
        "team": "KC"
       },
       {
@@ -3753,7 +3753,7 @@
        "name": "Drake London",
        "pos": "WR",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "WR",
        "team": "ATL"
       },
       {
@@ -3763,7 +3763,7 @@
        "name": "DeVonta Smith",
        "pos": "WR",
        "pts": null,
-       "slot": "WR",
+       "slot": "BN",
        "team": "PHI"
       },
       {
@@ -3773,7 +3773,7 @@
        "name": "Tee Higgins",
        "pos": "WR",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "WR",
        "team": "CIN"
       },
       {
@@ -3783,7 +3783,7 @@
        "name": "Mike Evans",
        "pos": "WR",
        "pts": null,
-       "slot": "WR",
+       "slot": "BN",
        "team": "SF"
       },
       {
@@ -3793,7 +3793,7 @@
        "name": "Parker Washington",
        "pos": "WR",
        "pts": null,
-       "slot": "IR",
+       "slot": "FLEX",
        "team": "JAX"
       },
       {
@@ -3875,26 +3875,6 @@
        "pts": null,
        "slot": "DST",
        "team": "CHI"
-      },
-      {
-       "espn_id": 4912274,
-       "espn_proj": 2.47,
-       "injury": "QUESTIONABLE",
-       "name": "Sione Vaki",
-       "pos": "RB",
-       "pts": null,
-       "slot": "BN",
-       "team": "DET"
-      },
-      {
-       "espn_id": 4682745,
-       "espn_proj": 4.19,
-       "injury": "ACTIVE",
-       "name": "Jaylen Wright",
-       "pos": "RB",
-       "pts": null,
-       "slot": "BN",
-       "team": "MIA"
       },
       {
        "espn_id": 4837248,
@@ -4125,7 +4105,7 @@
       {
        "espn_id": 4259545,
        "espn_proj": 14.21,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "D'Andre Swift",
        "pos": "RB",
        "pts": null,
@@ -5456,7 +5436,7 @@
       {
        "espn_id": 3121023,
        "espn_proj": 6.9,
-       "injury": "DOUBTFUL",
+       "injury": "QUESTIONABLE",
        "name": "Dallas Goedert",
        "pos": "TE",
        "pts": null,
@@ -6623,7 +6603,7 @@
        "name": "A.J. Brown",
        "pos": "WR",
        "pts": null,
-       "slot": "IR",
+       "slot": "BN",
        "team": "NE"
       },
       {
@@ -6643,7 +6623,7 @@
        "name": "Colston Loveland",
        "pos": "TE",
        "pts": null,
-       "slot": "BN",
+       "slot": "IR",
        "team": "CHI"
       },
       {
@@ -8256,7 +8236,7 @@
       {
        "espn_id": 4259545,
        "espn_proj": 14.21,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "D'Andre Swift",
        "pos": "RB",
        "pts": null,
@@ -8411,5 +8391,5 @@
    ]
   }
  ],
- "updated": "2026-12-15T17:45:26+00:00"
+ "updated": "2026-12-16T02:15:31+00:00"
 }
