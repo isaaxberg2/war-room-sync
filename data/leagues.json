@@ -1069,7 +1069,7 @@
       {
        "espn_id": 4036133,
        "espn_proj": 12.0,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "T.J. Hockenson",
        "pos": "TE",
        "pts": null,
@@ -1405,7 +1405,7 @@
       {
        "espn_id": 4047365,
        "espn_proj": 18.8,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Josh Jacobs",
        "pos": "RB",
        "pts": null,
@@ -1415,7 +1415,7 @@
       {
        "espn_id": 3916148,
        "espn_proj": 22.62,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Tony Pollard",
        "pos": "RB",
        "pts": null,
@@ -1455,7 +1455,7 @@
       {
        "espn_id": 17372,
        "espn_proj": 9.83,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Chris Boswell",
        "pos": "K",
        "pts": null,
@@ -1495,7 +1495,7 @@
       {
        "espn_id": 4597500,
        "espn_proj": 10.53,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Adonai Mitchell",
        "pos": "WR",
        "pts": null,
@@ -1538,7 +1538,7 @@
       {
        "espn_id": 4432665,
        "espn_proj": 14.28,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Brock Bowers",
        "pos": "TE",
        "pts": null,
@@ -1638,7 +1638,7 @@
       {
        "espn_id": 4366031,
        "espn_proj": 6.42,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Tank Dell",
        "pos": "WR",
        "pts": null,
@@ -1761,7 +1761,7 @@
       {
        "espn_id": 3116165,
        "espn_proj": 9.08,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Chris Godwin Jr.",
        "pos": "WR",
        "pts": null,
@@ -1884,7 +1884,7 @@
       {
        "espn_id": 4241389,
        "espn_proj": 22.51,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "CeeDee Lamb",
        "pos": "WR",
        "pts": null,
@@ -1894,7 +1894,7 @@
       {
        "espn_id": 4361579,
        "espn_proj": 16.65,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Javonte Williams",
        "pos": "RB",
        "pts": null,
@@ -1904,7 +1904,7 @@
       {
        "espn_id": 4429615,
        "espn_proj": 15.4,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Zay Flowers",
        "pos": "WR",
        "pts": null,
@@ -2077,7 +2077,7 @@
       {
        "espn_id": 4360248,
        "espn_proj": 8.02,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Kyle Pitts Sr.",
        "pos": "TE",
        "pts": null,
@@ -2097,7 +2097,7 @@
       {
        "espn_id": 4697815,
        "espn_proj": 3.61,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Rachaad White",
        "pos": "RB",
        "pts": null,
@@ -2177,7 +2177,7 @@
       {
        "espn_id": 4572680,
        "espn_proj": 0.0,
-       "injury": "OUT",
+       "injury": "INJURY_RESERVE",
        "name": "Tucker Kraft",
        "pos": "TE",
        "pts": null,
@@ -2250,7 +2250,7 @@
       {
        "espn_id": 4430737,
        "espn_proj": 15.03,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Kyren Williams",
        "pos": "RB",
        "pts": null,
@@ -2270,7 +2270,7 @@
       {
        "espn_id": 5083076,
        "espn_proj": 12.2,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Harold Fannin Jr.",
        "pos": "TE",
        "pts": null,
@@ -2566,7 +2566,7 @@
       {
        "espn_id": 4882093,
        "espn_proj": 16.31,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Bhayshul Tuten",
        "pos": "RB",
        "pts": null,
@@ -2706,7 +2706,7 @@
       {
        "espn_id": 4367209,
        "espn_proj": 7.02,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Greg Dulcich",
        "pos": "TE",
        "pts": null,
@@ -3829,7 +3829,7 @@
       {
        "espn_id": 4036133,
        "espn_proj": 11.66,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "T.J. Hockenson",
        "pos": "TE",
        "pts": null,
@@ -3932,7 +3932,7 @@
       {
        "espn_id": 4429615,
        "espn_proj": 13.95,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Zay Flowers",
        "pos": "WR",
        "pts": null,
@@ -4115,7 +4115,7 @@
       {
        "espn_id": 4361579,
        "espn_proj": 15.51,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Javonte Williams",
        "pos": "RB",
        "pts": null,
@@ -4175,7 +4175,7 @@
       {
        "espn_id": 17372,
        "espn_proj": 9.94,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Chris Boswell",
        "pos": "K",
        "pts": null,
@@ -4205,7 +4205,7 @@
       {
        "espn_id": 4686422,
        "espn_proj": 8.16,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Xavier Hutchinson",
        "pos": "WR",
        "pts": null,
@@ -4288,7 +4288,7 @@
       {
        "espn_id": 4432665,
        "espn_proj": 13.42,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Brock Bowers",
        "pos": "TE",
        "pts": null,
@@ -4298,7 +4298,7 @@
       {
        "espn_id": 4430737,
        "espn_proj": 14.34,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Kyren Williams",
        "pos": "RB",
        "pts": null,
@@ -4348,7 +4348,7 @@
       {
        "espn_id": 4047365,
        "espn_proj": 17.71,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Josh Jacobs",
        "pos": "RB",
        "pts": null,
@@ -4521,7 +4521,7 @@
       {
        "espn_id": 5083076,
        "espn_proj": 11.66,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Harold Fannin Jr.",
        "pos": "TE",
        "pts": null,
@@ -4774,7 +4774,7 @@
       {
        "espn_id": 4710855,
        "espn_proj": 10.67,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Konata Mumpfield",
        "pos": "WR",
        "pts": null,
@@ -4877,7 +4877,7 @@
       {
        "espn_id": 4882093,
        "espn_proj": 15.15,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Bhayshul Tuten",
        "pos": "RB",
        "pts": null,
@@ -5090,7 +5090,7 @@
       {
        "espn_id": 3916148,
        "espn_proj": 19.95,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Tony Pollard",
        "pos": "RB",
        "pts": null,
@@ -5313,7 +5313,7 @@
       {
        "espn_id": 3116165,
        "espn_proj": 8.85,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Chris Godwin Jr.",
        "pos": "WR",
        "pts": null,
@@ -5376,7 +5376,7 @@
       {
        "espn_id": 4241389,
        "espn_proj": 20.36,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "CeeDee Lamb",
        "pos": "WR",
        "pts": null,
@@ -6669,7 +6669,7 @@
       {
        "espn_id": 4360248,
        "espn_proj": 7.85,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Kyle Pitts Sr.",
        "pos": "TE",
        "pts": null,
@@ -6842,7 +6842,7 @@
       {
        "espn_id": 3116165,
        "espn_proj": 8.85,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Chris Godwin Jr.",
        "pos": "WR",
        "pts": null,
@@ -6872,7 +6872,7 @@
       {
        "espn_id": 4361579,
        "espn_proj": 15.51,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Javonte Williams",
        "pos": "RB",
        "pts": null,
@@ -6945,7 +6945,7 @@
       {
        "espn_id": 4366031,
        "espn_proj": 6.3,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Tank Dell",
        "pos": "WR",
        "pts": null,
@@ -7045,7 +7045,7 @@
       {
        "espn_id": 17372,
        "espn_proj": 9.94,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Chris Boswell",
        "pos": "K",
        "pts": null,
@@ -7208,7 +7208,7 @@
       {
        "espn_id": 4597500,
        "espn_proj": 10.06,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Adonai Mitchell",
        "pos": "WR",
        "pts": null,
@@ -7258,7 +7258,7 @@
       {
        "espn_id": 4367209,
        "espn_proj": 6.9,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Greg Dulcich",
        "pos": "TE",
        "pts": null,
@@ -7311,7 +7311,7 @@
       {
        "espn_id": 4047365,
        "espn_proj": 17.71,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Josh Jacobs",
        "pos": "RB",
        "pts": null,
@@ -7341,7 +7341,7 @@
       {
        "espn_id": 4882093,
        "espn_proj": 15.15,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Bhayshul Tuten",
        "pos": "RB",
        "pts": null,
@@ -7464,7 +7464,7 @@
       {
        "espn_id": 4429615,
        "espn_proj": 13.95,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Zay Flowers",
        "pos": "WR",
        "pts": null,
@@ -7554,7 +7554,7 @@
       {
        "espn_id": 4036133,
        "espn_proj": 11.66,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "T.J. Hockenson",
        "pos": "TE",
        "pts": null,
@@ -7604,7 +7604,7 @@
       {
        "espn_id": 4710855,
        "espn_proj": 10.67,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Konata Mumpfield",
        "pos": "WR",
        "pts": null,
@@ -7711,7 +7711,7 @@
        "name": "Parker Washington",
        "pos": "WR",
        "pts": null,
-       "slot": "IR",
+       "slot": "FLEX",
        "team": "JAX"
       },
       {
@@ -7721,7 +7721,7 @@
        "name": "Rhamondre Stevenson",
        "pos": "RB",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "BN",
        "team": "NE"
       },
       {
@@ -7783,16 +7783,6 @@
        "pts": null,
        "slot": "BN",
        "team": "DEN"
-      },
-      {
-       "espn_id": 4912274,
-       "espn_proj": 2.47,
-       "injury": "QUESTIONABLE",
-       "name": "Sione Vaki",
-       "pos": "RB",
-       "pts": null,
-       "slot": "BN",
-       "team": "DET"
       },
       {
        "espn_id": 4429084,
@@ -7894,7 +7884,7 @@
        "name": "Jakobi Meyers",
        "pos": "WR",
        "pts": null,
-       "slot": "WR",
+       "slot": "BN",
        "team": "JAX"
       },
       {
@@ -7910,11 +7900,11 @@
       {
        "espn_id": 4241389,
        "espn_proj": 20.36,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "CeeDee Lamb",
        "pos": "WR",
        "pts": null,
-       "slot": "BN",
+       "slot": "WR",
        "team": "DAL"
       },
       {
@@ -7930,7 +7920,7 @@
       {
        "espn_id": 3916148,
        "espn_proj": 19.95,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Tony Pollard",
        "pos": "RB",
        "pts": null,
@@ -7940,7 +7930,7 @@
       {
        "espn_id": 4697815,
        "espn_proj": 3.56,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Rachaad White",
        "pos": "RB",
        "pts": null,
@@ -7970,7 +7960,7 @@
       {
        "espn_id": 4430737,
        "espn_proj": 14.34,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Kyren Williams",
        "pos": "RB",
        "pts": null,
@@ -8103,7 +8093,7 @@
       {
        "espn_id": 5083076,
        "espn_proj": 11.66,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Harold Fannin Jr.",
        "pos": "TE",
        "pts": null,
@@ -8216,7 +8206,7 @@
       {
        "espn_id": 4432665,
        "espn_proj": 13.42,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Brock Bowers",
        "pos": "TE",
        "pts": null,
@@ -8391,5 +8381,5 @@
    ]
   }
  ],
- "updated": "2026-12-16T17:08:46+00:00"
+ "updated": "2026-12-16T23:59:59+00:00"
 }
