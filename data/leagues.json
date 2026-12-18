@@ -1384,7 +1384,7 @@
       },
       {
        "espn_id": 4612826,
-       "espn_proj": 13.7,
+       "espn_proj": 13.57,
        "injury": "ACTIVE",
        "name": "Ladd McConkey",
        "pos": "WR",
@@ -1800,7 +1800,7 @@
       },
       {
        "espn_id": 4685382,
-       "espn_proj": 12.58,
+       "espn_proj": 12.59,
        "injury": "ACTIVE",
        "name": "Omarion Hampton",
        "pos": "RB",
@@ -2046,7 +2046,7 @@
      "roster": [
       {
        "espn_id": 3929630,
-       "espn_proj": 8.88,
+       "espn_proj": 8.93,
        "injury": "ACTIVE",
        "name": "Saquon Barkley",
        "pos": "RB",
@@ -2126,7 +2126,7 @@
       },
       {
        "espn_id": -16021,
-       "espn_proj": 4.61,
+       "espn_proj": 4.63,
        "injury": "NORMAL",
        "name": "Eagles D/ST",
        "pos": "DST",
@@ -2196,7 +2196,7 @@
       },
       {
        "espn_id": 4241478,
-       "espn_proj": 15.31,
+       "espn_proj": 16.06,
        "injury": "ACTIVE",
        "name": "DeVonta Smith",
        "pos": "WR",
@@ -2309,7 +2309,7 @@
       },
       {
        "espn_id": -16026,
-       "espn_proj": 9.3,
+       "espn_proj": 9.19,
        "injury": "NORMAL",
        "name": "Seahawks D/ST",
        "pos": "DST",
@@ -3748,7 +3748,7 @@
       },
       {
        "espn_id": 4241478,
-       "espn_proj": 14.06,
+       "espn_proj": 14.73,
        "injury": "ACTIVE",
        "name": "DeVonta Smith",
        "pos": "WR",
@@ -3901,7 +3901,7 @@
       },
       {
        "espn_id": 4685382,
-       "espn_proj": 11.61,
+       "espn_proj": 11.62,
        "injury": "ACTIVE",
        "name": "Omarion Hampton",
        "pos": "RB",
@@ -4114,7 +4114,7 @@
       },
       {
        "espn_id": 4612826,
-       "espn_proj": 12.92,
+       "espn_proj": 12.79,
        "injury": "ACTIVE",
        "name": "Ladd McConkey",
        "pos": "WR",
@@ -4267,7 +4267,7 @@
       },
       {
        "espn_id": 3929630,
-       "espn_proj": 8.3,
+       "espn_proj": 8.35,
        "injury": "ACTIVE",
        "name": "Saquon Barkley",
        "pos": "RB",
@@ -4753,7 +4753,7 @@
       },
       {
        "espn_id": -16026,
-       "espn_proj": 9.3,
+       "espn_proj": 9.19,
        "injury": "NORMAL",
        "name": "Seahawks D/ST",
        "pos": "DST",
@@ -6781,7 +6781,7 @@
       },
       {
        "espn_id": 4429025,
-       "espn_proj": 8.6,
+       "espn_proj": 9.07,
        "injury": "ACTIVE",
        "name": "Quentin Johnston",
        "pos": "WR",
@@ -6924,7 +6924,7 @@
       },
       {
        "espn_id": -16026,
-       "espn_proj": 9.3,
+       "espn_proj": 9.19,
        "injury": "NORMAL",
        "name": "Seahawks D/ST",
        "pos": "DST",
@@ -7207,7 +7207,7 @@
       },
       {
        "espn_id": 4360698,
-       "espn_proj": 10.84,
+       "espn_proj": 10.86,
        "injury": "ACTIVE",
        "name": "Joe Milton III",
        "pos": "QB",
@@ -7237,7 +7237,7 @@
       },
       {
        "espn_id": -16021,
-       "espn_proj": 4.61,
+       "espn_proj": 4.63,
        "injury": "NORMAL",
        "name": "Eagles D/ST",
        "pos": "DST",
@@ -7676,7 +7676,7 @@
       },
       {
        "espn_id": 4612826,
-       "espn_proj": 12.92,
+       "espn_proj": 12.79,
        "injury": "ACTIVE",
        "name": "Ladd McConkey",
        "pos": "WR",
@@ -7829,7 +7829,7 @@
       },
       {
        "espn_id": 3929630,
-       "espn_proj": 8.3,
+       "espn_proj": 8.35,
        "injury": "ACTIVE",
        "name": "Saquon Barkley",
        "pos": "RB",
@@ -8002,7 +8002,7 @@
      "roster": [
       {
        "espn_id": 4685382,
-       "espn_proj": 11.61,
+       "espn_proj": 11.62,
        "injury": "ACTIVE",
        "name": "Omarion Hampton",
        "pos": "RB",
@@ -8205,7 +8205,7 @@
       },
       {
        "espn_id": 4241478,
-       "espn_proj": 14.06,
+       "espn_proj": 14.73,
        "injury": "ACTIVE",
        "name": "DeVonta Smith",
        "pos": "WR",
@@ -8290,7 +8290,7 @@
        "name": "Caleb Douglas",
        "pos": "WR",
        "pts": null,
-       "slot": "BN",
+       "slot": "FLEX",
        "team": "MIA"
       },
       {
@@ -8310,7 +8310,7 @@
        "name": "Davante Adams",
        "pos": "WR",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "BN",
        "team": "LA"
       },
       {
@@ -8371,5 +8371,5 @@
    ]
   }
  ],
- "updated": "2026-12-18T09:54:56+00:00"
+ "updated": "2026-12-18T12:36:45+00:00"
 }
