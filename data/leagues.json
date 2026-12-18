@@ -725,7 +725,7 @@
      "away_live": 0.0,
      "away_pts": 0.0,
      "home": 2,
-     "home_live": 11.0,
+     "home_live": 8.0,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
@@ -752,10 +752,10 @@
     },
     {
      "away": 5,
-     "away_live": 34.5,
+     "away_live": 43.0,
      "away_pts": 0.0,
      "home": 10,
-     "home_live": 24.2,
+     "home_live": 33.2,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
@@ -765,7 +765,7 @@
      "away_live": 0.0,
      "away_pts": 0.0,
      "home": 3,
-     "home_live": 30.2,
+     "home_live": 34.8,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
@@ -1325,7 +1325,7 @@
        "injury": "NORMAL",
        "name": "49ers D/ST",
        "pos": "DST",
-       "pts": 11.0,
+       "pts": 8.0,
        "slot": "DST",
        "team": "SF"
       },
@@ -1388,7 +1388,7 @@
        "injury": "ACTIVE",
        "name": "Ladd McConkey",
        "pos": "WR",
-       "pts": 3.2,
+       "pts": 4.3,
        "slot": "WR",
        "team": "LAC"
       },
@@ -1468,7 +1468,7 @@
        "injury": "ACTIVE",
        "name": "Brock Purdy",
        "pos": "QB",
-       "pts": 27.0,
+       "pts": 30.5,
        "slot": "QB",
        "team": "SF"
       },
@@ -1734,7 +1734,7 @@
        "injury": "ACTIVE",
        "name": "George Kittle",
        "pos": "TE",
-       "pts": 10.4,
+       "pts": 13.8,
        "slot": "TE",
        "team": "SF"
       },
@@ -1751,7 +1751,7 @@
       {
        "espn_id": 16737,
        "espn_proj": 15.49,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Mike Evans",
        "pos": "WR",
        "pts": 20.6,
@@ -1804,7 +1804,7 @@
        "injury": "ACTIVE",
        "name": "Omarion Hampton",
        "pos": "RB",
-       "pts": 3.5,
+       "pts": 8.6,
        "slot": "RB",
        "team": "LAC"
       },
@@ -2190,7 +2190,7 @@
        "injury": "ACTIVE",
        "name": "Kaelon Black",
        "pos": "RB",
-       "pts": 7.3,
+       "pts": 9.1,
        "slot": "BN",
        "team": "SF"
       },
@@ -2396,7 +2396,7 @@
        "injury": "ACTIVE",
        "name": "Christian McCaffrey",
        "pos": "RB",
-       "pts": 24.2,
+       "pts": 33.2,
        "slot": "RB",
        "team": "SF"
       },
@@ -2616,10 +2616,10 @@
       {
        "espn_id": 3126486,
        "espn_proj": 14.98,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Deebo Samuel Sr.",
        "pos": "WR",
-       "pts": 5.7,
+       "pts": 9.5,
        "slot": "BN",
        "team": "SF"
       },
@@ -3482,10 +3482,10 @@
     },
     {
      "away": 11,
-     "away_live": 25.86,
+     "away_live": 32.08,
      "away_pts": 0.0,
      "home": 14,
-     "home_live": 10.4,
+     "home_live": 13.8,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
@@ -3495,7 +3495,7 @@
      "away_live": null,
      "away_pts": null,
      "home": 4,
-     "home_live": 3.2,
+     "home_live": 4.3,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
@@ -3512,7 +3512,7 @@
     },
     {
      "away": 2,
-     "away_live": 27.7,
+     "away_live": 36.8,
      "away_pts": 0.0,
      "home": 13,
      "home_live": 0.0,
@@ -3769,7 +3769,7 @@
       {
        "espn_id": 16737,
        "espn_proj": 14.39,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Mike Evans",
        "pos": "WR",
        "pts": 15.6,
@@ -3895,7 +3895,7 @@
        "injury": "ACTIVE",
        "name": "Christian McCaffrey",
        "pos": "RB",
-       "pts": 24.2,
+       "pts": 28.2,
        "slot": "RB",
        "team": "SF"
       },
@@ -3905,7 +3905,7 @@
        "injury": "ACTIVE",
        "name": "Omarion Hampton",
        "pos": "RB",
-       "pts": 3.5,
+       "pts": 8.6,
        "slot": "FLEX",
        "team": "LAC"
       },
@@ -4118,7 +4118,7 @@
        "injury": "ACTIVE",
        "name": "Ladd McConkey",
        "pos": "WR",
-       "pts": 3.2,
+       "pts": 4.3,
        "slot": "WR",
        "team": "LAC"
       },
@@ -4777,7 +4777,7 @@
        "injury": "NORMAL",
        "name": "49ers D/ST",
        "pos": "DST",
-       "pts": 11.0,
+       "pts": 8.0,
        "slot": "BN",
        "team": "SF"
       },
@@ -4900,7 +4900,7 @@
        "injury": "ACTIVE",
        "name": "Brock Purdy",
        "pos": "QB",
-       "pts": 20.16,
+       "pts": 22.58,
        "slot": "QB",
        "team": "SF"
       },
@@ -4917,10 +4917,10 @@
       {
        "espn_id": 3126486,
        "espn_proj": 14.32,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Deebo Samuel Sr.",
        "pos": "WR",
-       "pts": 5.7,
+       "pts": 9.5,
        "slot": "FLEX",
        "team": "SF"
       },
@@ -5409,7 +5409,7 @@
        "injury": "ACTIVE",
        "name": "George Kittle",
        "pos": "TE",
-       "pts": 10.4,
+       "pts": 13.8,
        "slot": "TE",
        "team": "SF"
       },
@@ -6265,7 +6265,7 @@
      "away_live": null,
      "away_pts": null,
      "home": 10,
-     "home_live": 24.2,
+     "home_live": 28.2,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
@@ -6285,7 +6285,7 @@
      "away_live": 0.0,
      "away_pts": 0.0,
      "home": 6,
-     "home_live": 30.56,
+     "home_live": 36.38,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
@@ -6312,7 +6312,7 @@
     },
     {
      "away": 9,
-     "away_live": 19.1,
+     "away_live": 24.2,
      "away_pts": 0.0,
      "home": 4,
      "home_live": 0.0,
@@ -6785,7 +6785,7 @@
        "injury": "ACTIVE",
        "name": "Quentin Johnston",
        "pos": "WR",
-       "pts": 5.2,
+       "pts": 12.2,
        "slot": "BN",
        "team": "LAC"
       },
@@ -7008,7 +7008,7 @@
        "injury": "NORMAL",
        "name": "49ers D/ST",
        "pos": "DST",
-       "pts": 11.0,
+       "pts": 8.0,
        "slot": "BN",
        "team": "SF"
       },
@@ -7371,10 +7371,10 @@
       {
        "espn_id": 3126486,
        "espn_proj": 14.32,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Deebo Samuel Sr.",
        "pos": "WR",
-       "pts": 5.7,
+       "pts": 9.5,
        "slot": "BN",
        "team": "SF"
       },
@@ -7467,7 +7467,7 @@
        "injury": "ACTIVE",
        "name": "George Kittle",
        "pos": "TE",
-       "pts": 10.4,
+       "pts": 13.8,
        "slot": "TE",
        "team": "SF"
       },
@@ -7487,7 +7487,7 @@
        "injury": "ACTIVE",
        "name": "Brock Purdy",
        "pos": "QB",
-       "pts": 20.16,
+       "pts": 22.58,
        "slot": "QB",
        "team": "SF"
       },
@@ -7680,7 +7680,7 @@
        "injury": "ACTIVE",
        "name": "Ladd McConkey",
        "pos": "WR",
-       "pts": 3.2,
+       "pts": 4.3,
        "slot": "BN",
        "team": "LAC"
       },
@@ -8006,14 +8006,14 @@
        "injury": "ACTIVE",
        "name": "Omarion Hampton",
        "pos": "RB",
-       "pts": 3.5,
+       "pts": 8.6,
        "slot": "FLEX",
        "team": "LAC"
       },
       {
        "espn_id": 16737,
        "espn_proj": 14.39,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Mike Evans",
        "pos": "WR",
        "pts": 15.6,
@@ -8189,7 +8189,7 @@
        "injury": "ACTIVE",
        "name": "Christian McCaffrey",
        "pos": "RB",
-       "pts": 24.2,
+       "pts": 28.2,
        "slot": "RB",
        "team": "SF"
       },
@@ -8371,5 +8371,5 @@
    ]
   }
  ],
- "updated": "2026-12-18T03:21:48+00:00"
+ "updated": "2026-12-18T05:14:25+00:00"
 }
