@@ -1538,7 +1538,7 @@
       {
        "espn_id": 4432665,
        "espn_proj": 14.28,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Brock Bowers",
        "pos": "TE",
        "pts": null,
@@ -4278,7 +4278,7 @@
       {
        "espn_id": 4432665,
        "espn_proj": 13.42,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Brock Bowers",
        "pos": "TE",
        "pts": null,
@@ -8117,7 +8117,7 @@
        "name": "Quinshon Judkins",
        "pos": "RB",
        "pts": null,
-       "slot": "RB",
+       "slot": "BN",
        "team": "CLE"
       },
       {
@@ -8147,7 +8147,7 @@
        "name": "Braelon Allen",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
+       "slot": "RB",
        "team": "NYJ"
       },
       {
@@ -8196,7 +8196,7 @@
       {
        "espn_id": 4432665,
        "espn_proj": 13.42,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Brock Bowers",
        "pos": "TE",
        "pts": null,
@@ -8371,5 +8371,5 @@
    ]
   }
  ],
- "updated": "2026-12-18T21:54:56+00:00"
+ "updated": "2026-12-19T05:03:13+00:00"
 }
