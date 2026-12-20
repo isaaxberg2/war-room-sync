@@ -1445,7 +1445,7 @@
       {
        "espn_id": 4832800,
        "espn_proj": 11.13,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Denzel Boston",
        "pos": "WR",
        "pts": null,
@@ -1455,7 +1455,7 @@
       {
        "espn_id": 17372,
        "espn_proj": 0.0,
-       "injury": "QUESTIONABLE",
+       "injury": "OUT",
        "name": "Chris Boswell",
        "pos": "K",
        "pts": null,
@@ -1608,7 +1608,7 @@
       {
        "espn_id": 4429023,
        "espn_proj": 0.0,
-       "injury": "ACTIVE",
+       "injury": "OUT",
        "name": "MarShawn Lloyd",
        "pos": "RB",
        "pts": null,
@@ -2532,7 +2532,7 @@
       },
       {
        "espn_id": -16005,
-       "espn_proj": 7.43,
+       "espn_proj": 7.35,
        "injury": "NORMAL",
        "name": "Browns D/ST",
        "pos": "DST",
@@ -2605,8 +2605,8 @@
       },
       {
        "espn_id": 4711533,
-       "espn_proj": 15.09,
-       "injury": "QUESTIONABLE",
+       "espn_proj": 0.0,
+       "injury": "OUT",
        "name": "Ollie Gordon II",
        "pos": "RB",
        "pts": null,
@@ -2715,7 +2715,7 @@
       },
       {
        "espn_id": -16027,
-       "espn_proj": 7.85,
+       "espn_proj": 7.77,
        "injury": "NORMAL",
        "name": "Buccaneers D/ST",
        "pos": "DST",
@@ -4165,7 +4165,7 @@
       {
        "espn_id": 17372,
        "espn_proj": 0.0,
-       "injury": "QUESTIONABLE",
+       "injury": "OUT",
        "name": "Chris Boswell",
        "pos": "K",
        "pts": null,
@@ -4713,8 +4713,8 @@
       },
       {
        "espn_id": 4711533,
-       "espn_proj": 13.58,
-       "injury": "QUESTIONABLE",
+       "espn_proj": 0.0,
+       "injury": "OUT",
        "name": "Ollie Gordon II",
        "pos": "RB",
        "pts": null,
@@ -4977,7 +4977,7 @@
       {
        "espn_id": 3116389,
        "espn_proj": 8.72,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Samaje Perine",
        "pos": "RB",
        "pts": null,
@@ -4986,7 +4986,7 @@
       },
       {
        "espn_id": 4869645,
-       "espn_proj": 10.89,
+       "espn_proj": 10.79,
        "injury": "ACTIVE",
        "name": "Caleb Douglas",
        "pos": "WR",
@@ -5024,7 +5024,7 @@
        "name": "Derrick Henry",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
+       "slot": "FLEX",
        "team": "BAL"
       },
       {
@@ -5034,7 +5034,7 @@
        "name": "Trey McBride",
        "pos": "TE",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "TE",
        "team": "ARI"
       },
       {
@@ -5074,7 +5074,7 @@
        "name": "Jayden Daniels",
        "pos": "QB",
        "pts": null,
-       "slot": "BN",
+       "slot": "QB",
        "team": "WAS"
       },
       {
@@ -5124,7 +5124,7 @@
        "name": "C.J. Stroud",
        "pos": "QB",
        "pts": null,
-       "slot": "QB",
+       "slot": "BN",
        "team": "HOU"
       },
       {
@@ -5164,12 +5164,12 @@
        "name": "Hunter Henry",
        "pos": "TE",
        "pts": null,
-       "slot": "TE",
+       "slot": "BN",
        "team": "NE"
       },
       {
        "espn_id": -16005,
-       "espn_proj": 7.43,
+       "espn_proj": 7.35,
        "injury": "NORMAL",
        "name": "Browns D/ST",
        "pos": "DST",
@@ -5263,7 +5263,7 @@
       {
        "espn_id": 4832800,
        "espn_proj": 10.71,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Denzel Boston",
        "pos": "WR",
        "pts": null,
@@ -5450,7 +5450,7 @@
        "name": "Jalen Coker",
        "pos": "WR",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "BN",
        "team": "CAR"
       },
       {
@@ -5490,7 +5490,7 @@
        "name": "Tyler Allgeier",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
+       "slot": "FLEX",
        "team": "ARI"
       },
       {
@@ -6559,7 +6559,7 @@
       {
        "espn_id": 4832800,
        "espn_proj": 10.71,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Denzel Boston",
        "pos": "WR",
        "pts": null,
@@ -6974,8 +6974,8 @@
       },
       {
        "espn_id": 4711533,
-       "espn_proj": 13.58,
-       "injury": "QUESTIONABLE",
+       "espn_proj": 0.0,
+       "injury": "OUT",
        "name": "Ollie Gordon II",
        "pos": "RB",
        "pts": null,
@@ -7035,7 +7035,7 @@
       {
        "espn_id": 17372,
        "espn_proj": 0.0,
-       "injury": "QUESTIONABLE",
+       "injury": "OUT",
        "name": "Chris Boswell",
        "pos": "K",
        "pts": null,
@@ -7228,7 +7228,7 @@
       {
        "espn_id": 5082424,
        "espn_proj": 0.0,
-       "injury": "ACTIVE",
+       "injury": "OUT",
        "name": "Dominic Zvada",
        "pos": "K",
        "pts": null,
@@ -7247,7 +7247,7 @@
       },
       {
        "espn_id": 4367209,
-       "espn_proj": 6.9,
+       "espn_proj": 6.85,
        "injury": "ACTIVE",
        "name": "Greg Dulcich",
        "pos": "TE",
@@ -7534,7 +7534,7 @@
       {
        "espn_id": 5081432,
        "espn_proj": 9.38,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Antonio Williams",
        "pos": "WR",
        "pts": null,
@@ -7583,7 +7583,7 @@
       },
       {
        "espn_id": -16027,
-       "espn_proj": 7.85,
+       "espn_proj": 7.77,
        "injury": "NORMAL",
        "name": "Buccaneers D/ST",
        "pos": "DST",
@@ -7796,7 +7796,7 @@
       },
       {
        "espn_id": -16009,
-       "espn_proj": 6.94,
+       "espn_proj": 7.11,
        "injury": "NORMAL",
        "name": "Packers D/ST",
        "pos": "DST",
@@ -7969,7 +7969,7 @@
       },
       {
        "espn_id": -16005,
-       "espn_proj": 7.43,
+       "espn_proj": 7.35,
        "injury": "NORMAL",
        "name": "Browns D/ST",
        "pos": "DST",
@@ -8027,7 +8027,7 @@
        "name": "Brandon Aubrey",
        "pos": "K",
        "pts": null,
-       "slot": "K",
+       "slot": "BN",
        "team": "DAL"
       },
       {
@@ -8037,7 +8037,7 @@
        "name": "Dak Prescott",
        "pos": "QB",
        "pts": null,
-       "slot": "QB",
+       "slot": "BN",
        "team": "DAL"
       },
       {
@@ -8157,7 +8157,7 @@
        "name": "Bo Nix",
        "pos": "QB",
        "pts": null,
-       "slot": "BN",
+       "slot": "QB",
        "team": "DEN"
       },
       {
@@ -8167,7 +8167,7 @@
        "name": "Andre Szmyt",
        "pos": "K",
        "pts": null,
-       "slot": "BN",
+       "slot": "K",
        "team": "CLE"
       }
      ],
@@ -8285,7 +8285,7 @@
       },
       {
        "espn_id": 4869645,
-       "espn_proj": 10.89,
+       "espn_proj": 10.79,
        "injury": "ACTIVE",
        "name": "Caleb Douglas",
        "pos": "WR",
@@ -8355,7 +8355,7 @@
       },
       {
        "espn_id": 4682745,
-       "espn_proj": 4.19,
+       "espn_proj": 8.11,
        "injury": "ACTIVE",
        "name": "Jaylen Wright",
        "pos": "RB",
@@ -8371,5 +8371,5 @@
    ]
   }
  ],
- "updated": "2026-12-20T12:05:31+00:00"
+ "updated": "2026-12-20T17:16:39+00:00"
 }
