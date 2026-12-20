@@ -722,50 +722,50 @@
     },
     {
      "away": 9,
-     "away_live": 165.9,
+     "away_live": 179.8,
      "away_pts": 0.0,
      "home": 2,
-     "home_live": 86.1,
+     "home_live": 126.0,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
     },
     {
      "away": 7,
-     "away_live": 83.3,
+     "away_live": 94.3,
      "away_pts": 0.0,
      "home": 1,
-     "home_live": 68.9,
+     "home_live": 78.7,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
     },
     {
      "away": 4,
-     "away_live": 68.4,
+     "away_live": 117.0,
      "away_pts": 0.0,
      "home": 11,
-     "home_live": 114.4,
+     "home_live": 126.3,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
     },
     {
      "away": 5,
-     "away_live": 139.8,
+     "away_live": 155.9,
      "away_pts": 0.0,
      "home": 10,
-     "home_live": 72.6,
+     "home_live": 97.7,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
     },
     {
      "away": 8,
-     "away_live": 62.2,
+     "away_live": 74.4,
      "away_pts": 0.0,
      "home": 3,
-     "home_live": 85.6,
+     "home_live": 95.5,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
@@ -1022,7 +1022,7 @@
        "injury": "ACTIVE",
        "name": "Jaylen Waddle",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 10.4,
        "slot": "BN",
        "team": "DEN"
       },
@@ -1112,7 +1112,7 @@
        "injury": "NORMAL",
        "name": "Broncos D/ST",
        "pos": "DST",
-       "pts": 10.0,
+       "pts": 3.0,
        "slot": "DST",
        "team": "DEN"
       },
@@ -1142,7 +1142,7 @@
        "injury": "ACTIVE",
        "name": "Pat Bryant",
        "pos": "WR",
-       "pts": 4.6,
+       "pts": 21.4,
        "slot": "WR",
        "team": "DEN"
       },
@@ -1185,7 +1185,7 @@
        "injury": "ACTIVE",
        "name": "Ashton Jeanty",
        "pos": "RB",
-       "pts": 0.0,
+       "pts": 20.4,
        "slot": "RB",
        "team": "LV"
       },
@@ -1205,7 +1205,7 @@
        "injury": "ACTIVE",
        "name": "Breece Hall",
        "pos": "RB",
-       "pts": 4.1,
+       "pts": 5.9,
        "slot": "BN",
        "team": "NYJ"
       },
@@ -1235,7 +1235,7 @@
        "injury": "ACTIVE",
        "name": "Dak Prescott",
        "pos": "QB",
-       "pts": 0.1,
+       "pts": 19.6,
        "slot": "QB",
        "team": "DAL"
       },
@@ -1378,7 +1378,7 @@
        "injury": "ACTIVE",
        "name": "Trey McBride",
        "pos": "TE",
-       "pts": 0.0,
+       "pts": 9.9,
        "slot": "TE",
        "team": "ARI"
       },
@@ -1405,7 +1405,7 @@
       {
        "espn_id": 4047365,
        "espn_proj": 18.8,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Josh Jacobs",
        "pos": "RB",
        "pts": 17.5,
@@ -1498,7 +1498,7 @@
        "injury": "ACTIVE",
        "name": "Adonai Mitchell",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 6.9,
        "slot": "BN",
        "team": "NYJ"
       },
@@ -1508,7 +1508,7 @@
        "injury": "ACTIVE",
        "name": "Ryan Flournoy",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 8.2,
        "slot": "BN",
        "team": "DAL"
       }
@@ -1541,7 +1541,7 @@
        "injury": "ACTIVE",
        "name": "Brock Bowers",
        "pos": "TE",
-       "pts": 0.0,
+       "pts": 13.0,
        "slot": "TE",
        "team": "LV"
       },
@@ -1551,7 +1551,7 @@
        "injury": "ACTIVE",
        "name": "Garrett Wilson",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 17.7,
        "slot": "WR",
        "team": "NYJ"
       },
@@ -1581,7 +1581,7 @@
        "injury": "ACTIVE",
        "name": "Courtland Sutton",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 3.6,
        "slot": "BN",
        "team": "DEN"
       },
@@ -1621,7 +1621,7 @@
        "injury": "ACTIVE",
        "name": "Blake Corum",
        "pos": "RB",
-       "pts": 0.2,
+       "pts": 18.1,
        "slot": "RB",
        "team": "LA"
       },
@@ -1661,7 +1661,7 @@
        "injury": "ACTIVE",
        "name": "Michael Mayer",
        "pos": "TE",
-       "pts": 0.0,
+       "pts": 3.8,
        "slot": "BN",
        "team": "LV"
       },
@@ -1854,7 +1854,7 @@
        "injury": "ACTIVE",
        "name": "Bo Nix",
        "pos": "QB",
-       "pts": 1.0,
+       "pts": 17.1,
        "slot": "QB",
        "team": "DEN"
       }
@@ -1887,7 +1887,7 @@
        "injury": "ACTIVE",
        "name": "CeeDee Lamb",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 2.2,
        "slot": "WR",
        "team": "DAL"
       },
@@ -1897,7 +1897,7 @@
        "injury": "ACTIVE",
        "name": "Javonte Williams",
        "pos": "RB",
-       "pts": 0.6,
+       "pts": 9.4,
        "slot": "FLEX",
        "team": "DAL"
       },
@@ -2120,7 +2120,7 @@
        "injury": "ACTIVE",
        "name": "Matthew Stafford",
        "pos": "QB",
-       "pts": 0.0,
+       "pts": 12.9,
        "slot": "BN",
        "team": "LA"
       },
@@ -2160,7 +2160,7 @@
        "injury": "ACTIVE",
        "name": "George Pickens",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 12.2,
        "slot": "WR",
        "team": "DAL"
       },
@@ -2253,7 +2253,7 @@
        "injury": "ACTIVE",
        "name": "Kyren Williams",
        "pos": "RB",
-       "pts": 0.0,
+       "pts": 13.9,
        "slot": "RB",
        "team": "LA"
       },
@@ -2456,7 +2456,7 @@
        "injury": "ACTIVE",
        "name": "Brandon Aubrey",
        "pos": "K",
-       "pts": 0.0,
+       "pts": -2.0,
        "slot": "BN",
        "team": "DAL"
       },
@@ -2486,7 +2486,7 @@
        "injury": "ACTIVE",
        "name": "Braelon Allen",
        "pos": "RB",
-       "pts": 1.1,
+       "pts": 18.2,
        "slot": "RB",
        "team": "NYJ"
       },
@@ -2546,7 +2546,7 @@
        "injury": "ACTIVE",
        "name": "Jason Sanders",
        "pos": "K",
-       "pts": 1.0,
+       "pts": 9.0,
        "slot": "K",
        "team": "NYJ"
       }
@@ -2649,7 +2649,7 @@
        "injury": "ACTIVE",
        "name": "Jonah Coleman",
        "pos": "RB",
-       "pts": 2.3,
+       "pts": 14.2,
        "slot": "RB",
        "team": "DEN"
       },
@@ -2699,7 +2699,7 @@
        "injury": "ACTIVE",
        "name": "Tyler Allgeier",
        "pos": "RB",
-       "pts": 2.3,
+       "pts": 6.4,
        "slot": "BN",
        "team": "ARI"
       },
@@ -2709,7 +2709,7 @@
        "injury": "ACTIVE",
        "name": "RJ Harvey",
        "pos": "RB",
-       "pts": 0.7,
+       "pts": 6.3,
        "slot": "BN",
        "team": "DEN"
       },
@@ -3472,20 +3472,20 @@
     },
     {
      "away": 12,
-     "away_live": 85.38,
+     "away_live": 113.18,
      "away_pts": 0.0,
      "home": 10,
-     "home_live": 108.1,
+     "home_live": 145.3,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
     },
     {
      "away": 11,
-     "away_live": 96.18,
+     "away_live": 113.98,
      "away_pts": 0.0,
      "home": 14,
-     "home_live": 33.0,
+     "home_live": 77.0,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
@@ -3502,17 +3502,17 @@
     },
     {
      "away": 8,
-     "away_live": 96.96,
+     "away_live": 108.78,
      "away_pts": 0.0,
      "home": 6,
-     "home_live": 69.5,
+     "home_live": 93.8,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
     },
     {
      "away": 2,
-     "away_live": 108.36,
+     "away_live": 103.36,
      "away_pts": 0.0,
      "home": 13,
      "home_live": 107.54,
@@ -3832,7 +3832,7 @@
        "injury": "ACTIVE",
        "name": "Jonah Coleman",
        "pos": "RB",
-       "pts": 2.3,
+       "pts": 14.2,
        "slot": "BN",
        "team": "DEN"
       },
@@ -3872,7 +3872,7 @@
        "injury": "ACTIVE",
        "name": "Pat Bryant",
        "pos": "WR",
-       "pts": 4.6,
+       "pts": 21.4,
        "slot": "BN",
        "team": "DEN"
       },
@@ -4045,7 +4045,7 @@
        "injury": "NORMAL",
        "name": "Raiders D/ST",
        "pos": "DST",
-       "pts": 9.0,
+       "pts": 4.0,
        "slot": "DST",
        "team": "LV"
       },
@@ -4118,7 +4118,7 @@
        "injury": "ACTIVE",
        "name": "Javonte Williams",
        "pos": "RB",
-       "pts": 0.6,
+       "pts": 9.4,
        "slot": "BN",
        "team": "DAL"
       },
@@ -4291,7 +4291,7 @@
        "injury": "ACTIVE",
        "name": "Brock Bowers",
        "pos": "TE",
-       "pts": 0.0,
+       "pts": 13.0,
        "slot": "BN",
        "team": "LV"
       },
@@ -4301,7 +4301,7 @@
        "injury": "ACTIVE",
        "name": "Kyren Williams",
        "pos": "RB",
-       "pts": 0.0,
+       "pts": 13.9,
        "slot": "FLEX",
        "team": "LA"
       },
@@ -4311,7 +4311,7 @@
        "injury": "ACTIVE",
        "name": "Jaylen Waddle",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 10.4,
        "slot": "WR",
        "team": "DEN"
       },
@@ -4348,7 +4348,7 @@
       {
        "espn_id": 4047365,
        "espn_proj": 17.71,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Josh Jacobs",
        "pos": "RB",
        "pts": 17.5,
@@ -4534,7 +4534,7 @@
        "injury": "ACTIVE",
        "name": "Dak Prescott",
        "pos": "QB",
-       "pts": 0.1,
+       "pts": 18.16,
        "slot": "BN",
        "team": "DAL"
       },
@@ -4574,7 +4574,7 @@
        "injury": "ACTIVE",
        "name": "Bo Nix",
        "pos": "QB",
-       "pts": 1.56,
+       "pts": 13.38,
        "slot": "QB",
        "team": "DEN"
       },
@@ -4647,7 +4647,7 @@
        "injury": "ACTIVE",
        "name": "Ashton Jeanty",
        "pos": "RB",
-       "pts": 0.0,
+       "pts": 20.4,
        "slot": "RB",
        "team": "LV"
       },
@@ -4777,7 +4777,7 @@
        "injury": "ACTIVE",
        "name": "Konata Mumpfield",
        "pos": "WR",
-       "pts": 1.4,
+       "pts": 9.2,
        "slot": "FLEX",
        "team": "LA"
       },
@@ -4807,7 +4807,7 @@
        "injury": "ACTIVE",
        "name": "Matt Gay",
        "pos": "K",
-       "pts": 0.0,
+       "pts": 9.0,
        "slot": "K",
        "team": "LV"
       }
@@ -4860,7 +4860,7 @@
        "injury": "ACTIVE",
        "name": "Garrett Wilson",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 17.7,
        "slot": "FLEX",
        "team": "NYJ"
       },
@@ -4940,7 +4940,7 @@
        "injury": "ACTIVE",
        "name": "Tre Tucker",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 7.7,
        "slot": "BN",
        "team": "LV"
       },
@@ -4950,7 +4950,7 @@
        "injury": "ACTIVE",
        "name": "Pat Freiermuth",
        "pos": "TE",
-       "pts": 9.3,
+       "pts": 9.4,
        "slot": "TE",
        "team": "PIT"
       },
@@ -5043,7 +5043,7 @@
        "injury": "ACTIVE",
        "name": "Trey McBride",
        "pos": "TE",
-       "pts": 0.0,
+       "pts": 9.9,
        "slot": "TE",
        "team": "ARI"
       },
@@ -5153,7 +5153,7 @@
        "injury": "ACTIVE",
        "name": "Blake Corum",
        "pos": "RB",
-       "pts": 0.2,
+       "pts": 18.1,
        "slot": "FLEX",
        "team": "LA"
       },
@@ -5163,7 +5163,7 @@
        "injury": "ACTIVE",
        "name": "Ryan Flournoy",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 8.2,
        "slot": "BN",
        "team": "DAL"
       },
@@ -5306,7 +5306,7 @@
        "injury": "ACTIVE",
        "name": "Matthew Stafford",
        "pos": "QB",
-       "pts": 0.24,
+       "pts": 9.74,
        "slot": "BN",
        "team": "LA"
       },
@@ -5379,7 +5379,7 @@
        "injury": "ACTIVE",
        "name": "CeeDee Lamb",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 2.2,
        "slot": "WR",
        "team": "DAL"
       },
@@ -5389,7 +5389,7 @@
        "injury": "ACTIVE",
        "name": "George Pickens",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 12.2,
        "slot": "WR",
        "team": "DAL"
       },
@@ -5399,7 +5399,7 @@
        "injury": "ACTIVE",
        "name": "Breece Hall",
        "pos": "RB",
-       "pts": 4.1,
+       "pts": 5.9,
        "slot": "RB",
        "team": "NYJ"
       },
@@ -5429,7 +5429,7 @@
        "injury": "ACTIVE",
        "name": "Brandon Aubrey",
        "pos": "K",
-       "pts": 0.0,
+       "pts": 1.0,
        "slot": "K",
        "team": "DAL"
       },
@@ -5479,7 +5479,7 @@
        "injury": "ACTIVE",
        "name": "Braelon Allen",
        "pos": "RB",
-       "pts": 1.1,
+       "pts": 18.2,
        "slot": "FLEX",
        "team": "NYJ"
       },
@@ -5499,7 +5499,7 @@
        "injury": "ACTIVE",
        "name": "Tyler Allgeier",
        "pos": "RB",
-       "pts": 2.3,
+       "pts": 6.4,
        "slot": "FLEX",
        "team": "ARI"
       },
@@ -5519,7 +5519,7 @@
        "injury": "ACTIVE",
        "name": "Jason Sanders",
        "pos": "K",
-       "pts": 1.0,
+       "pts": 9.0,
        "slot": "BN",
        "team": "NYJ"
       },
@@ -5529,7 +5529,7 @@
        "injury": "ACTIVE",
        "name": "RJ Harvey",
        "pos": "RB",
-       "pts": 0.7,
+       "pts": 6.3,
        "slot": "RB",
        "team": "DEN"
       },
@@ -6275,24 +6275,24 @@
      "away_live": null,
      "away_pts": null,
      "home": 10,
-     "home_live": 138.3,
+     "home_live": 151.3,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
     },
     {
      "away": 7,
-     "away_live": 105.0,
+     "away_live": 154.1,
      "away_pts": 0.0,
      "home": 3,
-     "home_live": 105.14,
+     "home_live": 129.64,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
     },
     {
      "away": 1,
-     "away_live": 98.48,
+     "away_live": 124.38,
      "away_pts": 0.0,
      "home": 6,
      "home_live": 77.98,
@@ -6305,27 +6305,27 @@
      "away_live": null,
      "away_pts": null,
      "home": 5,
-     "home_live": 113.24,
+     "home_live": 118.44,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
     },
     {
      "away": 2,
-     "away_live": 55.6,
+     "away_live": 66.2,
      "away_pts": 0.0,
      "home": 8,
-     "home_live": 54.74,
+     "home_live": 66.44,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
     },
     {
      "away": 9,
-     "away_live": 81.86,
+     "away_live": 128.48,
      "away_pts": 0.0,
      "home": 4,
-     "home_live": 70.8,
+     "home_live": 77.7,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
@@ -6562,7 +6562,7 @@
        "injury": "ACTIVE",
        "name": "Blake Corum",
        "pos": "RB",
-       "pts": 0.2,
+       "pts": 18.1,
        "slot": "RB",
        "team": "LA"
       },
@@ -6622,7 +6622,7 @@
        "injury": "ACTIVE",
        "name": "Tyler Allgeier",
        "pos": "RB",
-       "pts": 2.3,
+       "pts": 6.4,
        "slot": "BN",
        "team": "ARI"
       },
@@ -6632,7 +6632,7 @@
        "injury": "ACTIVE",
        "name": "Tre Tucker",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 7.7,
        "slot": "BN",
        "team": "LV"
       },
@@ -6682,7 +6682,7 @@
        "injury": "ACTIVE",
        "name": "Jason Sanders",
        "pos": "K",
-       "pts": 1.0,
+       "pts": 9.0,
        "slot": "K",
        "team": "NYJ"
       },
@@ -6735,7 +6735,7 @@
        "injury": "ACTIVE",
        "name": "Breece Hall",
        "pos": "RB",
-       "pts": 4.1,
+       "pts": 5.9,
        "slot": "RB",
        "team": "NYJ"
       },
@@ -6875,7 +6875,7 @@
        "injury": "ACTIVE",
        "name": "Javonte Williams",
        "pos": "RB",
-       "pts": 0.6,
+       "pts": 9.4,
        "slot": "FLEX",
        "team": "DAL"
       },
@@ -6908,7 +6908,7 @@
        "injury": "ACTIVE",
        "name": "Trey McBride",
        "pos": "TE",
-       "pts": 0.0,
+       "pts": 9.9,
        "slot": "TE",
        "team": "ARI"
       },
@@ -6998,7 +6998,7 @@
        "injury": "ACTIVE",
        "name": "Matt Gay",
        "pos": "K",
-       "pts": 0.0,
+       "pts": 9.0,
        "slot": "K",
        "team": "LV"
       },
@@ -7038,7 +7038,7 @@
        "injury": "ACTIVE",
        "name": "RJ Harvey",
        "pos": "RB",
-       "pts": 0.7,
+       "pts": 6.3,
        "slot": "RB",
        "team": "DEN"
       },
@@ -7058,7 +7058,7 @@
        "injury": "ACTIVE",
        "name": "Pat Freiermuth",
        "pos": "TE",
-       "pts": 9.3,
+       "pts": 9.4,
        "slot": "BN",
        "team": "PIT"
       },
@@ -7211,14 +7211,14 @@
        "injury": "ACTIVE",
        "name": "Adonai Mitchell",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 6.9,
        "slot": "FLEX",
        "team": "NYJ"
       },
       {
        "espn_id": 4360698,
        "espn_proj": 10.86,
-       "injury": "QUESTIONABLE",
+       "injury": "DOUBTFUL",
        "name": "Joe Milton III",
        "pos": "QB",
        "pts": 22.8,
@@ -7294,7 +7294,7 @@
        "injury": "ACTIVE",
        "name": "George Pickens",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 12.2,
        "slot": "FLEX",
        "team": "DAL"
       },
@@ -7311,7 +7311,7 @@
       {
        "espn_id": 4047365,
        "espn_proj": 17.71,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Josh Jacobs",
        "pos": "RB",
        "pts": 17.5,
@@ -7394,7 +7394,7 @@
        "injury": "NORMAL",
        "name": "Broncos D/ST",
        "pos": "DST",
-       "pts": 10.0,
+       "pts": 3.0,
        "slot": "DST",
        "team": "DEN"
       },
@@ -7607,7 +7607,7 @@
        "injury": "ACTIVE",
        "name": "Konata Mumpfield",
        "pos": "WR",
-       "pts": 1.4,
+       "pts": 9.2,
        "slot": "BN",
        "team": "LA"
       },
@@ -7660,7 +7660,7 @@
        "injury": "ACTIVE",
        "name": "Ashton Jeanty",
        "pos": "RB",
-       "pts": 0.0,
+       "pts": 20.4,
        "slot": "RB",
        "team": "LV"
       },
@@ -7770,7 +7770,7 @@
        "injury": "ACTIVE",
        "name": "Jonah Coleman",
        "pos": "RB",
-       "pts": 2.3,
+       "pts": 14.2,
        "slot": "RB",
        "team": "DEN"
       },
@@ -7780,7 +7780,7 @@
        "injury": "ACTIVE",
        "name": "Pat Bryant",
        "pos": "WR",
-       "pts": 4.6,
+       "pts": 21.4,
        "slot": "FLEX",
        "team": "DEN"
       },
@@ -7873,7 +7873,7 @@
        "injury": "ACTIVE",
        "name": "Matthew Stafford",
        "pos": "QB",
-       "pts": 0.24,
+       "pts": 9.74,
        "slot": "QB",
        "team": "LA"
       },
@@ -7893,7 +7893,7 @@
        "injury": "ACTIVE",
        "name": "Courtland Sutton",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 3.6,
        "slot": "BN",
        "team": "DEN"
       },
@@ -7903,7 +7903,7 @@
        "injury": "ACTIVE",
        "name": "CeeDee Lamb",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 2.2,
        "slot": "WR",
        "team": "DAL"
       },
@@ -7953,7 +7953,7 @@
        "injury": "ACTIVE",
        "name": "Kyren Williams",
        "pos": "RB",
-       "pts": 0.0,
+       "pts": 13.9,
        "slot": "BN",
        "team": "LA"
       },
@@ -8036,7 +8036,7 @@
        "injury": "ACTIVE",
        "name": "Brandon Aubrey",
        "pos": "K",
-       "pts": 0.0,
+       "pts": 1.0,
        "slot": "BN",
        "team": "DAL"
       },
@@ -8046,7 +8046,7 @@
        "injury": "ACTIVE",
        "name": "Dak Prescott",
        "pos": "QB",
-       "pts": 0.1,
+       "pts": 18.16,
        "slot": "BN",
        "team": "DAL"
       },
@@ -8106,7 +8106,7 @@
        "injury": "ACTIVE",
        "name": "Jaylen Waddle",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 10.4,
        "slot": "BN",
        "team": "DEN"
       },
@@ -8146,7 +8146,7 @@
        "injury": "ACTIVE",
        "name": "Garrett Wilson",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 17.7,
        "slot": "WR",
        "team": "NYJ"
       },
@@ -8156,7 +8156,7 @@
        "injury": "ACTIVE",
        "name": "Braelon Allen",
        "pos": "RB",
-       "pts": 1.1,
+       "pts": 18.2,
        "slot": "RB",
        "team": "NYJ"
       },
@@ -8166,7 +8166,7 @@
        "injury": "ACTIVE",
        "name": "Bo Nix",
        "pos": "QB",
-       "pts": 1.56,
+       "pts": 13.38,
        "slot": "QB",
        "team": "DEN"
       },
@@ -8209,7 +8209,7 @@
        "injury": "ACTIVE",
        "name": "Brock Bowers",
        "pos": "TE",
-       "pts": 0.0,
+       "pts": 13.0,
        "slot": "TE",
        "team": "LV"
       },
@@ -8381,5 +8381,5 @@
    ]
   }
  ],
- "updated": "2026-12-20T21:31:45+00:00"
+ "updated": "2026-12-20T23:44:32+00:00"
 }
