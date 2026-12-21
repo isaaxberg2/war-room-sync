@@ -725,17 +725,17 @@
      "away_live": 179.8,
      "away_pts": 0.0,
      "home": 2,
-     "home_live": 142.6,
+     "home_live": 144.6,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
     },
     {
      "away": 7,
-     "away_live": 104.6,
+     "away_live": 106.6,
      "away_pts": 0.0,
      "home": 1,
-     "home_live": 113.3,
+     "home_live": 115.9,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
@@ -745,7 +745,7 @@
      "away_live": 145.7,
      "away_pts": 0.0,
      "home": 11,
-     "home_live": 139.7,
+     "home_live": 149.7,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
@@ -762,7 +762,7 @@
     },
     {
      "away": 8,
-     "away_live": 89.8,
+     "away_live": 101.0,
      "away_pts": 0.0,
      "home": 3,
      "home_live": 98.7,
@@ -992,7 +992,7 @@
        "injury": "ACTIVE",
        "name": "Jahmyr Gibbs",
        "pos": "RB",
-       "pts": 32.6,
+       "pts": 35.2,
        "slot": "RB",
        "team": "DET"
       },
@@ -1072,7 +1072,7 @@
        "injury": "ACTIVE",
        "name": "T.J. Hockenson",
        "pos": "TE",
-       "pts": 3.2,
+       "pts": 15.2,
        "slot": "BN",
        "team": "MIN"
       },
@@ -1225,7 +1225,7 @@
        "injury": "ACTIVE",
        "name": "Sam LaPorta",
        "pos": "TE",
-       "pts": 4.3,
+       "pts": 6.3,
        "slot": "TE",
        "team": "DET"
       },
@@ -1285,7 +1285,7 @@
        "injury": "ACTIVE",
        "name": "Kirk Cousins",
        "pos": "QB",
-       "pts": 12.0,
+       "pts": 25.3,
        "slot": "BN",
        "team": "MIN"
       },
@@ -1428,7 +1428,7 @@
        "injury": "ACTIVE",
        "name": "Jordan Addison",
        "pos": "WR",
-       "pts": 14.3,
+       "pts": 23.6,
        "slot": "BN",
        "team": "MIN"
       },
@@ -1977,7 +1977,7 @@
        "injury": "ACTIVE",
        "name": "Will Reichard",
        "pos": "K",
-       "pts": 5.0,
+       "pts": 7.0,
        "slot": "K",
        "team": "MIN"
       },
@@ -2140,7 +2140,7 @@
        "injury": "ACTIVE",
        "name": "Jake Bates",
        "pos": "K",
-       "pts": 5.0,
+       "pts": 11.0,
        "slot": "K",
        "team": "DET"
       },
@@ -2150,7 +2150,7 @@
        "injury": "ACTIVE",
        "name": "Jameson Williams",
        "pos": "WR",
-       "pts": 8.6,
+       "pts": 13.8,
        "slot": "FLEX",
        "team": "DET"
       },
@@ -2293,7 +2293,7 @@
        "injury": "ACTIVE",
        "name": "Aaron Jones Sr.",
        "pos": "RB",
-       "pts": 2.0,
+       "pts": 9.3,
        "slot": "BN",
        "team": "MIN"
       },
@@ -2323,7 +2323,7 @@
        "injury": "ACTIVE",
        "name": "Jared Goff",
        "pos": "QB",
-       "pts": 6.0,
+       "pts": 7.9,
        "slot": "BN",
        "team": "DET"
       },
@@ -2659,7 +2659,7 @@
        "injury": "ACTIVE",
        "name": "Justin Jefferson",
        "pos": "WR",
-       "pts": 9.4,
+       "pts": 19.4,
        "slot": "FLEX",
        "team": "MIN"
       },
@@ -3472,7 +3472,7 @@
     },
     {
      "away": 12,
-     "away_live": 130.28,
+     "away_live": 135.48,
      "away_pts": 0.0,
      "home": 10,
      "home_live": 160.1,
@@ -3482,10 +3482,10 @@
     },
     {
      "away": 11,
-     "away_live": 126.38,
+     "away_live": 136.38,
      "away_pts": 0.0,
      "home": 14,
-     "home_live": 97.3,
+     "home_live": 99.08,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
@@ -3502,7 +3502,7 @@
     },
     {
      "away": 8,
-     "away_live": 121.44,
+     "away_live": 123.44,
      "away_pts": 0.0,
      "home": 6,
      "home_live": 93.8,
@@ -3512,10 +3512,10 @@
     },
     {
      "away": 2,
-     "away_live": 106.36,
+     "away_live": 112.36,
      "away_pts": 0.0,
      "home": 13,
-     "home_live": 124.94,
+     "home_live": 142.24,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
@@ -3722,7 +3722,7 @@
        "injury": "ACTIVE",
        "name": "Jahmyr Gibbs",
        "pos": "RB",
-       "pts": 27.6,
+       "pts": 30.2,
        "slot": "BN",
        "team": "DET"
       },
@@ -3822,7 +3822,7 @@
        "injury": "ACTIVE",
        "name": "T.J. Hockenson",
        "pos": "TE",
-       "pts": 3.2,
+       "pts": 15.2,
        "slot": "BN",
        "team": "MIN"
       },
@@ -3975,7 +3975,7 @@
        "injury": "ACTIVE",
        "name": "Sam LaPorta",
        "pos": "TE",
-       "pts": 4.3,
+       "pts": 6.3,
        "slot": "BN",
        "team": "DET"
       },
@@ -4055,7 +4055,7 @@
        "injury": "ACTIVE",
        "name": "Jake Bates",
        "pos": "K",
-       "pts": 5.0,
+       "pts": 11.0,
        "slot": "K",
        "team": "DET"
       },
@@ -4604,7 +4604,7 @@
        "injury": "ACTIVE",
        "name": "Will Reichard",
        "pos": "K",
-       "pts": 5.0,
+       "pts": 7.0,
        "slot": "K",
        "team": "MIN"
       },
@@ -4830,7 +4830,7 @@
        "injury": "ACTIVE",
        "name": "Justin Jefferson",
        "pos": "WR",
-       "pts": 9.4,
+       "pts": 19.4,
        "slot": "WR",
        "team": "MIN"
       },
@@ -5063,7 +5063,7 @@
        "injury": "ACTIVE",
        "name": "Jameson Williams",
        "pos": "WR",
-       "pts": 8.6,
+       "pts": 13.8,
        "slot": "WR",
        "team": "DET"
       },
@@ -5256,7 +5256,7 @@
        "injury": "ACTIVE",
        "name": "Aaron Jones Sr.",
        "pos": "RB",
-       "pts": 2.0,
+       "pts": 9.3,
        "slot": "RB",
        "team": "MIN"
       },
@@ -5326,7 +5326,7 @@
        "injury": "NORMAL",
        "name": "Lions D/ST",
        "pos": "DST",
-       "pts": 9.0,
+       "pts": 19.0,
        "slot": "DST",
        "team": "DET"
       },
@@ -5356,7 +5356,7 @@
        "injury": "ACTIVE",
        "name": "Jordan Mason",
        "pos": "RB",
-       "pts": 0.9,
+       "pts": 3.8,
        "slot": "BN",
        "team": "MIN"
       }
@@ -5469,7 +5469,7 @@
        "injury": "ACTIVE",
        "name": "Jared Goff",
        "pos": "QB",
-       "pts": 4.8,
+       "pts": 6.58,
        "slot": "QB",
        "team": "DET"
       },
@@ -5509,7 +5509,7 @@
        "injury": "ACTIVE",
        "name": "Kirk Cousins",
        "pos": "QB",
-       "pts": 8.84,
+       "pts": 18.78,
        "slot": "BN",
        "team": "MIN"
       },
@@ -6295,7 +6295,7 @@
      "away_live": 129.68,
      "away_pts": 0.0,
      "home": 6,
-     "home_live": 118.18,
+     "home_live": 142.78,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
@@ -6305,27 +6305,27 @@
      "away_live": null,
      "away_pts": null,
      "home": 5,
-     "home_live": 127.24,
+     "home_live": 129.24,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
     },
     {
      "away": 2,
-     "away_live": 91.6,
+     "away_live": 102.9,
      "away_pts": 0.0,
      "home": 8,
-     "home_live": 87.2,
+     "home_live": 98.4,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
     },
     {
      "away": 9,
-     "away_live": 147.54,
+     "away_live": 157.54,
      "away_pts": 0.0,
      "home": 4,
-     "home_live": 84.5,
+     "home_live": 93.58,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
@@ -6765,7 +6765,7 @@
        "injury": "ACTIVE",
        "name": "Sam LaPorta",
        "pos": "TE",
-       "pts": 4.3,
+       "pts": 6.3,
        "slot": "TE",
        "team": "DET"
       },
@@ -6785,7 +6785,7 @@
        "injury": "ACTIVE",
        "name": "Jordan Addison",
        "pos": "WR",
-       "pts": 14.3,
+       "pts": 23.6,
        "slot": "WR",
        "team": "MIN"
       },
@@ -7161,7 +7161,7 @@
        "injury": "ACTIVE",
        "name": "Aaron Jones Sr.",
        "pos": "RB",
-       "pts": 2.0,
+       "pts": 9.3,
        "slot": "RB",
        "team": "MIN"
       },
@@ -7191,7 +7191,7 @@
        "injury": "ACTIVE",
        "name": "Jared Goff",
        "pos": "QB",
-       "pts": 4.8,
+       "pts": 6.58,
        "slot": "QB",
        "team": "DET"
       },
@@ -7364,7 +7364,7 @@
        "injury": "ACTIVE",
        "name": "Will Reichard",
        "pos": "K",
-       "pts": 5.0,
+       "pts": 7.0,
        "slot": "K",
        "team": "MIN"
       },
@@ -7517,7 +7517,7 @@
        "injury": "ACTIVE",
        "name": "Justin Jefferson",
        "pos": "WR",
-       "pts": 9.4,
+       "pts": 19.4,
        "slot": "WR",
        "team": "MIN"
       },
@@ -7537,7 +7537,7 @@
        "injury": "ACTIVE",
        "name": "Jahmyr Gibbs",
        "pos": "RB",
-       "pts": 27.6,
+       "pts": 30.2,
        "slot": "RB",
        "team": "DET"
       },
@@ -7557,7 +7557,7 @@
        "injury": "ACTIVE",
        "name": "T.J. Hockenson",
        "pos": "TE",
-       "pts": 3.2,
+       "pts": 15.2,
        "slot": "FLEX",
        "team": "MIN"
       },
@@ -7863,7 +7863,7 @@
        "injury": "ACTIVE",
        "name": "Jameson Williams",
        "pos": "WR",
-       "pts": 8.6,
+       "pts": 13.8,
        "slot": "FLEX",
        "team": "DET"
       },
@@ -7943,7 +7943,7 @@
        "injury": "ACTIVE",
        "name": "Jake Bates",
        "pos": "K",
-       "pts": 5.0,
+       "pts": 11.0,
        "slot": "K",
        "team": "DET"
       },
@@ -8066,7 +8066,7 @@
        "injury": "NORMAL",
        "name": "Lions D/ST",
        "pos": "DST",
-       "pts": 9.0,
+       "pts": 19.0,
        "slot": "DST",
        "team": "DET"
       },
@@ -8269,7 +8269,7 @@
        "injury": "ACTIVE",
        "name": "Jordan Mason",
        "pos": "RB",
-       "pts": 0.9,
+       "pts": 3.8,
        "slot": "BN",
        "team": "MIN"
       },
@@ -8381,5 +8381,5 @@
    ]
   }
  ],
- "updated": "2026-12-21T03:18:14+00:00"
+ "updated": "2026-12-21T05:29:51+00:00"
 }
