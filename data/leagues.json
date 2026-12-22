@@ -1332,7 +1332,7 @@
       {
        "espn_id": 5081335,
        "espn_proj": 10.65,
-       "injury": "ACTIVE",
+       "injury": "INJURY_RESERVE",
        "name": "Drew Stevens",
        "pos": "K",
        "pts": 2.0,
@@ -1475,7 +1475,7 @@
       {
        "espn_id": 4427095,
        "espn_proj": 7.58,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "DeMario Douglas",
        "pos": "WR",
        "pts": null,
@@ -1608,7 +1608,7 @@
       {
        "espn_id": 4429023,
        "espn_proj": 0.0,
-       "injury": "OUT",
+       "injury": "ACTIVE",
        "name": "MarShawn Lloyd",
        "pos": "RB",
        "pts": 0.0,
@@ -2197,7 +2197,7 @@
       {
        "espn_id": 4241478,
        "espn_proj": 16.06,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "DeVonta Smith",
        "pos": "WR",
        "pts": 19.9,
@@ -3749,7 +3749,7 @@
       {
        "espn_id": 4241478,
        "espn_proj": 14.73,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "DeVonta Smith",
        "pos": "WR",
        "pts": 19.9,
@@ -4581,7 +4581,7 @@
       {
        "espn_id": 3055899,
        "espn_proj": 0.0,
-       "injury": "ACTIVE",
+       "injury": "OUT",
        "name": "Harrison Butker",
        "pos": "K",
        "pts": null,
@@ -5486,7 +5486,7 @@
       {
        "espn_id": 4427095,
        "espn_proj": 7.33,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "DeMario Douglas",
        "pos": "WR",
        "pts": null,
@@ -6852,7 +6852,7 @@
       {
        "espn_id": 3055899,
        "espn_proj": 0.0,
-       "injury": "ACTIVE",
+       "injury": "OUT",
        "name": "Harrison Butker",
        "pos": "K",
        "pts": null,
@@ -7238,7 +7238,7 @@
       {
        "espn_id": 5082424,
        "espn_proj": 0.0,
-       "injury": "OUT",
+       "injury": "ACTIVE",
        "name": "Dominic Zvada",
        "pos": "K",
        "pts": 0.0,
@@ -8216,7 +8216,7 @@
       {
        "espn_id": 4241478,
        "espn_proj": 14.73,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "DeVonta Smith",
        "pos": "WR",
        "pts": 19.9,
@@ -8366,7 +8366,7 @@
       {
        "espn_id": 4682745,
        "espn_proj": 8.11,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Jaylen Wright",
        "pos": "RB",
        "pts": 3.6,
@@ -8381,5 +8381,5 @@
    ]
   }
  ],
- "updated": "2026-12-21T15:03:21+00:00"
+ "updated": "2026-12-22T00:28:50+00:00"
 }
