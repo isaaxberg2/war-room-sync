@@ -732,10 +732,10 @@
     },
     {
      "away": 7,
-     "away_live": 106.6,
+     "away_live": 117.8,
      "away_pts": 0.0,
      "home": 1,
-     "home_live": 115.9,
+     "home_live": 145.7,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
@@ -755,14 +755,14 @@
      "away_live": 166.8,
      "away_pts": 0.0,
      "home": 10,
-     "home_live": 100.1,
+     "home_live": 107.2,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
     },
     {
      "away": 8,
-     "away_live": 101.0,
+     "away_live": 117.4,
      "away_pts": 0.0,
      "home": 3,
      "home_live": 98.7,
@@ -1002,7 +1002,7 @@
        "injury": "ACTIVE",
        "name": "Rashee Rice",
        "pos": "WR",
-       "pts": null,
+       "pts": 2.7,
        "slot": "BN",
        "team": "KC"
       },
@@ -1012,7 +1012,7 @@
        "injury": "ACTIVE",
        "name": "Kenneth Walker III",
        "pos": "RB",
-       "pts": null,
+       "pts": 29.8,
        "slot": "RB",
        "team": "KC"
       },
@@ -1265,7 +1265,7 @@
        "injury": "ACTIVE",
        "name": "Josh Downs",
        "pos": "WR",
-       "pts": null,
+       "pts": 1.6,
        "slot": "BN",
        "team": "KC"
       },
@@ -1438,7 +1438,7 @@
        "injury": "ACTIVE",
        "name": "Romeo Doubs",
        "pos": "WR",
-       "pts": null,
+       "pts": 5.7,
        "slot": "IR",
        "team": "NE"
       },
@@ -1478,7 +1478,7 @@
        "injury": "ACTIVE",
        "name": "DeMario Douglas",
        "pos": "WR",
-       "pts": null,
+       "pts": 4.5,
        "slot": "BN",
        "team": "NE"
       },
@@ -1638,7 +1638,7 @@
       {
        "espn_id": 4366031,
        "espn_proj": 7.52,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Tank Dell",
        "pos": "WR",
        "pts": 11.8,
@@ -1714,7 +1714,7 @@
        "injury": "INJURY_RESERVE",
        "name": "A.J. Brown",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "NE"
       },
@@ -1744,7 +1744,7 @@
        "injury": "INJURY_RESERVE",
        "name": "TreVeyon Henderson",
        "pos": "RB",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "NE"
       },
@@ -1774,7 +1774,7 @@
        "injury": "ACTIVE",
        "name": "Hunter Henry",
        "pos": "TE",
-       "pts": null,
+       "pts": 15.0,
        "slot": "BN",
        "team": "NE"
       },
@@ -1814,7 +1814,7 @@
        "injury": "OUT",
        "name": "Drake Maye",
        "pos": "QB",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "NE"
       },
@@ -1957,7 +1957,7 @@
        "injury": "ACTIVE",
        "name": "Travis Kelce",
        "pos": "TE",
-       "pts": null,
+       "pts": 11.2,
        "slot": "TE",
        "team": "KC"
       },
@@ -2070,7 +2070,7 @@
        "injury": "ACTIVE",
        "name": "Rhamondre Stevenson",
        "pos": "RB",
-       "pts": null,
+       "pts": 16.4,
        "slot": "RB",
        "team": "NE"
       },
@@ -2363,7 +2363,7 @@
        "injury": "NORMAL",
        "name": "Chiefs D/ST",
        "pos": "DST",
-       "pts": null,
+       "pts": 6.0,
        "slot": "BN",
        "team": "KC"
       },
@@ -2476,7 +2476,7 @@
        "injury": "ACTIVE",
        "name": "Patrick Mahomes",
        "pos": "QB",
-       "pts": null,
+       "pts": 7.1,
        "slot": "QB",
        "team": "KC"
       },
@@ -2679,7 +2679,7 @@
        "injury": "ACTIVE",
        "name": "Emmett Johnson",
        "pos": "RB",
-       "pts": null,
+       "pts": 1.9,
        "slot": "BN",
        "team": "KC"
       },
@@ -3502,17 +3502,17 @@
     },
     {
      "away": 8,
-     "away_live": 123.44,
+     "away_live": 126.14,
      "away_pts": 0.0,
      "home": 6,
-     "home_live": 93.8,
+     "home_live": 111.0,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
     },
     {
      "away": 2,
-     "away_live": 112.36,
+     "away_live": 128.76,
      "away_pts": 0.0,
      "home": 13,
      "home_live": 142.24,
@@ -3732,7 +3732,7 @@
        "injury": "ACTIVE",
        "name": "Kenneth Walker III",
        "pos": "RB",
-       "pts": null,
+       "pts": 24.8,
        "slot": "BN",
        "team": "KC"
       },
@@ -3955,7 +3955,7 @@
        "injury": "ACTIVE",
        "name": "Rhamondre Stevenson",
        "pos": "RB",
-       "pts": null,
+       "pts": 16.4,
        "slot": "FLEX",
        "team": "NE"
       },
@@ -3995,7 +3995,7 @@
        "injury": "ACTIVE",
        "name": "Josh Downs",
        "pos": "WR",
-       "pts": null,
+       "pts": 1.6,
        "slot": "BN",
        "team": "KC"
       },
@@ -4198,14 +4198,14 @@
        "injury": "ACTIVE",
        "name": "Mack Hollins",
        "pos": "WR",
-       "pts": null,
+       "pts": 8.2,
        "slot": "BN",
        "team": "NE"
       },
       {
        "espn_id": 4686422,
        "espn_proj": 8.59,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Xavier Hutchinson",
        "pos": "WR",
        "pts": 6.4,
@@ -4341,7 +4341,7 @@
        "injury": "ACTIVE",
        "name": "Travis Kelce",
        "pos": "TE",
-       "pts": null,
+       "pts": 11.2,
        "slot": "TE",
        "team": "KC"
       },
@@ -4371,7 +4371,7 @@
        "injury": "NORMAL",
        "name": "Patriots D/ST",
        "pos": "DST",
-       "pts": null,
+       "pts": 4.0,
        "slot": "BN",
        "team": "NE"
       },
@@ -4411,7 +4411,7 @@
        "injury": "ACTIVE",
        "name": "Emmett Johnson",
        "pos": "RB",
-       "pts": null,
+       "pts": 1.9,
        "slot": "BN",
        "team": "KC"
       },
@@ -4421,7 +4421,7 @@
        "injury": "NORMAL",
        "name": "Chiefs D/ST",
        "pos": "DST",
-       "pts": null,
+       "pts": 6.0,
        "slot": "DST",
        "team": "KC"
       },
@@ -4474,7 +4474,7 @@
        "injury": "ACTIVE",
        "name": "Rashee Rice",
        "pos": "WR",
-       "pts": null,
+       "pts": 2.7,
        "slot": "WR",
        "team": "KC"
       },
@@ -4584,7 +4584,7 @@
        "injury": "OUT",
        "name": "Harrison Butker",
        "pos": "K",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "KC"
       },
@@ -4594,7 +4594,7 @@
        "injury": "ACTIVE",
        "name": "Xavier Worthy",
        "pos": "WR",
-       "pts": null,
+       "pts": 2.2,
        "slot": "BN",
        "team": "KC"
       },
@@ -4657,7 +4657,7 @@
        "injury": "INJURY_RESERVE",
        "name": "A.J. Brown",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "IR",
        "team": "NE"
       },
@@ -4890,7 +4890,7 @@
        "injury": "INJURY_RESERVE",
        "name": "TreVeyon Henderson",
        "pos": "RB",
-       "pts": null,
+       "pts": 0.0,
        "slot": "IR",
        "team": "NE"
       },
@@ -4920,7 +4920,7 @@
        "injury": "ACTIVE",
        "name": "Patrick Mahomes",
        "pos": "QB",
-       "pts": null,
+       "pts": 6.46,
        "slot": "BN",
        "team": "KC"
       },
@@ -5173,7 +5173,7 @@
        "injury": "ACTIVE",
        "name": "Hunter Henry",
        "pos": "TE",
-       "pts": null,
+       "pts": 15.0,
        "slot": "BN",
        "team": "NE"
       },
@@ -5489,7 +5489,7 @@
        "injury": "ACTIVE",
        "name": "DeMario Douglas",
        "pos": "WR",
-       "pts": null,
+       "pts": 4.5,
        "slot": "BN",
        "team": "NE"
       },
@@ -6275,14 +6275,14 @@
      "away_live": null,
      "away_pts": null,
      "home": 10,
-     "home_live": 158.3,
+     "home_live": 164.76,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
     },
     {
      "away": 7,
-     "away_live": 160.2,
+     "away_live": 185.0,
      "away_pts": 0.0,
      "home": 3,
      "home_live": 143.24,
@@ -6292,10 +6292,10 @@
     },
     {
      "away": 1,
-     "away_live": 129.68,
+     "away_live": 140.88,
      "away_pts": 0.0,
      "home": 6,
-     "home_live": 142.78,
+     "home_live": 148.78,
      "home_pts": 0.0,
      "week": 15,
      "winner": "UNDECIDED"
@@ -6542,7 +6542,7 @@
        "injury": "ACTIVE",
        "name": "Rashee Rice",
        "pos": "WR",
-       "pts": null,
+       "pts": 2.7,
        "slot": "BN",
        "team": "KC"
       },
@@ -6692,7 +6692,7 @@
        "injury": "ACTIVE",
        "name": "Travis Kelce",
        "pos": "TE",
-       "pts": null,
+       "pts": 11.2,
        "slot": "TE",
        "team": "KC"
       },
@@ -6815,7 +6815,7 @@
        "injury": "ACTIVE",
        "name": "Hunter Henry",
        "pos": "TE",
-       "pts": null,
+       "pts": 15.0,
        "slot": "BN",
        "team": "NE"
       },
@@ -6855,7 +6855,7 @@
        "injury": "OUT",
        "name": "Harrison Butker",
        "pos": "K",
-       "pts": null,
+       "pts": 0.0,
        "slot": "K",
        "team": "KC"
       },
@@ -6865,7 +6865,7 @@
        "injury": "ACTIVE",
        "name": "Emmett Johnson",
        "pos": "RB",
-       "pts": null,
+       "pts": 1.9,
        "slot": "BN",
        "team": "KC"
       },
@@ -6945,7 +6945,7 @@
       {
        "espn_id": 4366031,
        "espn_proj": 7.34,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Tank Dell",
        "pos": "WR",
        "pts": 11.8,
@@ -7617,7 +7617,7 @@
        "injury": "NORMAL",
        "name": "Chiefs D/ST",
        "pos": "DST",
-       "pts": null,
+       "pts": 6.0,
        "slot": "DST",
        "team": "KC"
       },
@@ -7670,7 +7670,7 @@
        "injury": "ACTIVE",
        "name": "Kenneth Walker III",
        "pos": "RB",
-       "pts": null,
+       "pts": 24.8,
        "slot": "FLEX",
        "team": "KC"
       },
@@ -7720,7 +7720,7 @@
        "injury": "ACTIVE",
        "name": "Rhamondre Stevenson",
        "pos": "RB",
-       "pts": null,
+       "pts": 16.4,
        "slot": "BN",
        "team": "NE"
       },
@@ -8056,7 +8056,7 @@
        "injury": "ACTIVE",
        "name": "Josh Downs",
        "pos": "WR",
-       "pts": null,
+       "pts": 1.6,
        "slot": "BN",
        "team": "KC"
       },
@@ -8239,7 +8239,7 @@
        "injury": "OUT",
        "name": "Drake Maye",
        "pos": "QB",
-       "pts": null,
+       "pts": 0.0,
        "slot": "IR",
        "team": "NE"
       },
@@ -8259,7 +8259,7 @@
        "injury": "ACTIVE",
        "name": "Patrick Mahomes",
        "pos": "QB",
-       "pts": null,
+       "pts": 6.46,
        "slot": "QB",
        "team": "KC"
       },
@@ -8359,7 +8359,7 @@
        "injury": "ACTIVE",
        "name": "Romeo Doubs",
        "pos": "WR",
-       "pts": null,
+       "pts": 5.7,
        "slot": "BN",
        "team": "NE"
       },
@@ -8381,5 +8381,5 @@
    ]
   }
  ],
- "updated": "2026-12-22T00:28:50+00:00"
+ "updated": "2026-12-22T04:57:27+00:00"
 }
