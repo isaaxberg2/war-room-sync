@@ -1,11 +1,11 @@
 {
- "ran": "2026-12-22T04:57:27+00:00",
+ "ran": "2026-12-22T13:54:48+00:00",
  "season": 2026,
  "cookies": true,
  "leagues": {
-  "Big Bind Fantasy": "ok: 10 teams, week 15",
-  "Isaac's Fantasy Family Fun": "ok: 10 teams, week 15",
-  "26 Fantasy": "ok: 10 teams, week 15"
+  "Big Bind Fantasy": "ok: 10 teams, week 16",
+  "Isaac's Fantasy Family Fun": "ok: 10 teams, week 16",
+  "26 Fantasy": "ok: 10 teams, week 16"
  },
  "players": 1069,
  "photos": "1034 saved (4 checked this run)",
@@ -25,7 +25,8 @@
    "12": 10,
    "13": 10,
    "14": 10,
-   "15": 10
+   "15": 10,
+   "16": 10
   },
   "Isaac's Fantasy Family Fun": {
    "1": 10,
@@ -42,7 +43,8 @@
    "12": 10,
    "13": 10,
    "14": 10,
-   "15": 10
+   "15": 10,
+   "16": 10
   },
   "26 Fantasy": {
    "1": 10,
@@ -59,7 +61,8 @@
    "12": 10,
    "13": 10,
    "14": 10,
-   "15": 10
+   "15": 10,
+   "16": 10
   }
  },
  "history": {
@@ -77,6 +80,7 @@
   "6": 393,
   "7": 394,
   "8": 395,
-  "9": 396
+  "9": 396,
+  "16": 398
  }
 }
