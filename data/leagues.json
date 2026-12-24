@@ -1708,7 +1708,7 @@
       {
        "espn_id": 4429086,
        "espn_proj": 8.27,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Michael Mayer",
        "pos": "TE",
        "pts": null,
@@ -4209,7 +4209,7 @@
        "name": "Javonte Williams",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
+       "slot": "FLEX",
        "team": "DAL"
       },
       {
@@ -4229,7 +4229,7 @@
        "name": "Colston Loveland",
        "pos": "TE",
        "pts": null,
-       "slot": "IR",
+       "slot": "TE",
        "team": "CHI"
       },
       {
@@ -4309,7 +4309,7 @@
        "name": "Chig Okonkwo",
        "pos": "TE",
        "pts": null,
-       "slot": "TE",
+       "slot": "BN",
        "team": "WAS"
       },
       {
@@ -4329,7 +4329,7 @@
        "name": "Josh Cameron",
        "pos": "WR",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "BN",
        "team": "JAX"
       },
       {
@@ -4758,7 +4758,7 @@
        "name": "Travis Etienne Jr.",
        "pos": "RB",
        "pts": null,
-       "slot": "RB",
+       "slot": "BN",
        "team": "NO"
       },
       {
@@ -4778,7 +4778,7 @@
        "name": "Luther Burden III",
        "pos": "WR",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "WR",
        "team": "CHI"
       },
       {
@@ -4788,7 +4788,7 @@
        "name": "Christian Watson",
        "pos": "WR",
        "pts": null,
-       "slot": "WR",
+       "slot": "FLEX",
        "team": "GB"
       },
       {
@@ -4798,7 +4798,7 @@
        "name": "Kyle Monangai",
        "pos": "RB",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "BN",
        "team": "CHI"
       },
       {
@@ -4828,18 +4828,8 @@
        "name": "Caleb Williams",
        "pos": "QB",
        "pts": null,
-       "slot": "BN",
+       "slot": "QB",
        "team": "CHI"
-      },
-      {
-       "espn_id": 4429084,
-       "espn_proj": 17.61,
-       "injury": "ACTIVE",
-       "name": "Anthony Richardson Sr.",
-       "pos": "QB",
-       "pts": null,
-       "slot": "BN",
-       "team": "IND"
       },
       {
        "espn_id": -16026,
@@ -4848,7 +4838,7 @@
        "name": "Seahawks D/ST",
        "pos": "DST",
        "pts": null,
-       "slot": "BN",
+       "slot": "DST",
        "team": "SEA"
       },
       {
@@ -4878,28 +4868,38 @@
        "name": "Fernando Mendoza",
        "pos": "QB",
        "pts": null,
-       "slot": "QB",
+       "slot": "BN",
        "team": "LV"
       },
       {
-       "espn_id": 4883647,
-       "espn_proj": 11.96,
+       "espn_id": 4038941,
+       "espn_proj": 17.31,
        "injury": "ACTIVE",
-       "name": "Elic Ayomanor",
-       "pos": "WR",
+       "name": "Justin Herbert",
+       "pos": "QB",
        "pts": null,
        "slot": "BN",
-       "team": "TEN"
+       "team": "LAC"
       },
       {
-       "espn_id": -16018,
-       "espn_proj": 7.86,
-       "injury": "NORMAL",
-       "name": "Saints D/ST",
-       "pos": "DST",
+       "espn_id": 4887558,
+       "espn_proj": 13.31,
+       "injury": "ACTIVE",
+       "name": "Emanuel Wilson",
+       "pos": "RB",
        "pts": null,
-       "slot": "DST",
-       "team": "NO"
+       "slot": "RB",
+       "team": "SEA"
+      },
+      {
+       "espn_id": 4699354,
+       "espn_proj": 10.18,
+       "injury": "ACTIVE",
+       "name": "Harrison Wallace III",
+       "pos": "WR",
+       "pts": null,
+       "slot": "FLEX",
+       "team": "ARI"
       }
      ],
      "streak": "L1",
@@ -8521,5 +8521,5 @@
    ]
   }
  ],
- "updated": "2026-12-23T22:53:05+00:00"
+ "updated": "2026-12-24T05:58:07+00:00"
 }
