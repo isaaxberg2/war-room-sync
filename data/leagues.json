@@ -775,7 +775,7 @@
      "away_live": 0.0,
      "away_pts": 0.0,
      "home": 1,
-     "home_live": 11.0,
+     "home_live": 10.0,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
@@ -795,14 +795,14 @@
      "away_live": 0.0,
      "away_pts": 0.0,
      "home": 11,
-     "home_live": 3.0,
+     "home_live": 4.0,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
     },
     {
      "away": 8,
-     "away_live": 13.3,
+     "away_live": 17.3,
      "away_pts": 0.0,
      "home": 4,
      "home_live": 0.0,
@@ -1202,7 +1202,7 @@
        "injury": "NORMAL",
        "name": "Texans D/ST",
        "pos": "DST",
-       "pts": 11.0,
+       "pts": 10.0,
        "slot": "DST",
        "team": "HOU"
       }
@@ -1987,7 +1987,7 @@
        "injury": "ACTIVE",
        "name": "Marvin Harrison Jr.",
        "pos": "WR",
-       "pts": 4.8,
+       "pts": 18.6,
        "slot": "BN",
        "team": "HOU"
       },
@@ -2160,7 +2160,7 @@
        "injury": "ACTIVE",
        "name": "Dallas Goedert",
        "pos": "TE",
-       "pts": 5.4,
+       "pts": 6.9,
        "slot": "TE",
        "team": "PHI"
       },
@@ -2180,7 +2180,7 @@
        "injury": "NORMAL",
        "name": "Eagles D/ST",
        "pos": "DST",
-       "pts": 6.0,
+       "pts": 3.0,
        "slot": "DST",
        "team": "PHI"
       },
@@ -2250,7 +2250,7 @@
        "injury": "ACTIVE",
        "name": "DeVonta Smith",
        "pos": "WR",
-       "pts": 1.9,
+       "pts": 7.4,
        "slot": "WR",
        "team": "PHI"
       }
@@ -2393,7 +2393,7 @@
        "injury": "ACTIVE",
        "name": "C.J. Stroud",
        "pos": "QB",
-       "pts": 10.5,
+       "pts": 18.5,
        "slot": "BN",
        "team": "HOU"
       },
@@ -2649,7 +2649,7 @@
        "injury": "ACTIVE",
        "name": "Ka'imi Fairbairn",
        "pos": "K",
-       "pts": 3.0,
+       "pts": 4.0,
        "slot": "K",
        "team": "HOU"
       },
@@ -3575,7 +3575,7 @@
      "away_live": 0.0,
      "away_pts": 0.0,
      "home": 1,
-     "home_live": 3.0,
+     "home_live": 4.0,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
@@ -3852,7 +3852,7 @@
        "injury": "ACTIVE",
        "name": "DeVonta Smith",
        "pos": "WR",
-       "pts": 1.9,
+       "pts": 7.4,
        "slot": "BN",
        "team": "PHI"
       },
@@ -3942,7 +3942,7 @@
        "injury": "ACTIVE",
        "name": "Ka'imi Fairbairn",
        "pos": "K",
-       "pts": 3.0,
+       "pts": 4.0,
        "slot": "K",
        "team": "HOU"
       },
@@ -4411,7 +4411,7 @@
        "injury": "ACTIVE",
        "name": "Marvin Harrison Jr.",
        "pos": "WR",
-       "pts": 4.8,
+       "pts": 18.6,
        "slot": "BN",
        "team": "HOU"
       },
@@ -4654,7 +4654,7 @@
        "injury": "NORMAL",
        "name": "Texans D/ST",
        "pos": "DST",
-       "pts": 11.0,
+       "pts": 10.0,
        "slot": "BN",
        "team": "HOU"
       },
@@ -4728,7 +4728,7 @@
        "name": "Ja'Marr Chase",
        "pos": "WR",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "WR",
        "team": "CIN"
       },
       {
@@ -4778,7 +4778,7 @@
        "name": "Luther Burden III",
        "pos": "WR",
        "pts": null,
-       "slot": "WR",
+       "slot": "FLEX",
        "team": "CHI"
       },
       {
@@ -5223,7 +5223,7 @@
        "injury": "ACTIVE",
        "name": "C.J. Stroud",
        "pos": "QB",
-       "pts": 7.9,
+       "pts": 14.06,
        "slot": "BN",
        "team": "HOU"
       },
@@ -5356,7 +5356,7 @@
        "injury": "ACTIVE",
        "name": "Woody Marks",
        "pos": "RB",
-       "pts": 8.6,
+       "pts": 9.9,
        "slot": "BN",
        "team": "HOU"
       },
@@ -5529,7 +5529,7 @@
        "injury": "ACTIVE",
        "name": "Dallas Goedert",
        "pos": "TE",
-       "pts": 5.4,
+       "pts": 6.9,
        "slot": "IR",
        "team": "PHI"
       },
@@ -6422,10 +6422,10 @@
     },
     {
      "away": 7,
-     "away_live": 3.0,
+     "away_live": 4.0,
      "away_pts": 0.0,
      "home": 10,
-     "home_live": 9.8,
+     "home_live": 21.46,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
@@ -6455,14 +6455,14 @@
      "away_live": 0.0,
      "away_pts": 0.0,
      "home": 2,
-     "home_live": 11.0,
+     "home_live": 10.0,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
     },
     {
      "away": 4,
-     "away_live": 9.1,
+     "away_live": 22.9,
      "away_pts": 0.0,
      "home": 8,
      "home_live": 0.0,
@@ -6945,7 +6945,7 @@
        "injury": "NORMAL",
        "name": "Texans D/ST",
        "pos": "DST",
-       "pts": 11.0,
+       "pts": 10.0,
        "slot": "DST",
        "team": "HOU"
       },
@@ -7291,7 +7291,7 @@
        "injury": "ACTIVE",
        "name": "Marvin Harrison Jr.",
        "pos": "WR",
-       "pts": 4.8,
+       "pts": 18.6,
        "slot": "WR",
        "team": "HOU"
       },
@@ -7391,7 +7391,7 @@
        "injury": "NORMAL",
        "name": "Eagles D/ST",
        "pos": "DST",
-       "pts": 6.0,
+       "pts": 3.0,
        "slot": "BN",
        "team": "PHI"
       },
@@ -7544,7 +7544,7 @@
        "injury": "ACTIVE",
        "name": "Woody Marks",
        "pos": "RB",
-       "pts": 8.6,
+       "pts": 9.9,
        "slot": "BN",
        "team": "HOU"
       },
@@ -7890,7 +7890,7 @@
        "injury": "ACTIVE",
        "name": "Ka'imi Fairbairn",
        "pos": "K",
-       "pts": 3.0,
+       "pts": 4.0,
        "slot": "K",
        "team": "HOU"
       },
@@ -8359,7 +8359,7 @@
        "injury": "ACTIVE",
        "name": "DeVonta Smith",
        "pos": "WR",
-       "pts": 1.9,
+       "pts": 7.4,
        "slot": "WR",
        "team": "PHI"
       },
@@ -8509,7 +8509,7 @@
        "injury": "ACTIVE",
        "name": "C.J. Stroud",
        "pos": "QB",
-       "pts": 7.9,
+       "pts": 14.06,
        "slot": "QB",
        "team": "HOU"
       }
@@ -8521,5 +8521,5 @@
    ]
   }
  ],
- "updated": "2026-12-25T03:57:56+00:00"
+ "updated": "2026-12-25T05:54:11+00:00"
 }
