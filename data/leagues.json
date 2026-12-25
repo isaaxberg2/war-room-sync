@@ -1266,7 +1266,7 @@
        "name": "D'Andre Swift",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
+       "slot": "RB",
        "team": "CHI"
       },
       {
@@ -1326,7 +1326,7 @@
        "name": "Chase Brown",
        "pos": "RB",
        "pts": null,
-       "slot": "RB",
+       "slot": "BN",
        "team": "CIN"
       },
       {
@@ -1366,7 +1366,7 @@
        "name": "Steelers D/ST",
        "pos": "DST",
        "pts": null,
-       "slot": "BN",
+       "slot": "DST",
        "team": "PIT"
       },
       {
@@ -1376,7 +1376,7 @@
        "name": "49ers D/ST",
        "pos": "DST",
        "pts": null,
-       "slot": "DST",
+       "slot": "BN",
        "team": "SF"
       },
       {
@@ -4758,7 +4758,7 @@
        "name": "Travis Etienne Jr.",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
+       "slot": "FLEX",
        "team": "NO"
       },
       {
@@ -4798,7 +4798,7 @@
        "name": "Kyle Monangai",
        "pos": "RB",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "BN",
        "team": "CHI"
       },
       {
@@ -8370,7 +8370,7 @@
        "name": "D'Andre Swift",
        "pos": "RB",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "RB",
        "team": "CHI"
       },
       {
@@ -8390,7 +8390,7 @@
        "name": "Chuba Hubbard",
        "pos": "RB",
        "pts": null,
-       "slot": "RB",
+       "slot": "FLEX",
        "team": "CAR"
       },
       {
@@ -8521,5 +8521,5 @@
    ]
   }
  ],
- "updated": "2026-12-25T13:38:58+00:00"
+ "updated": "2026-12-25T17:22:57+00:00"
 }
