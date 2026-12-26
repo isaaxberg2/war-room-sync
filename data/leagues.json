@@ -7559,16 +7559,6 @@
        "team": "PIT"
       },
       {
-       "espn_id": 4361529,
-       "espn_proj": 1.98,
-       "injury": "QUESTIONABLE",
-       "name": "Isiah Pacheco",
-       "pos": "RB",
-       "pts": null,
-       "slot": "BN",
-       "team": "DET"
-      },
-      {
        "espn_id": 4696981,
        "espn_proj": 9.9,
        "injury": "ACTIVE",
@@ -7587,6 +7577,16 @@
        "pts": null,
        "slot": "DST",
        "team": "NO"
+      },
+      {
+       "espn_id": 3116389,
+       "espn_proj": 6.94,
+       "injury": "ACTIVE",
+       "name": "Samaje Perine",
+       "pos": "RB",
+       "pts": null,
+       "slot": "BN",
+       "team": "CIN"
       }
      ],
      "streak": "W1",
@@ -8521,5 +8521,5 @@
    ]
   }
  ],
- "updated": "2026-12-26T05:47:04+00:00"
+ "updated": "2026-12-26T12:55:46+00:00"
 }
