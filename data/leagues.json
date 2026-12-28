@@ -775,24 +775,24 @@
      "away_live": 87.7,
      "away_pts": 0.0,
      "home": 1,
-     "home_live": 107.3,
+     "home_live": 133.1,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
     },
     {
      "away": 7,
-     "away_live": 67.1,
+     "away_live": 81.7,
      "away_pts": 0.0,
      "home": 2,
-     "home_live": 98.7,
+     "home_live": 112.1,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
     },
     {
      "away": 5,
-     "away_live": 98.6,
+     "away_live": 114.4,
      "away_pts": 0.0,
      "home": 11,
      "home_live": 85.4,
@@ -805,17 +805,17 @@
      "away_live": 45.1,
      "away_pts": 0.0,
      "home": 4,
-     "home_live": 94.1,
+     "home_live": 105.3,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
     },
     {
      "away": 3,
-     "away_live": 22.2,
+     "away_live": 42.9,
      "away_pts": 0.0,
      "home": 10,
-     "home_live": 91.2,
+     "home_live": 113.6,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
@@ -1052,7 +1052,7 @@
        "injury": "ACTIVE",
        "name": "Rashee Rice",
        "pos": "WR",
-       "pts": 4.5,
+       "pts": 19.6,
        "slot": "BN",
        "team": "KC"
       },
@@ -1062,7 +1062,7 @@
        "injury": "ACTIVE",
        "name": "Kenneth Walker III",
        "pos": "RB",
-       "pts": 1.8,
+       "pts": 17.1,
        "slot": "RB",
        "team": "KC"
       },
@@ -1182,7 +1182,7 @@
        "injury": "ACTIVE",
        "name": "Elic Ayomanor",
        "pos": "WR",
-       "pts": 3.7,
+       "pts": 7.2,
        "slot": "WR",
        "team": "TEN"
       },
@@ -1192,7 +1192,7 @@
        "injury": "ACTIVE",
        "name": "Matt Gay",
        "pos": "K",
-       "pts": 3.0,
+       "pts": 10.0,
        "slot": "K",
        "team": "LV"
       },
@@ -1235,7 +1235,7 @@
        "injury": "ACTIVE",
        "name": "Ashton Jeanty",
        "pos": "RB",
-       "pts": 17.3,
+       "pts": 30.7,
        "slot": "RB",
        "team": "LV"
       },
@@ -1315,7 +1315,7 @@
        "injury": "ACTIVE",
        "name": "Josh Downs",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 6.2,
        "slot": "BN",
        "team": "KC"
       },
@@ -1375,7 +1375,7 @@
        "injury": "NORMAL",
        "name": "49ers D/ST",
        "pos": "DST",
-       "pts": 10.0,
+       "pts": 5.0,
        "slot": "BN",
        "team": "SF"
       },
@@ -1468,7 +1468,7 @@
        "injury": "ACTIVE",
        "name": "Tony Pollard",
        "pos": "RB",
-       "pts": 2.2,
+       "pts": 20.5,
        "slot": "RB",
        "team": "TEN"
       },
@@ -1495,7 +1495,7 @@
       {
        "espn_id": 4832800,
        "espn_proj": 12.23,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Denzel Boston",
        "pos": "WR",
        "pts": 18.9,
@@ -1518,7 +1518,7 @@
        "injury": "ACTIVE",
        "name": "Brock Purdy",
        "pos": "QB",
-       "pts": 0.0,
+       "pts": 2.4,
        "slot": "QB",
        "team": "SF"
       },
@@ -1591,7 +1591,7 @@
        "injury": "ACTIVE",
        "name": "Brock Bowers",
        "pos": "TE",
-       "pts": 7.8,
+       "pts": 19.0,
        "slot": "TE",
        "team": "LV"
       },
@@ -1784,7 +1784,7 @@
        "injury": "ACTIVE",
        "name": "George Kittle",
        "pos": "TE",
-       "pts": 1.5,
+       "pts": 4.7,
        "slot": "TE",
        "team": "SF"
       },
@@ -1904,7 +1904,7 @@
        "injury": "ACTIVE",
        "name": "Keenan Allen",
        "pos": "WR",
-       "pts": 2.3,
+       "pts": 14.9,
        "slot": "WR",
        "team": "SF"
       }
@@ -2007,7 +2007,7 @@
        "injury": "ACTIVE",
        "name": "Travis Kelce",
        "pos": "TE",
-       "pts": 5.1,
+       "pts": 12.0,
        "slot": "TE",
        "team": "KC"
       },
@@ -2067,7 +2067,7 @@
        "injury": "ACTIVE",
        "name": "Cam Ward",
        "pos": "QB",
-       "pts": 1.8,
+       "pts": 9.5,
        "slot": "QB",
        "team": "TEN"
       },
@@ -2240,7 +2240,7 @@
        "injury": "ACTIVE",
        "name": "Kaelon Black",
        "pos": "RB",
-       "pts": 0.1,
+       "pts": 1.0,
        "slot": "BN",
        "team": "SF"
       },
@@ -2413,7 +2413,7 @@
        "injury": "NORMAL",
        "name": "Chiefs D/ST",
        "pos": "DST",
-       "pts": 11.0,
+       "pts": 14.0,
        "slot": "BN",
        "team": "KC"
       },
@@ -2446,7 +2446,7 @@
        "injury": "ACTIVE",
        "name": "Christian McCaffrey",
        "pos": "RB",
-       "pts": 3.3,
+       "pts": 9.7,
        "slot": "RB",
        "team": "SF"
       },
@@ -2526,7 +2526,7 @@
        "injury": "ACTIVE",
        "name": "Patrick Mahomes",
        "pos": "QB",
-       "pts": 2.0,
+       "pts": 18.0,
        "slot": "QB",
        "team": "KC"
       },
@@ -2729,7 +2729,7 @@
        "injury": "ACTIVE",
        "name": "Emmett Johnson",
        "pos": "RB",
-       "pts": 1.8,
+       "pts": 5.3,
        "slot": "BN",
        "team": "KC"
       },
@@ -3572,50 +3572,50 @@
     },
     {
      "away": 10,
-     "away_live": 86.56,
+     "away_live": 101.96,
      "away_pts": 0.0,
      "home": 1,
-     "home_live": 64.6,
+     "home_live": 79.9,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
     },
     {
      "away": 11,
-     "away_live": 96.8,
+     "away_live": 100.34,
      "away_pts": 0.0,
      "home": 4,
-     "home_live": 93.28,
+     "home_live": 96.78,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
     },
     {
      "away": 12,
-     "away_live": 92.92,
+     "away_live": 111.22,
      "away_pts": 0.0,
      "home": 14,
-     "home_live": 73.2,
+     "home_live": 76.4,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
     },
     {
      "away": 13,
-     "away_live": 80.34,
+     "away_live": 92.94,
      "away_pts": 0.0,
      "home": 8,
-     "home_live": 93.94,
+     "home_live": 109.04,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
     },
     {
      "away": 2,
-     "away_live": 73.56,
+     "away_live": 88.3,
      "away_pts": 0.0,
      "home": 6,
-     "home_live": 49.78,
+     "home_live": 67.88,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
@@ -3832,7 +3832,7 @@
        "injury": "ACTIVE",
        "name": "Kenneth Walker III",
        "pos": "RB",
-       "pts": 1.8,
+       "pts": 17.1,
        "slot": "FLEX",
        "team": "KC"
       },
@@ -3982,7 +3982,7 @@
        "injury": "ACTIVE",
        "name": "Xavier Restrepo",
        "pos": "WR",
-       "pts": 1.2,
+       "pts": 7.0,
        "slot": "BN",
        "team": "TEN"
       },
@@ -4015,7 +4015,7 @@
        "injury": "ACTIVE",
        "name": "Christian McCaffrey",
        "pos": "RB",
-       "pts": 3.3,
+       "pts": 9.7,
        "slot": "RB",
        "team": "SF"
       },
@@ -4105,7 +4105,7 @@
        "injury": "ACTIVE",
        "name": "Josh Downs",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 6.2,
        "slot": "BN",
        "team": "KC"
       },
@@ -4135,7 +4135,7 @@
        "injury": "ACTIVE",
        "name": "Cam Ward",
        "pos": "QB",
-       "pts": 2.16,
+       "pts": 8.5,
        "slot": "QB",
        "team": "TEN"
       },
@@ -4155,7 +4155,7 @@
        "injury": "NORMAL",
        "name": "Raiders D/ST",
        "pos": "DST",
-       "pts": 11.0,
+       "pts": 13.0,
        "slot": "DST",
        "team": "LV"
       },
@@ -4328,7 +4328,7 @@
        "injury": "ACTIVE",
        "name": "Elic Ayomanor",
        "pos": "WR",
-       "pts": 3.7,
+       "pts": 7.2,
        "slot": "FLEX",
        "team": "TEN"
       },
@@ -4401,7 +4401,7 @@
        "injury": "ACTIVE",
        "name": "Brock Bowers",
        "pos": "TE",
-       "pts": 7.8,
+       "pts": 19.0,
        "slot": "FLEX",
        "team": "LV"
       },
@@ -4451,7 +4451,7 @@
        "injury": "ACTIVE",
        "name": "Travis Kelce",
        "pos": "TE",
-       "pts": 5.1,
+       "pts": 12.0,
        "slot": "TE",
        "team": "KC"
       },
@@ -4521,7 +4521,7 @@
        "injury": "ACTIVE",
        "name": "Emmett Johnson",
        "pos": "RB",
-       "pts": 1.8,
+       "pts": 5.3,
        "slot": "BN",
        "team": "KC"
       },
@@ -4531,7 +4531,7 @@
        "injury": "NORMAL",
        "name": "Chiefs D/ST",
        "pos": "DST",
-       "pts": 11.0,
+       "pts": 14.0,
        "slot": "BN",
        "team": "KC"
       },
@@ -4584,7 +4584,7 @@
        "injury": "ACTIVE",
        "name": "Rashee Rice",
        "pos": "WR",
-       "pts": 4.5,
+       "pts": 19.6,
        "slot": "WR",
        "team": "KC"
       },
@@ -4757,7 +4757,7 @@
        "injury": "ACTIVE",
        "name": "Ashton Jeanty",
        "pos": "RB",
-       "pts": 17.3,
+       "pts": 25.7,
        "slot": "RB",
        "team": "LV"
       },
@@ -4867,7 +4867,7 @@
        "injury": "NORMAL",
        "name": "49ers D/ST",
        "pos": "DST",
-       "pts": 10.0,
+       "pts": 5.0,
        "slot": "BN",
        "team": "SF"
       },
@@ -4877,7 +4877,7 @@
        "injury": "ACTIVE",
        "name": "Matt Gay",
        "pos": "K",
-       "pts": 3.0,
+       "pts": 10.0,
        "slot": "K",
        "team": "LV"
       },
@@ -4887,7 +4887,7 @@
        "injury": "ACTIVE",
        "name": "Fernando Mendoza",
        "pos": "QB",
-       "pts": 4.48,
+       "pts": 11.24,
        "slot": "BN",
        "team": "LV"
       },
@@ -5020,7 +5020,7 @@
        "injury": "ACTIVE",
        "name": "Brock Purdy",
        "pos": "QB",
-       "pts": 0.8,
+       "pts": 2.64,
        "slot": "QB",
        "team": "SF"
       },
@@ -5030,7 +5030,7 @@
        "injury": "ACTIVE",
        "name": "Patrick Mahomes",
        "pos": "QB",
-       "pts": 2.16,
+       "pts": 13.84,
        "slot": "BN",
        "team": "KC"
       },
@@ -5050,7 +5050,7 @@
        "injury": "ACTIVE",
        "name": "Tre Tucker",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 1.8,
        "slot": "BN",
        "team": "LV"
       },
@@ -5110,7 +5110,7 @@
        "injury": "ACTIVE",
        "name": "Gunnar Helm",
        "pos": "TE",
-       "pts": 0.0,
+       "pts": 1.7,
        "slot": "TE",
        "team": "TEN"
       }
@@ -5203,7 +5203,7 @@
        "injury": "ACTIVE",
        "name": "Tony Pollard",
        "pos": "RB",
-       "pts": 2.2,
+       "pts": 20.5,
        "slot": "RB",
        "team": "TEN"
       },
@@ -5383,7 +5383,7 @@
       {
        "espn_id": 4832800,
        "espn_proj": 11.58,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Denzel Boston",
        "pos": "WR",
        "pts": 18.9,
@@ -5396,7 +5396,7 @@
        "injury": "ACTIVE",
        "name": "Keenan Allen",
        "pos": "WR",
-       "pts": 2.3,
+       "pts": 14.9,
        "slot": "FLEX",
        "team": "SF"
       },
@@ -5529,7 +5529,7 @@
        "injury": "ACTIVE",
        "name": "George Kittle",
        "pos": "TE",
-       "pts": 1.5,
+       "pts": 4.7,
        "slot": "TE",
        "team": "SF"
       },
@@ -6442,17 +6442,17 @@
     },
     {
      "away": 7,
-     "away_live": 59.8,
+     "away_live": 85.2,
      "away_pts": 0.0,
      "home": 10,
-     "home_live": 133.96,
+     "home_live": 151.56,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
     },
     {
      "away": 6,
-     "away_live": 59.6,
+     "away_live": 68.14,
      "away_pts": 0.0,
      "home": 5,
      "home_live": 80.5,
@@ -6462,10 +6462,10 @@
     },
     {
      "away": 1,
-     "away_live": 143.08,
+     "away_live": 149.98,
      "away_pts": 0.0,
      "home": 3,
-     "home_live": 96.1,
+     "home_live": 108.9,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
@@ -6485,7 +6485,7 @@
      "away_live": 105.4,
      "away_pts": 0.0,
      "home": 8,
-     "home_live": 75.84,
+     "home_live": 94.14,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
@@ -6702,7 +6702,7 @@
        "injury": "ACTIVE",
        "name": "Rashee Rice",
        "pos": "WR",
-       "pts": 4.5,
+       "pts": 19.6,
        "slot": "BN",
        "team": "KC"
       },
@@ -6729,7 +6729,7 @@
       {
        "espn_id": 4832800,
        "espn_proj": 11.58,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Denzel Boston",
        "pos": "WR",
        "pts": 18.9,
@@ -6792,7 +6792,7 @@
        "injury": "ACTIVE",
        "name": "Tre Tucker",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 1.8,
        "slot": "BN",
        "team": "LV"
       },
@@ -6852,7 +6852,7 @@
        "injury": "ACTIVE",
        "name": "Travis Kelce",
        "pos": "TE",
-       "pts": 5.1,
+       "pts": 12.0,
        "slot": "TE",
        "team": "KC"
       },
@@ -7025,7 +7025,7 @@
        "injury": "ACTIVE",
        "name": "Emmett Johnson",
        "pos": "RB",
-       "pts": 1.8,
+       "pts": 5.3,
        "slot": "BN",
        "team": "KC"
       },
@@ -7045,7 +7045,7 @@
        "injury": "ACTIVE",
        "name": "Calvin Ridley",
        "pos": "WR",
-       "pts": 2.5,
+       "pts": 16.1,
        "slot": "BN",
        "team": "TEN"
       }
@@ -7118,7 +7118,7 @@
        "injury": "ACTIVE",
        "name": "Keenan Allen",
        "pos": "WR",
-       "pts": 2.3,
+       "pts": 14.9,
        "slot": "BN",
        "team": "SF"
       },
@@ -7158,7 +7158,7 @@
        "injury": "ACTIVE",
        "name": "Matt Gay",
        "pos": "K",
-       "pts": 3.0,
+       "pts": 10.0,
        "slot": "K",
        "team": "LV"
       },
@@ -7178,7 +7178,7 @@
        "injury": "NORMAL",
        "name": "49ers D/ST",
        "pos": "DST",
-       "pts": 10.0,
+       "pts": 5.0,
        "slot": "BN",
        "team": "SF"
       },
@@ -7228,7 +7228,7 @@
        "injury": "ACTIVE",
        "name": "Xavier Restrepo",
        "pos": "WR",
-       "pts": 1.2,
+       "pts": 7.0,
        "slot": "FLEX",
        "team": "TEN"
       }
@@ -7657,7 +7657,7 @@
        "injury": "ACTIVE",
        "name": "George Kittle",
        "pos": "TE",
-       "pts": 1.5,
+       "pts": 4.7,
        "slot": "TE",
        "team": "SF"
       },
@@ -7677,7 +7677,7 @@
        "injury": "ACTIVE",
        "name": "Brock Purdy",
        "pos": "QB",
-       "pts": 0.8,
+       "pts": 2.64,
        "slot": "QB",
        "team": "SF"
       },
@@ -7757,7 +7757,7 @@
        "injury": "NORMAL",
        "name": "Chiefs D/ST",
        "pos": "DST",
-       "pts": 11.0,
+       "pts": 14.0,
        "slot": "BN",
        "team": "KC"
       },
@@ -7767,7 +7767,7 @@
        "injury": "ACTIVE",
        "name": "Cam Ward",
        "pos": "QB",
-       "pts": 2.16,
+       "pts": 8.5,
        "slot": "BN",
        "team": "TEN"
       },
@@ -7777,7 +7777,7 @@
        "injury": "ACTIVE",
        "name": "Elic Ayomanor",
        "pos": "WR",
-       "pts": 3.7,
+       "pts": 7.2,
        "slot": "FLEX",
        "team": "TEN"
       },
@@ -7840,7 +7840,7 @@
        "injury": "ACTIVE",
        "name": "Ashton Jeanty",
        "pos": "RB",
-       "pts": 17.3,
+       "pts": 25.7,
        "slot": "RB",
        "team": "LV"
       },
@@ -7850,7 +7850,7 @@
        "injury": "ACTIVE",
        "name": "Kenneth Walker III",
        "pos": "RB",
-       "pts": 1.8,
+       "pts": 17.1,
        "slot": "FLEX",
        "team": "KC"
       },
@@ -7970,7 +7970,7 @@
        "injury": "ACTIVE",
        "name": "Gunnar Helm",
        "pos": "TE",
-       "pts": 0.0,
+       "pts": 1.7,
        "slot": "TE",
        "team": "TEN"
       },
@@ -7980,7 +7980,7 @@
        "injury": "ACTIVE",
        "name": "Fernando Mendoza",
        "pos": "QB",
-       "pts": 4.48,
+       "pts": 11.24,
        "slot": "BN",
        "team": "LV"
       },
@@ -8103,7 +8103,7 @@
        "injury": "ACTIVE",
        "name": "Tony Pollard",
        "pos": "RB",
-       "pts": 2.2,
+       "pts": 20.5,
        "slot": "RB",
        "team": "TEN"
       },
@@ -8236,7 +8236,7 @@
        "injury": "ACTIVE",
        "name": "Josh Downs",
        "pos": "WR",
-       "pts": 0.0,
+       "pts": 6.2,
        "slot": "BN",
        "team": "KC"
       },
@@ -8379,7 +8379,7 @@
        "injury": "ACTIVE",
        "name": "Christian McCaffrey",
        "pos": "RB",
-       "pts": 3.3,
+       "pts": 9.7,
        "slot": "FLEX",
        "team": "SF"
       },
@@ -8389,7 +8389,7 @@
        "injury": "ACTIVE",
        "name": "Brock Bowers",
        "pos": "TE",
-       "pts": 7.8,
+       "pts": 19.0,
        "slot": "TE",
        "team": "LV"
       },
@@ -8439,7 +8439,7 @@
        "injury": "ACTIVE",
        "name": "Patrick Mahomes",
        "pos": "QB",
-       "pts": 2.16,
+       "pts": 13.84,
        "slot": "BN",
        "team": "KC"
       },
@@ -8561,5 +8561,5 @@
    ]
   }
  ],
- "updated": "2026-12-27T22:11:25+00:00"
+ "updated": "2026-12-28T01:05:34+00:00"
 }
