@@ -772,7 +772,7 @@
     },
     {
      "away": 9,
-     "away_live": 87.7,
+     "away_live": 99.7,
      "away_pts": 0.0,
      "home": 1,
      "home_live": 133.1,
@@ -782,27 +782,27 @@
     },
     {
      "away": 7,
-     "away_live": 81.7,
+     "away_live": 98.3,
      "away_pts": 0.0,
      "home": 2,
-     "home_live": 112.1,
+     "home_live": 137.5,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
     },
     {
      "away": 5,
-     "away_live": 114.4,
+     "away_live": 119.4,
      "away_pts": 0.0,
      "home": 11,
-     "home_live": 85.4,
+     "home_live": 98.1,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
     },
     {
      "away": 8,
-     "away_live": 45.1,
+     "away_live": 71.4,
      "away_pts": 0.0,
      "home": 4,
      "home_live": 105.3,
@@ -1285,7 +1285,7 @@
        "injury": "ACTIVE",
        "name": "Dak Prescott",
        "pos": "QB",
-       "pts": null,
+       "pts": 25.4,
        "slot": "QB",
        "team": "DAL"
       },
@@ -1558,7 +1558,7 @@
        "injury": "ACTIVE",
        "name": "Ryan Flournoy",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "DAL"
       }
@@ -1854,7 +1854,7 @@
        "injury": "NORMAL",
        "name": "Jaguars D/ST",
        "pos": "DST",
-       "pts": null,
+       "pts": 5.0,
        "slot": "DST",
        "team": "JAX"
       },
@@ -1937,7 +1937,7 @@
        "injury": "ACTIVE",
        "name": "CeeDee Lamb",
        "pos": "WR",
-       "pts": null,
+       "pts": 11.2,
        "slot": "WR",
        "team": "DAL"
       },
@@ -1947,7 +1947,7 @@
        "injury": "ACTIVE",
        "name": "Javonte Williams",
        "pos": "RB",
-       "pts": null,
+       "pts": 5.4,
        "slot": "FLEX",
        "team": "DAL"
       },
@@ -2017,7 +2017,7 @@
        "injury": "ACTIVE",
        "name": "Trevor Lawrence",
        "pos": "QB",
-       "pts": null,
+       "pts": 11.1,
        "slot": "BN",
        "team": "JAX"
       },
@@ -2140,7 +2140,7 @@
        "injury": "ACTIVE",
        "name": "Jakobi Meyers",
        "pos": "WR",
-       "pts": null,
+       "pts": 15.6,
        "slot": "BN",
        "team": "JAX"
       },
@@ -2210,7 +2210,7 @@
        "injury": "ACTIVE",
        "name": "George Pickens",
        "pos": "WR",
-       "pts": null,
+       "pts": 26.3,
        "slot": "WR",
        "team": "DAL"
       },
@@ -2383,7 +2383,7 @@
        "injury": "ACTIVE",
        "name": "Cam Little",
        "pos": "K",
-       "pts": null,
+       "pts": 12.0,
        "slot": "K",
        "team": "JAX"
       },
@@ -2496,7 +2496,7 @@
        "injury": "ACTIVE",
        "name": "J.K. Dobbins",
        "pos": "RB",
-       "pts": null,
+       "pts": 8.1,
        "slot": "BN",
        "team": "JAX"
       },
@@ -2506,7 +2506,7 @@
        "injury": "ACTIVE",
        "name": "Brandon Aubrey",
        "pos": "K",
-       "pts": null,
+       "pts": 8.0,
        "slot": "BN",
        "team": "DAL"
       },
@@ -2619,7 +2619,7 @@
        "injury": "ACTIVE",
        "name": "Bhayshul Tuten",
        "pos": "RB",
-       "pts": null,
+       "pts": 11.3,
        "slot": "RB",
        "team": "JAX"
       },
@@ -2639,7 +2639,7 @@
        "injury": "ACTIVE",
        "name": "Parker Washington",
        "pos": "WR",
-       "pts": null,
+       "pts": 1.4,
        "slot": "FLEX",
        "team": "JAX"
       },
@@ -3575,17 +3575,17 @@
      "away_live": 101.96,
      "away_pts": 0.0,
      "home": 1,
-     "home_live": 79.9,
+     "home_live": 90.2,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
     },
     {
      "away": 11,
-     "away_live": 100.34,
+     "away_live": 111.64,
      "away_pts": 0.0,
      "home": 4,
-     "home_live": 96.78,
+     "home_live": 102.18,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
@@ -3595,17 +3595,17 @@
      "away_live": 111.22,
      "away_pts": 0.0,
      "home": 14,
-     "home_live": 76.4,
+     "home_live": 121.9,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
     },
     {
      "away": 13,
-     "away_live": 92.94,
+     "away_live": 104.94,
      "away_pts": 0.0,
      "home": 8,
-     "home_live": 109.04,
+     "home_live": 114.04,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
@@ -3615,7 +3615,7 @@
      "away_live": 88.3,
      "away_pts": 0.0,
      "home": 6,
-     "home_live": 67.88,
+     "home_live": 83.48,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
@@ -3882,7 +3882,7 @@
        "injury": "ACTIVE",
        "name": "Parker Washington",
        "pos": "WR",
-       "pts": null,
+       "pts": 1.4,
        "slot": "WR",
        "team": "JAX"
       },
@@ -3892,7 +3892,7 @@
        "injury": "ACTIVE",
        "name": "Trevor Lawrence",
        "pos": "QB",
-       "pts": null,
+       "pts": 8.9,
        "slot": "QB",
        "team": "JAX"
       },
@@ -4228,7 +4228,7 @@
        "injury": "ACTIVE",
        "name": "Javonte Williams",
        "pos": "RB",
-       "pts": null,
+       "pts": 5.4,
        "slot": "FLEX",
        "team": "DAL"
       },
@@ -4541,7 +4541,7 @@
        "injury": "ACTIVE",
        "name": "Jakobi Meyers",
        "pos": "WR",
-       "pts": null,
+       "pts": 15.6,
        "slot": "WR",
        "team": "JAX"
       }
@@ -4644,7 +4644,7 @@
        "injury": "ACTIVE",
        "name": "Dak Prescott",
        "pos": "QB",
-       "pts": null,
+       "pts": 18.72,
        "slot": "BN",
        "team": "DAL"
       },
@@ -4724,7 +4724,7 @@
        "injury": "NORMAL",
        "name": "Jaguars D/ST",
        "pos": "DST",
-       "pts": null,
+       "pts": 5.0,
        "slot": "DST",
        "team": "JAX"
       }
@@ -4990,7 +4990,7 @@
        "injury": "ACTIVE",
        "name": "Bhayshul Tuten",
        "pos": "RB",
-       "pts": null,
+       "pts": 11.3,
        "slot": "RB",
        "team": "JAX"
       },
@@ -5273,7 +5273,7 @@
        "injury": "ACTIVE",
        "name": "Ryan Flournoy",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "DAL"
       },
@@ -5456,7 +5456,7 @@
        "injury": "ACTIVE",
        "name": "Cam Little",
        "pos": "K",
-       "pts": null,
+       "pts": 12.0,
        "slot": "K",
        "team": "JAX"
       },
@@ -5489,7 +5489,7 @@
        "injury": "ACTIVE",
        "name": "CeeDee Lamb",
        "pos": "WR",
-       "pts": null,
+       "pts": 11.2,
        "slot": "WR",
        "team": "DAL"
       },
@@ -5499,7 +5499,7 @@
        "injury": "ACTIVE",
        "name": "George Pickens",
        "pos": "WR",
-       "pts": null,
+       "pts": 26.3,
        "slot": "WR",
        "team": "DAL"
       },
@@ -5539,7 +5539,7 @@
        "injury": "ACTIVE",
        "name": "Brandon Aubrey",
        "pos": "K",
-       "pts": null,
+       "pts": 8.0,
        "slot": "K",
        "team": "DAL"
       },
@@ -6442,7 +6442,7 @@
     },
     {
      "away": 7,
-     "away_live": 85.2,
+     "away_live": 95.5,
      "away_pts": 0.0,
      "home": 10,
      "home_live": 151.56,
@@ -6452,10 +6452,10 @@
     },
     {
      "away": 6,
-     "away_live": 68.14,
+     "away_live": 80.14,
      "away_pts": 0.0,
      "home": 5,
-     "home_live": 80.5,
+     "home_live": 118.1,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
@@ -6472,10 +6472,10 @@
     },
     {
      "away": 9,
-     "away_live": 68.6,
+     "away_live": 95.32,
      "away_pts": 0.0,
      "home": 2,
-     "home_live": 53.2,
+     "home_live": 58.6,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
@@ -6485,7 +6485,7 @@
      "away_live": 105.4,
      "away_pts": 0.0,
      "home": 8,
-     "home_live": 94.14,
+     "home_live": 120.94,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
@@ -6822,7 +6822,7 @@
        "injury": "NORMAL",
        "name": "Jaguars D/ST",
        "pos": "DST",
-       "pts": null,
+       "pts": 5.0,
        "slot": "BN",
        "team": "JAX"
       },
@@ -7035,7 +7035,7 @@
        "injury": "ACTIVE",
        "name": "Javonte Williams",
        "pos": "RB",
-       "pts": null,
+       "pts": 5.4,
        "slot": "FLEX",
        "team": "DAL"
       },
@@ -7391,7 +7391,7 @@
        "injury": "ACTIVE",
        "name": "Ameer Abdullah",
        "pos": "RB",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "JAX"
       },
@@ -7454,7 +7454,7 @@
        "injury": "ACTIVE",
        "name": "George Pickens",
        "pos": "WR",
-       "pts": null,
+       "pts": 26.3,
        "slot": "WR",
        "team": "DAL"
       },
@@ -7494,7 +7494,7 @@
        "injury": "ACTIVE",
        "name": "Bhayshul Tuten",
        "pos": "RB",
-       "pts": null,
+       "pts": 11.3,
        "slot": "RB",
        "team": "JAX"
       },
@@ -7737,7 +7737,7 @@
        "injury": "ACTIVE",
        "name": "Cam Little",
        "pos": "K",
-       "pts": null,
+       "pts": 12.0,
        "slot": "K",
        "team": "JAX"
       },
@@ -7890,7 +7890,7 @@
        "injury": "ACTIVE",
        "name": "Parker Washington",
        "pos": "WR",
-       "pts": null,
+       "pts": 1.4,
        "slot": "FLEX",
        "team": "JAX"
       },
@@ -7910,7 +7910,7 @@
        "injury": "ACTIVE",
        "name": "Trevor Lawrence",
        "pos": "QB",
-       "pts": null,
+       "pts": 8.9,
        "slot": "QB",
        "team": "JAX"
       },
@@ -8063,7 +8063,7 @@
        "injury": "ACTIVE",
        "name": "Jakobi Meyers",
        "pos": "WR",
-       "pts": null,
+       "pts": 15.6,
        "slot": "FLEX",
        "team": "JAX"
       },
@@ -8083,7 +8083,7 @@
        "injury": "ACTIVE",
        "name": "CeeDee Lamb",
        "pos": "WR",
-       "pts": null,
+       "pts": 11.2,
        "slot": "WR",
        "team": "DAL"
       },
@@ -8093,7 +8093,7 @@
        "injury": "ACTIVE",
        "name": "Brenton Strange",
        "pos": "TE",
-       "pts": null,
+       "pts": 7.5,
        "slot": "BN",
        "team": "JAX"
       },
@@ -8216,7 +8216,7 @@
        "injury": "ACTIVE",
        "name": "Brandon Aubrey",
        "pos": "K",
-       "pts": null,
+       "pts": 8.0,
        "slot": "K",
        "team": "DAL"
       },
@@ -8226,7 +8226,7 @@
        "injury": "ACTIVE",
        "name": "Dak Prescott",
        "pos": "QB",
-       "pts": null,
+       "pts": 18.72,
        "slot": "QB",
        "team": "DAL"
       },
@@ -8561,5 +8561,5 @@
    ]
   }
  ],
- "updated": "2026-12-28T01:05:34+00:00"
+ "updated": "2026-12-28T03:59:45+00:00"
 }
