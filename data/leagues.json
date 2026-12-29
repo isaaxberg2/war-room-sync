@@ -5031,7 +5031,7 @@
        "name": "Quinshon Judkins",
        "pos": "RB",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "BN",
        "team": "CLE"
       },
       {
@@ -5091,7 +5091,7 @@
        "name": "Deebo Samuel Sr.",
        "pos": "WR",
        "pts": null,
-       "slot": "BN",
+       "slot": "FLEX",
        "team": "SF"
       },
       {
@@ -5111,7 +5111,7 @@
        "name": "Pat Freiermuth",
        "pos": "TE",
        "pts": null,
-       "slot": "BN",
+       "slot": "TE",
        "team": "PIT"
       },
       {
@@ -5161,7 +5161,7 @@
        "name": "Gunnar Helm",
        "pos": "TE",
        "pts": null,
-       "slot": "TE",
+       "slot": "BN",
        "team": "TEN"
       }
      ],
@@ -8661,5 +8661,5 @@
    ]
   }
  ],
- "updated": "2026-12-29T14:56:44+00:00"
+ "updated": "2026-12-29T17:34:39+00:00"
 }
