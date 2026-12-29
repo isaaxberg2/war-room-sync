@@ -1,14 +1,14 @@
 {
- "ran": "2026-12-29T05:23:24+00:00",
+ "ran": "2026-12-29T14:56:44+00:00",
  "season": 2026,
  "cookies": true,
  "leagues": {
   "Big Bind Fantasy": "ok: 10 teams, week 16",
-  "Isaac's Fantasy Family Fun": "ok: 10 teams, week 16",
-  "26 Fantasy": "ok: 10 teams, week 16"
+  "Isaac's Fantasy Family Fun": "ok: 10 teams, week 17",
+  "26 Fantasy": "ok: 10 teams, week 17"
  },
- "players": 1071,
- "photos": "1036 saved (4 checked this run)",
+ "players": 1072,
+ "photos": "1037 saved (5 checked this run)",
  "lineups": {
   "Big Bind Fantasy": {
    "1": 10,
@@ -44,7 +44,8 @@
    "13": 10,
    "14": 10,
    "15": 10,
-   "16": 10
+   "16": 10,
+   "17": 10
   },
   "26 Fantasy": {
    "1": 10,
@@ -62,7 +63,8 @@
    "13": 10,
    "14": 10,
    "15": 10,
-   "16": 10
+   "16": 10,
+   "17": 10
   }
  },
  "history": {
@@ -81,6 +83,7 @@
   "6": 393,
   "7": 394,
   "8": 395,
-  "9": 396
+  "9": 396,
+  "17": 399
  }
 }
