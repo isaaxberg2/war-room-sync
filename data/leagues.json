@@ -772,10 +772,10 @@
     },
     {
      "away": 9,
-     "away_live": 105.7,
+     "away_live": 107.7,
      "away_pts": 0.0,
      "home": 1,
-     "home_live": 133.1,
+     "home_live": 136.5,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
@@ -785,7 +785,7 @@
      "away_live": 98.8,
      "away_pts": 0.0,
      "home": 2,
-     "home_live": 138.5,
+     "home_live": 142.0,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
@@ -802,10 +802,10 @@
     },
     {
      "away": 8,
-     "away_live": 76.4,
+     "away_live": 77.3,
      "away_pts": 0.0,
      "home": 4,
-     "home_live": 105.3,
+     "home_live": 107.3,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
@@ -1042,7 +1042,7 @@
        "injury": "ACTIVE",
        "name": "Jahmyr Gibbs",
        "pos": "RB",
-       "pts": null,
+       "pts": 3.4,
        "slot": "RB",
        "team": "DET"
       },
@@ -1132,7 +1132,7 @@
        "injury": "ACTIVE",
        "name": "Isaiah Likely",
        "pos": "TE",
-       "pts": null,
+       "pts": 0.0,
        "slot": "TE",
        "team": "NYG"
       },
@@ -1275,7 +1275,7 @@
        "injury": "ACTIVE",
        "name": "Sam LaPorta",
        "pos": "TE",
-       "pts": null,
+       "pts": 3.5,
        "slot": "TE",
        "team": "DET"
       },
@@ -1322,7 +1322,7 @@
       {
        "espn_id": 4362238,
        "espn_proj": 0.0,
-       "injury": "OUT",
+       "injury": "ACTIVE",
        "name": "Chase Brown",
        "pos": "RB",
        "pts": 0.0,
@@ -1578,10 +1578,10 @@
       {
        "espn_id": 4374302,
        "espn_proj": 16.47,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Amon-Ra St. Brown",
        "pos": "WR",
-       "pts": null,
+       "pts": 2.0,
        "slot": "WR",
        "team": "DET"
       },
@@ -1611,7 +1611,7 @@
        "injury": "ACTIVE",
        "name": "Cam Skattebo",
        "pos": "RB",
-       "pts": null,
+       "pts": 2.1,
        "slot": "BN",
        "team": "NYG"
       },
@@ -2190,7 +2190,7 @@
        "injury": "ACTIVE",
        "name": "Jake Bates",
        "pos": "K",
-       "pts": null,
+       "pts": -1.0,
        "slot": "K",
        "team": "DET"
       },
@@ -2200,7 +2200,7 @@
        "injury": "ACTIVE",
        "name": "Jameson Williams",
        "pos": "WR",
-       "pts": null,
+       "pts": 1.9,
        "slot": "FLEX",
        "team": "DET"
       },
@@ -2293,7 +2293,7 @@
        "injury": "ACTIVE",
        "name": "Malik Nabers",
        "pos": "WR",
-       "pts": null,
+       "pts": 2.0,
        "slot": "WR",
        "team": "NYG"
       },
@@ -2373,7 +2373,7 @@
        "injury": "ACTIVE",
        "name": "Jared Goff",
        "pos": "QB",
-       "pts": null,
+       "pts": 1.0,
        "slot": "BN",
        "team": "DET"
       },
@@ -3575,7 +3575,7 @@
      "away_live": 101.96,
      "away_pts": 0.0,
      "home": 1,
-     "home_live": 94.94,
+     "home_live": 98.34,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
@@ -3592,27 +3592,27 @@
     },
     {
      "away": 12,
-     "away_live": 111.22,
+     "away_live": 113.12,
      "away_pts": 0.0,
      "home": 14,
-     "home_live": 126.9,
+     "home_live": 128.38,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
     },
     {
      "away": 13,
-     "away_live": 110.94,
+     "away_live": 122.94,
      "away_pts": 0.0,
      "home": 8,
-     "home_live": 114.04,
+     "home_live": 116.14,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
     },
     {
      "away": 2,
-     "away_live": 88.3,
+     "away_live": 87.3,
      "away_pts": 0.0,
      "home": 6,
      "home_live": 83.48,
@@ -3822,7 +3822,7 @@
        "injury": "ACTIVE",
        "name": "Jahmyr Gibbs",
        "pos": "RB",
-       "pts": null,
+       "pts": 3.4,
        "slot": "FLEX",
        "team": "DET"
       },
@@ -4085,7 +4085,7 @@
        "injury": "ACTIVE",
        "name": "Sam LaPorta",
        "pos": "TE",
-       "pts": null,
+       "pts": 3.5,
        "slot": "BN",
        "team": "DET"
       },
@@ -4112,10 +4112,10 @@
       {
        "espn_id": 4361529,
        "espn_proj": 1.98,
-       "injury": "QUESTIONABLE",
+       "injury": "OUT",
        "name": "Isiah Pacheco",
        "pos": "RB",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "DET"
       },
@@ -4165,7 +4165,7 @@
        "injury": "ACTIVE",
        "name": "Jake Bates",
        "pos": "K",
-       "pts": null,
+       "pts": -1.0,
        "slot": "K",
        "team": "DET"
       },
@@ -4604,7 +4604,7 @@
        "injury": "ACTIVE",
        "name": "Cam Skattebo",
        "pos": "RB",
-       "pts": null,
+       "pts": 2.1,
        "slot": "FLEX",
        "team": "NYG"
       },
@@ -4691,7 +4691,7 @@
       {
        "espn_id": 3055899,
        "espn_proj": 0.0,
-       "injury": "OUT",
+       "injury": "ACTIVE",
        "name": "Harrison Butker",
        "pos": "K",
        "pts": 0.0,
@@ -4827,7 +4827,7 @@
        "injury": "ACTIVE",
        "name": "Isaiah Likely",
        "pos": "TE",
-       "pts": null,
+       "pts": 0.0,
        "slot": "TE",
        "team": "NYG"
       },
@@ -5087,7 +5087,7 @@
       {
        "espn_id": 3116389,
        "espn_proj": 15.97,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Samaje Perine",
        "pos": "RB",
        "pts": 31.6,
@@ -5163,7 +5163,7 @@
        "injury": "ACTIVE",
        "name": "Malik Nabers",
        "pos": "WR",
-       "pts": null,
+       "pts": 2.0,
        "slot": "BN",
        "team": "NYG"
       },
@@ -5173,7 +5173,7 @@
        "injury": "ACTIVE",
        "name": "Jameson Williams",
        "pos": "WR",
-       "pts": null,
+       "pts": 1.9,
        "slot": "WR",
        "team": "DET"
       },
@@ -5313,17 +5313,17 @@
       {
        "espn_id": 4374302,
        "espn_proj": 15.36,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Amon-Ra St. Brown",
        "pos": "WR",
-       "pts": null,
+       "pts": 2.0,
        "slot": "FLEX",
        "team": "DET"
       },
       {
        "espn_id": 4362238,
        "espn_proj": 0.0,
-       "injury": "OUT",
+       "injury": "ACTIVE",
        "name": "Chase Brown",
        "pos": "RB",
        "pts": 0.0,
@@ -5436,7 +5436,7 @@
        "injury": "NORMAL",
        "name": "Lions D/ST",
        "pos": "DST",
-       "pts": null,
+       "pts": 10.0,
        "slot": "DST",
        "team": "DET"
       },
@@ -5579,7 +5579,7 @@
        "injury": "ACTIVE",
        "name": "Jared Goff",
        "pos": "QB",
-       "pts": null,
+       "pts": 1.48,
        "slot": "QB",
        "team": "DET"
       },
@@ -6452,10 +6452,10 @@
     },
     {
      "away": 6,
-     "away_live": 86.14,
+     "away_live": 89.54,
      "away_pts": 0.0,
      "home": 5,
-     "home_live": 123.3,
+     "home_live": 125.4,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
@@ -6465,27 +6465,27 @@
      "away_live": 149.98,
      "away_pts": 0.0,
      "home": 3,
-     "home_live": 108.9,
+     "home_live": 110.9,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
     },
     {
      "away": 9,
-     "away_live": 96.48,
+     "away_live": 106.48,
      "away_pts": 0.0,
      "home": 2,
-     "home_live": 59.1,
+     "home_live": 64.6,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
     },
     {
      "away": 4,
-     "away_live": 105.4,
+     "away_live": 106.88,
      "away_pts": 0.0,
      "home": 8,
-     "home_live": 120.94,
+     "home_live": 121.84,
      "home_pts": 0.0,
      "week": 16,
      "winner": "UNDECIDED"
@@ -6882,10 +6882,10 @@
       {
        "espn_id": 4374302,
        "espn_proj": 15.36,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Amon-Ra St. Brown",
        "pos": "WR",
-       "pts": null,
+       "pts": 2.0,
        "slot": "WR",
        "team": "DET"
       },
@@ -6925,7 +6925,7 @@
        "injury": "ACTIVE",
        "name": "Sam LaPorta",
        "pos": "TE",
-       "pts": null,
+       "pts": 3.5,
        "slot": "TE",
        "team": "DET"
       },
@@ -7012,7 +7012,7 @@
       {
        "espn_id": 3055899,
        "espn_proj": 0.0,
-       "injury": "OUT",
+       "injury": "ACTIVE",
        "name": "Harrison Butker",
        "pos": "K",
        "pts": 0.0,
@@ -7188,7 +7188,7 @@
        "injury": "ACTIVE",
        "name": "Malik Nabers",
        "pos": "WR",
-       "pts": null,
+       "pts": 2.0,
        "slot": "WR",
        "team": "NYG"
       },
@@ -7351,7 +7351,7 @@
        "injury": "ACTIVE",
        "name": "Jared Goff",
        "pos": "QB",
-       "pts": null,
+       "pts": 1.48,
        "slot": "QB",
        "team": "DET"
       },
@@ -7398,10 +7398,10 @@
       {
        "espn_id": 5082424,
        "espn_proj": 0.0,
-       "injury": "ACTIVE",
+       "injury": "OUT",
        "name": "Dominic Zvada",
        "pos": "K",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "NYG"
       },
@@ -7504,14 +7504,14 @@
        "injury": "ACTIVE",
        "name": "Isaiah Likely",
        "pos": "TE",
-       "pts": null,
+       "pts": 0.0,
        "slot": "TE",
        "team": "NYG"
       },
       {
        "espn_id": 4362238,
        "espn_proj": 0.0,
-       "injury": "OUT",
+       "injury": "ACTIVE",
        "name": "Chase Brown",
        "pos": "RB",
        "pts": 0.0,
@@ -7584,7 +7584,7 @@
        "injury": "ACTIVE",
        "name": "Cam Skattebo",
        "pos": "RB",
-       "pts": null,
+       "pts": 2.1,
        "slot": "FLEX",
        "team": "NYG"
       },
@@ -7601,7 +7601,7 @@
       {
        "espn_id": 3116389,
        "espn_proj": 15.97,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Samaje Perine",
        "pos": "RB",
        "pts": 31.6,
@@ -7707,7 +7707,7 @@
        "injury": "ACTIVE",
        "name": "Jahmyr Gibbs",
        "pos": "RB",
-       "pts": null,
+       "pts": 3.4,
        "slot": "RB",
        "team": "DET"
       },
@@ -8043,7 +8043,7 @@
        "injury": "ACTIVE",
        "name": "Jameson Williams",
        "pos": "WR",
-       "pts": null,
+       "pts": 1.9,
        "slot": "FLEX",
        "team": "DET"
       },
@@ -8123,7 +8123,7 @@
        "injury": "ACTIVE",
        "name": "Jake Bates",
        "pos": "K",
-       "pts": null,
+       "pts": -1.0,
        "slot": "K",
        "team": "DET"
       },
@@ -8246,7 +8246,7 @@
        "injury": "NORMAL",
        "name": "Lions D/ST",
        "pos": "DST",
-       "pts": null,
+       "pts": 10.0,
        "slot": "DST",
        "team": "DET"
       },
@@ -8509,7 +8509,7 @@
        "injury": "ACTIVE",
        "name": "Malachi Fields",
        "pos": "WR",
-       "pts": null,
+       "pts": 0.0,
        "slot": "BN",
        "team": "NYG"
       },
@@ -8561,5 +8561,5 @@
    ]
   }
  ],
- "updated": "2026-12-28T16:44:47+00:00"
+ "updated": "2026-12-29T01:49:01+00:00"
 }
