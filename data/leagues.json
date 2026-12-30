@@ -1039,7 +1039,7 @@
       {
        "espn_id": 4429795,
        "espn_proj": 29.13,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Jahmyr Gibbs",
        "pos": "RB",
        "pts": 24.4,
@@ -1405,7 +1405,7 @@
       {
        "espn_id": 4430807,
        "espn_proj": 0.0,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Bijan Robinson",
        "pos": "RB",
        "pts": 0.0,
@@ -1425,7 +1425,7 @@
       {
        "espn_id": 4361307,
        "espn_proj": 15.46,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Trey McBride",
        "pos": "TE",
        "pts": 4.2,
@@ -1505,7 +1505,7 @@
       {
        "espn_id": 17372,
        "espn_proj": 9.77,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Chris Boswell",
        "pos": "K",
        "pts": -1.0,
@@ -2117,7 +2117,7 @@
       {
        "espn_id": 4569173,
        "espn_proj": 18.18,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Rhamondre Stevenson",
        "pos": "RB",
        "pts": 8.4,
@@ -2127,7 +2127,7 @@
       {
        "espn_id": 4360248,
        "espn_proj": 9.59,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Kyle Pitts Sr.",
        "pos": "TE",
        "pts": 6.6,
@@ -2247,7 +2247,7 @@
       {
        "espn_id": 4241478,
        "espn_proj": 16.41,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "DeVonta Smith",
        "pos": "WR",
        "pts": 7.4,
@@ -2656,7 +2656,7 @@
       {
        "espn_id": 4711533,
        "espn_proj": 14.53,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Ollie Gordon II",
        "pos": "RB",
        "pts": 15.8,
@@ -3869,7 +3869,7 @@
       {
        "espn_id": 4429795,
        "espn_proj": 24.54,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Jahmyr Gibbs",
        "pos": "RB",
        "pts": null,
@@ -3883,7 +3883,7 @@
        "name": "Kenneth Walker III",
        "pos": "RB",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "RB",
        "team": "KC"
       },
       {
@@ -3893,17 +3893,17 @@
        "name": "Drake London",
        "pos": "WR",
        "pts": null,
-       "slot": "IR",
+       "slot": "WR",
        "team": "ATL"
       },
       {
        "espn_id": 4241478,
        "espn_proj": 14.48,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "DeVonta Smith",
        "pos": "WR",
        "pts": null,
-       "slot": "BN",
+       "slot": "FLEX",
        "team": "PHI"
       },
       {
@@ -3913,7 +3913,7 @@
        "name": "Tee Higgins",
        "pos": "WR",
        "pts": null,
-       "slot": "WR",
+       "slot": "BN",
        "team": "CIN"
       },
       {
@@ -3923,7 +3923,7 @@
        "name": "Mike Evans",
        "pos": "WR",
        "pts": null,
-       "slot": "IR",
+       "slot": "BN",
        "team": "SF"
       },
       {
@@ -3983,7 +3983,7 @@
        "name": "Jonah Coleman",
        "pos": "RB",
        "pts": null,
-       "slot": "RB",
+       "slot": "BN",
        "team": "DEN"
       },
       {
@@ -4017,34 +4017,14 @@
        "team": "DEN"
       },
       {
-       "espn_id": -16027,
-       "espn_proj": 4.94,
+       "espn_id": -16002,
+       "espn_proj": 7.47,
        "injury": "NORMAL",
-       "name": "Buccaneers D/ST",
+       "name": "Bills D/ST",
        "pos": "DST",
        "pts": null,
        "slot": "DST",
-       "team": "TB"
-      },
-      {
-       "espn_id": 4431353,
-       "espn_proj": 8.42,
-       "injury": "ACTIVE",
-       "name": "Xavier Restrepo",
-       "pos": "WR",
-       "pts": null,
-       "slot": "BN",
-       "team": "TEN"
-      },
-      {
-       "espn_id": 4431466,
-       "espn_proj": 2.18,
-       "injury": "ACTIVE",
-       "name": "Jordan Watkins",
-       "pos": "WR",
-       "pts": null,
-       "slot": "BN",
-       "team": "SF"
+       "team": "BUF"
       }
      ],
      "streak": "L1",
@@ -4112,7 +4092,7 @@
       {
        "espn_id": 4569173,
        "espn_proj": 15.67,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Rhamondre Stevenson",
        "pos": "RB",
        "pts": null,
@@ -4162,7 +4142,7 @@
       {
        "espn_id": 4361529,
        "espn_proj": 1.64,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Isiah Pacheco",
        "pos": "RB",
        "pts": null,
@@ -4172,7 +4152,7 @@
       {
        "espn_id": 4360689,
        "espn_proj": 0.0,
-       "injury": "OUT",
+       "injury": "INJURY_RESERVE",
        "name": "Tyler Shough",
        "pos": "QB",
        "pts": null,
@@ -4255,7 +4235,7 @@
       {
        "espn_id": 4430807,
        "espn_proj": 18.15,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Bijan Robinson",
        "pos": "RB",
        "pts": null,
@@ -4335,7 +4315,7 @@
       {
        "espn_id": 17372,
        "espn_proj": 9.21,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Chris Boswell",
        "pos": "K",
        "pts": null,
@@ -4828,7 +4808,7 @@
        "name": "Travis Etienne Jr.",
        "pos": "RB",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "BN",
        "team": "NO"
       },
       {
@@ -4874,11 +4854,11 @@
       {
        "espn_id": 4711533,
        "espn_proj": 13.15,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Ollie Gordon II",
        "pos": "RB",
        "pts": null,
-       "slot": "RB",
+       "slot": "BN",
        "team": "MIA"
       },
       {
@@ -4888,7 +4868,7 @@
        "name": "Caleb Williams",
        "pos": "QB",
        "pts": null,
-       "slot": "BN",
+       "slot": "QB",
        "team": "CHI"
       },
       {
@@ -4928,7 +4908,7 @@
        "name": "Fernando Mendoza",
        "pos": "QB",
        "pts": null,
-       "slot": "QB",
+       "slot": "BN",
        "team": "LV"
       },
       {
@@ -4958,7 +4938,7 @@
        "name": "Justice Hill",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
+       "slot": "RB",
        "team": "BAL"
       },
       {
@@ -4968,7 +4948,7 @@
        "name": "Konata Mumpfield",
        "pos": "WR",
        "pts": null,
-       "slot": "BN",
+       "slot": "FLEX",
        "team": "LA"
       }
      ],
@@ -5137,7 +5117,7 @@
       {
        "espn_id": 3116389,
        "espn_proj": 8.72,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Samaje Perine",
        "pos": "RB",
        "pts": null,
@@ -5157,7 +5137,7 @@
       {
        "espn_id": 4569682,
        "espn_proj": 10.53,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Audric Estime",
        "pos": "RB",
        "pts": null,
@@ -5200,7 +5180,7 @@
       {
        "espn_id": 4361307,
        "espn_proj": 14.69,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Trey McBride",
        "pos": "TE",
        "pts": null,
@@ -6909,7 +6889,7 @@
       {
        "espn_id": 4360248,
        "espn_proj": 8.02,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Kyle Pitts Sr.",
        "pos": "TE",
        "pts": null,
@@ -7165,7 +7145,7 @@
       {
        "espn_id": 4361307,
        "espn_proj": 14.69,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Trey McBride",
        "pos": "TE",
        "pts": null,
@@ -7245,7 +7225,7 @@
       {
        "espn_id": 4711533,
        "espn_proj": 13.15,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Ollie Gordon II",
        "pos": "RB",
        "pts": null,
@@ -7305,7 +7285,7 @@
       {
        "espn_id": 17372,
        "espn_proj": 9.21,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Chris Boswell",
        "pos": "K",
        "pts": null,
@@ -7348,7 +7328,7 @@
       {
        "espn_id": 4430807,
        "espn_proj": 18.15,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Bijan Robinson",
        "pos": "RB",
        "pts": null,
@@ -7701,7 +7681,7 @@
       {
        "espn_id": 3116389,
        "espn_proj": 8.72,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Samaje Perine",
        "pos": "RB",
        "pts": null,
@@ -7804,7 +7784,7 @@
       {
        "espn_id": 4429795,
        "espn_proj": 24.54,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Jahmyr Gibbs",
        "pos": "RB",
        "pts": null,
@@ -7951,7 +7931,7 @@
        "name": "Kenneth Walker III",
        "pos": "RB",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "RB",
        "team": "KC"
       },
       {
@@ -7997,11 +7977,11 @@
       {
        "espn_id": 4569173,
        "espn_proj": 15.67,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Rhamondre Stevenson",
        "pos": "RB",
        "pts": null,
-       "slot": "RB",
+       "slot": "FLEX",
        "team": "NE"
       },
       {
@@ -8011,7 +7991,7 @@
        "name": "Trevor Lawrence",
        "pos": "QB",
        "pts": null,
-       "slot": "QB",
+       "slot": "BN",
        "team": "JAX"
       },
       {
@@ -8081,7 +8061,7 @@
        "name": "Fernando Mendoza",
        "pos": "QB",
        "pts": null,
-       "slot": "BN",
+       "slot": "QB",
        "team": "LV"
       },
       {
@@ -8124,7 +8104,7 @@
        "name": "Saquon Barkley",
        "pos": "RB",
        "pts": null,
-       "slot": "BN",
+       "slot": "IR",
        "team": "PHI"
       },
       {
@@ -8134,7 +8114,7 @@
        "name": "Tyler Warren",
        "pos": "TE",
        "pts": null,
-       "slot": "BN",
+       "slot": "TE",
        "team": "IND"
       },
       {
@@ -8254,7 +8234,7 @@
        "name": "Cade Otton",
        "pos": "TE",
        "pts": null,
-       "slot": "TE",
+       "slot": "BN",
        "team": "TB"
       },
       {
@@ -8496,7 +8476,7 @@
       {
        "espn_id": 4241478,
        "espn_proj": 14.48,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "DeVonta Smith",
        "pos": "WR",
        "pts": null,
@@ -8661,5 +8641,5 @@
    ]
   }
  ],
- "updated": "2026-12-30T14:14:07+00:00"
+ "updated": "2026-12-30T23:35:13+00:00"
 }
