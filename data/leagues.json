@@ -1708,7 +1708,7 @@
       {
        "espn_id": 4429086,
        "espn_proj": 0.0,
-       "injury": "QUESTIONABLE",
+       "injury": "INJURY_RESERVE",
        "name": "Michael Mayer",
        "pos": "TE",
        "pts": 0.0,
@@ -3898,7 +3898,7 @@
       },
       {
        "espn_id": 4241478,
-       "espn_proj": 14.99,
+       "espn_proj": 14.48,
        "injury": "ACTIVE",
        "name": "DeVonta Smith",
        "pos": "WR",
@@ -3908,7 +3908,7 @@
       },
       {
        "espn_id": 4239993,
-       "espn_proj": 14.27,
+       "espn_proj": 14.26,
        "injury": "ACTIVE",
        "name": "Tee Higgins",
        "pos": "WR",
@@ -4028,7 +4028,7 @@
       },
       {
        "espn_id": 4431353,
-       "espn_proj": 8.4,
+       "espn_proj": 8.42,
        "injury": "ACTIVE",
        "name": "Xavier Restrepo",
        "pos": "WR",
@@ -4151,7 +4151,7 @@
       },
       {
        "espn_id": 4688813,
-       "espn_proj": 7.62,
+       "espn_proj": 7.63,
        "injury": "ACTIVE",
        "name": "Josh Downs",
        "pos": "WR",
@@ -4304,7 +4304,7 @@
       },
       {
        "espn_id": 3915511,
-       "espn_proj": 20.49,
+       "espn_proj": 20.48,
        "injury": "ACTIVE",
        "name": "Joe Burrow",
        "pos": "QB",
@@ -4374,7 +4374,7 @@
       },
       {
        "espn_id": 4883647,
-       "espn_proj": 6.89,
+       "espn_proj": 6.91,
        "injury": "ACTIVE",
        "name": "Elic Ayomanor",
        "pos": "WR",
@@ -4447,7 +4447,7 @@
       },
       {
        "espn_id": 4432665,
-       "espn_proj": 16.75,
+       "espn_proj": 17.46,
        "injury": "ACTIVE",
        "name": "Brock Bowers",
        "pos": "TE",
@@ -4497,7 +4497,7 @@
       },
       {
        "espn_id": 15847,
-       "espn_proj": 13.87,
+       "espn_proj": 13.88,
        "injury": "ACTIVE",
        "name": "Travis Kelce",
        "pos": "TE",
@@ -4670,7 +4670,7 @@
       },
       {
        "espn_id": 4871023,
-       "espn_proj": 15.26,
+       "espn_proj": 14.71,
        "injury": "QUESTIONABLE",
        "name": "Carnell Tate",
        "pos": "WR",
@@ -4720,7 +4720,7 @@
       },
       {
        "espn_id": -16034,
-       "espn_proj": 4.86,
+       "espn_proj": 4.89,
        "injury": "NORMAL",
        "name": "Texans D/ST",
        "pos": "DST",
@@ -4770,7 +4770,7 @@
       },
       {
        "espn_id": -16030,
-       "espn_proj": 7.38,
+       "espn_proj": 7.35,
        "injury": "NORMAL",
        "name": "Jaguars D/ST",
        "pos": "DST",
@@ -4803,7 +4803,7 @@
       },
       {
        "espn_id": 4890973,
-       "espn_proj": 19.39,
+       "espn_proj": 19.44,
        "injury": "ACTIVE",
        "name": "Ashton Jeanty",
        "pos": "RB",
@@ -5076,7 +5076,7 @@
       },
       {
        "espn_id": 3139477,
-       "espn_proj": 16.82,
+       "espn_proj": 16.83,
        "injury": "ACTIVE",
        "name": "Patrick Mahomes",
        "pos": "QB",
@@ -5096,7 +5096,7 @@
       },
       {
        "espn_id": 4428718,
-       "espn_proj": 7.9,
+       "espn_proj": 8.51,
        "injury": "ACTIVE",
        "name": "Tre Tucker",
        "pos": "WR",
@@ -5156,7 +5156,7 @@
       },
       {
        "espn_id": 4686728,
-       "espn_proj": 6.3,
+       "espn_proj": 6.31,
        "injury": "ACTIVE",
        "name": "Gunnar Helm",
        "pos": "TE",
@@ -5239,7 +5239,7 @@
       },
       {
        "espn_id": 4426348,
-       "espn_proj": 13.14,
+       "espn_proj": 13.15,
        "injury": "ACTIVE",
        "name": "Jayden Daniels",
        "pos": "QB",
@@ -5249,7 +5249,7 @@
       },
       {
        "espn_id": 3916148,
-       "espn_proj": 16.05,
+       "espn_proj": 16.06,
        "injury": "ACTIVE",
        "name": "Tony Pollard",
        "pos": "RB",
@@ -5407,7 +5407,7 @@
        "name": "Rome Odunze",
        "pos": "WR",
        "pts": null,
-       "slot": "WR",
+       "slot": "FLEX",
        "team": "CHI"
       },
       {
@@ -5437,7 +5437,7 @@
        "name": "Denzel Boston",
        "pos": "WR",
        "pts": null,
-       "slot": "BN",
+       "slot": "WR",
        "team": "CLE"
       },
       {
@@ -5447,7 +5447,7 @@
        "name": "Keenan Allen",
        "pos": "WR",
        "pts": null,
-       "slot": "FLEX",
+       "slot": "BN",
        "team": "SF"
       },
       {
@@ -6808,7 +6808,7 @@
       },
       {
        "espn_id": 3915511,
-       "espn_proj": 20.49,
+       "espn_proj": 20.48,
        "injury": "ACTIVE",
        "name": "Joe Burrow",
        "pos": "QB",
@@ -6888,7 +6888,7 @@
       },
       {
        "espn_id": 4428718,
-       "espn_proj": 7.9,
+       "espn_proj": 8.51,
        "injury": "ACTIVE",
        "name": "Tre Tucker",
        "pos": "WR",
@@ -6918,7 +6918,7 @@
       },
       {
        "espn_id": -16030,
-       "espn_proj": 7.38,
+       "espn_proj": 7.35,
        "injury": "NORMAL",
        "name": "Jaguars D/ST",
        "pos": "DST",
@@ -6948,7 +6948,7 @@
       },
       {
        "espn_id": 15847,
-       "espn_proj": 13.87,
+       "espn_proj": 13.88,
        "injury": "ACTIVE",
        "name": "Travis Kelce",
        "pos": "TE",
@@ -7001,7 +7001,7 @@
       },
       {
        "espn_id": 4426348,
-       "espn_proj": 13.14,
+       "espn_proj": 13.15,
        "injury": "ACTIVE",
        "name": "Jayden Daniels",
        "pos": "QB",
@@ -7061,7 +7061,7 @@
       },
       {
        "espn_id": -16034,
-       "espn_proj": 4.86,
+       "espn_proj": 4.89,
        "injury": "NORMAL",
        "name": "Texans D/ST",
        "pos": "DST",
@@ -7141,7 +7141,7 @@
       },
       {
        "espn_id": 3925357,
-       "espn_proj": 3.18,
+       "espn_proj": 3.66,
        "injury": "ACTIVE",
        "name": "Calvin Ridley",
        "pos": "WR",
@@ -7184,7 +7184,7 @@
       },
       {
        "espn_id": 4871023,
-       "espn_proj": 15.26,
+       "espn_proj": 14.71,
        "injury": "QUESTIONABLE",
        "name": "Carnell Tate",
        "pos": "WR",
@@ -7324,7 +7324,7 @@
       },
       {
        "espn_id": 4431353,
-       "espn_proj": 8.4,
+       "espn_proj": 8.42,
        "injury": "ACTIVE",
        "name": "Xavier Restrepo",
        "pos": "WR",
@@ -7873,7 +7873,7 @@
       },
       {
        "espn_id": 4883647,
-       "espn_proj": 6.89,
+       "espn_proj": 6.91,
        "injury": "ACTIVE",
        "name": "Elic Ayomanor",
        "pos": "WR",
@@ -7936,7 +7936,7 @@
       },
       {
        "espn_id": 4890973,
-       "espn_proj": 19.39,
+       "espn_proj": 19.44,
        "injury": "ACTIVE",
        "name": "Ashton Jeanty",
        "pos": "RB",
@@ -7956,7 +7956,7 @@
       },
       {
        "espn_id": 4239993,
-       "espn_proj": 14.27,
+       "espn_proj": 14.26,
        "injury": "ACTIVE",
        "name": "Tee Higgins",
        "pos": "WR",
@@ -8066,7 +8066,7 @@
       },
       {
        "espn_id": 4686728,
-       "espn_proj": 6.3,
+       "espn_proj": 6.31,
        "injury": "ACTIVE",
        "name": "Gunnar Helm",
        "pos": "TE",
@@ -8199,7 +8199,7 @@
       },
       {
        "espn_id": 3916148,
-       "espn_proj": 16.05,
+       "espn_proj": 16.06,
        "injury": "ACTIVE",
        "name": "Tony Pollard",
        "pos": "RB",
@@ -8332,7 +8332,7 @@
       },
       {
        "espn_id": 4688813,
-       "espn_proj": 7.62,
+       "espn_proj": 7.63,
        "injury": "ACTIVE",
        "name": "Josh Downs",
        "pos": "WR",
@@ -8485,7 +8485,7 @@
       },
       {
        "espn_id": 4432665,
-       "espn_proj": 16.75,
+       "espn_proj": 17.46,
        "injury": "ACTIVE",
        "name": "Brock Bowers",
        "pos": "TE",
@@ -8495,7 +8495,7 @@
       },
       {
        "espn_id": 4241478,
-       "espn_proj": 14.99,
+       "espn_proj": 14.48,
        "injury": "ACTIVE",
        "name": "DeVonta Smith",
        "pos": "WR",
@@ -8535,7 +8535,7 @@
       },
       {
        "espn_id": 3139477,
-       "espn_proj": 16.82,
+       "espn_proj": 16.83,
        "injury": "ACTIVE",
        "name": "Patrick Mahomes",
        "pos": "QB",
@@ -8625,7 +8625,7 @@
       },
       {
        "espn_id": -16024,
-       "espn_proj": 3.73,
+       "espn_proj": 3.69,
        "injury": "NORMAL",
        "name": "Chargers D/ST",
        "pos": "DST",
@@ -8661,5 +8661,5 @@
    ]
   }
  ],
- "updated": "2026-12-29T23:31:36+00:00"
+ "updated": "2026-12-30T06:12:31+00:00"
 }
