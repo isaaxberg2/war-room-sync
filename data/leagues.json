@@ -2766,7 +2766,7 @@
       {
        "espn_id": 4887558,
        "espn_proj": 14.54,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Emanuel Wilson",
        "pos": "RB",
        "pts": 18.9,
@@ -4914,7 +4914,7 @@
       {
        "espn_id": 4887558,
        "espn_proj": 9.08,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Emanuel Wilson",
        "pos": "RB",
        "pts": null,
@@ -7629,16 +7629,6 @@
        "team": "SF"
       },
       {
-       "espn_id": -16007,
-       "espn_proj": 7.22,
-       "injury": "NORMAL",
-       "name": "Broncos D/ST",
-       "pos": "DST",
-       "pts": null,
-       "slot": "BN",
-       "team": "DEN"
-      },
-      {
        "espn_id": 4429059,
        "espn_proj": 9.93,
        "injury": "ACTIVE",
@@ -7697,6 +7687,16 @@
        "pts": null,
        "slot": "BN",
        "team": "TB"
+      },
+      {
+       "espn_id": 4429160,
+       "espn_proj": 0.0,
+       "injury": "INJURY_RESERVE",
+       "name": "De'Von Achane",
+       "pos": "RB",
+       "pts": null,
+       "slot": "BN",
+       "team": "MIA"
       }
      ],
      "streak": "W1",
@@ -8067,7 +8067,7 @@
       {
        "espn_id": 4887558,
        "espn_proj": 9.08,
-       "injury": "ACTIVE",
+       "injury": "QUESTIONABLE",
        "name": "Emanuel Wilson",
        "pos": "RB",
        "pts": null,
@@ -8641,5 +8641,5 @@
    ]
   }
  ],
- "updated": "2026-12-30T23:35:13+00:00"
+ "updated": "2026-12-31T06:11:27+00:00"
 }
