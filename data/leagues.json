@@ -1425,7 +1425,7 @@
       {
        "espn_id": 4361307,
        "espn_proj": 15.46,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Trey McBride",
        "pos": "TE",
        "pts": 4.2,
@@ -1801,7 +1801,7 @@
       {
        "espn_id": 16737,
        "espn_proj": 0.0,
-       "injury": "QUESTIONABLE",
+       "injury": "OUT",
        "name": "Mike Evans",
        "pos": "WR",
        "pts": 0.0,
@@ -1821,7 +1821,7 @@
       {
        "espn_id": 4426385,
        "espn_proj": 0.0,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Zach Charbonnet",
        "pos": "RB",
        "pts": 0.0,
@@ -2247,7 +2247,7 @@
       {
        "espn_id": 4241478,
        "espn_proj": 16.41,
-       "injury": "QUESTIONABLE",
+       "injury": "OUT",
        "name": "DeVonta Smith",
        "pos": "WR",
        "pts": 7.4,
@@ -2443,7 +2443,7 @@
       {
        "espn_id": 3117251,
        "espn_proj": 20.71,
-       "injury": "DOUBTFUL",
+       "injury": "OUT",
        "name": "Christian McCaffrey",
        "pos": "RB",
        "pts": 9.7,
@@ -2666,7 +2666,7 @@
       {
        "espn_id": 3126486,
        "espn_proj": 0.0,
-       "injury": "QUESTIONABLE",
+       "injury": "OUT",
        "name": "Deebo Samuel Sr.",
        "pos": "WR",
        "pts": 0.0,
@@ -3898,8 +3898,8 @@
       },
       {
        "espn_id": 4241478,
-       "espn_proj": 14.48,
-       "injury": "QUESTIONABLE",
+       "espn_proj": 0.0,
+       "injury": "OUT",
        "name": "DeVonta Smith",
        "pos": "WR",
        "pts": null,
@@ -3918,8 +3918,8 @@
       },
       {
        "espn_id": 16737,
-       "espn_proj": 13.24,
-       "injury": "QUESTIONABLE",
+       "espn_proj": 0.0,
+       "injury": "OUT",
        "name": "Mike Evans",
        "pos": "WR",
        "pts": null,
@@ -3958,7 +3958,7 @@
       },
       {
        "espn_id": 3915416,
-       "espn_proj": 14.43,
+       "espn_proj": 0.0,
        "injury": "OUT",
        "name": "DJ Moore",
        "pos": "WR",
@@ -3998,7 +3998,7 @@
       },
       {
        "espn_id": 4430871,
-       "espn_proj": 16.99,
+       "espn_proj": 17.01,
        "injury": "ACTIVE",
        "name": "Sean Tucker",
        "pos": "RB",
@@ -4042,7 +4042,7 @@
       {
        "espn_id": 3117251,
        "espn_proj": 0.0,
-       "injury": "DOUBTFUL",
+       "injury": "OUT",
        "name": "Christian McCaffrey",
        "pos": "RB",
        "pts": null,
@@ -4181,7 +4181,7 @@
       },
       {
        "espn_id": -16013,
-       "espn_proj": 7.1,
+       "espn_proj": 7.07,
        "injury": "NORMAL",
        "name": "Raiders D/ST",
        "pos": "DST",
@@ -4364,7 +4364,7 @@
       },
       {
        "espn_id": 4429013,
-       "espn_proj": 5.37,
+       "espn_proj": 8.73,
        "injury": "ACTIVE",
        "name": "Tank Bigsby",
        "pos": "RB",
@@ -4427,7 +4427,7 @@
       },
       {
        "espn_id": 4432665,
-       "espn_proj": 17.46,
+       "espn_proj": 18.13,
        "injury": "ACTIVE",
        "name": "Brock Bowers",
        "pos": "TE",
@@ -4517,7 +4517,7 @@
       },
       {
        "espn_id": 4685720,
-       "espn_proj": 15.75,
+       "espn_proj": 15.71,
        "injury": "ACTIVE",
        "name": "Bryce Young",
        "pos": "QB",
@@ -4557,7 +4557,7 @@
       },
       {
        "espn_id": -16012,
-       "espn_proj": 8.42,
+       "espn_proj": 8.43,
        "injury": "NORMAL",
        "name": "Chiefs D/ST",
        "pos": "DST",
@@ -4620,7 +4620,7 @@
       },
       {
        "espn_id": 4567750,
-       "espn_proj": 10.03,
+       "espn_proj": 10.07,
        "injury": "ACTIVE",
        "name": "Emeka Egbuka",
        "pos": "WR",
@@ -4670,7 +4670,7 @@
       },
       {
        "espn_id": 2577417,
-       "espn_proj": 21.21,
+       "espn_proj": 21.2,
        "injury": "ACTIVE",
        "name": "Dak Prescott",
        "pos": "QB",
@@ -4690,7 +4690,7 @@
       },
       {
        "espn_id": 4385690,
-       "espn_proj": 8.99,
+       "espn_proj": 9.3,
        "injury": "QUESTIONABLE",
        "name": "Dalton Kincaid",
        "pos": "TE",
@@ -4700,7 +4700,7 @@
       },
       {
        "espn_id": -16034,
-       "espn_proj": 4.89,
+       "espn_proj": 4.9,
        "injury": "NORMAL",
        "name": "Texans D/ST",
        "pos": "DST",
@@ -4783,7 +4783,7 @@
       },
       {
        "espn_id": 4890973,
-       "espn_proj": 19.44,
+       "espn_proj": 22.27,
        "injury": "ACTIVE",
        "name": "Ashton Jeanty",
        "pos": "RB",
@@ -4803,7 +4803,7 @@
       },
       {
        "espn_id": 4239996,
-       "espn_proj": 13.06,
+       "espn_proj": 13.05,
        "injury": "ACTIVE",
        "name": "Travis Etienne Jr.",
        "pos": "RB",
@@ -4843,7 +4843,7 @@
       },
       {
        "espn_id": 4361050,
-       "espn_proj": 15.79,
+       "espn_proj": 15.78,
        "injury": "ACTIVE",
        "name": "Isaiah Likely",
        "pos": "TE",
@@ -4873,7 +4873,7 @@
       },
       {
        "espn_id": -16026,
-       "espn_proj": 6.12,
+       "espn_proj": 6.08,
        "injury": "NORMAL",
        "name": "Seahawks D/ST",
        "pos": "DST",
@@ -4903,7 +4903,7 @@
       },
       {
        "espn_id": 4837248,
-       "espn_proj": 19.25,
+       "espn_proj": 19.33,
        "injury": "ACTIVE",
        "name": "Fernando Mendoza",
        "pos": "QB",
@@ -4933,7 +4933,7 @@
       },
       {
        "espn_id": 4710855,
-       "espn_proj": 11.33,
+       "espn_proj": 11.32,
        "injury": "ACTIVE",
        "name": "Konata Mumpfield",
        "pos": "WR",
@@ -4943,7 +4943,7 @@
       },
       {
        "espn_id": 4696044,
-       "espn_proj": 15.98,
+       "espn_proj": 16.53,
        "injury": "ACTIVE",
        "name": "Kaelon Black",
        "pos": "RB",
@@ -4976,7 +4976,7 @@
       },
       {
        "espn_id": 4379399,
-       "espn_proj": 17.07,
+       "espn_proj": 17.15,
        "injury": "ACTIVE",
        "name": "James Cook III",
        "pos": "RB",
@@ -4986,7 +4986,7 @@
       },
       {
        "espn_id": 4361370,
-       "espn_proj": 14.72,
+       "espn_proj": 14.71,
        "injury": "ACTIVE",
        "name": "Chris Olave",
        "pos": "WR",
@@ -4996,7 +4996,7 @@
       },
       {
        "espn_id": 4569618,
-       "espn_proj": 14.02,
+       "espn_proj": 14.03,
        "injury": "ACTIVE",
        "name": "Garrett Wilson",
        "pos": "WR",
@@ -5046,7 +5046,7 @@
       },
       {
        "espn_id": 4361741,
-       "espn_proj": 22.17,
+       "espn_proj": 22.19,
        "injury": "ACTIVE",
        "name": "Brock Purdy",
        "pos": "QB",
@@ -5066,8 +5066,8 @@
       },
       {
        "espn_id": 3126486,
-       "espn_proj": 13.8,
-       "injury": "QUESTIONABLE",
+       "espn_proj": 0.0,
+       "injury": "OUT",
        "name": "Deebo Samuel Sr.",
        "pos": "WR",
        "pts": null,
@@ -5076,7 +5076,7 @@
       },
       {
        "espn_id": 4428718,
-       "espn_proj": 8.51,
+       "espn_proj": 8.52,
        "injury": "ACTIVE",
        "name": "Tre Tucker",
        "pos": "WR",
@@ -5096,7 +5096,7 @@
       },
       {
        "espn_id": -16016,
-       "espn_proj": 4.97,
+       "espn_proj": 4.95,
        "injury": "NORMAL",
        "name": "Vikings D/ST",
        "pos": "DST",
@@ -5180,7 +5180,7 @@
       {
        "espn_id": 4361307,
        "espn_proj": 14.69,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Trey McBride",
        "pos": "TE",
        "pts": null,
@@ -5189,7 +5189,7 @@
       },
       {
        "espn_id": 4595348,
-       "espn_proj": 15.92,
+       "espn_proj": 15.91,
        "injury": "ACTIVE",
        "name": "Malik Nabers",
        "pos": "WR",
@@ -5239,7 +5239,7 @@
       },
       {
        "espn_id": 2976212,
-       "espn_proj": 9.32,
+       "espn_proj": 9.33,
        "injury": "QUESTIONABLE",
        "name": "Stefon Diggs",
        "pos": "WR",
@@ -5250,7 +5250,7 @@
       {
        "espn_id": 4426385,
        "espn_proj": 16.26,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Zach Charbonnet",
        "pos": "RB",
        "pts": null,
@@ -5299,7 +5299,7 @@
       },
       {
        "espn_id": 5083754,
-       "espn_proj": 10.58,
+       "espn_proj": 10.57,
        "injury": "ACTIVE",
        "name": "Ryan Flournoy",
        "pos": "WR",
@@ -5362,7 +5362,7 @@
       },
       {
        "espn_id": 3918298,
-       "espn_proj": 23.36,
+       "espn_proj": 23.35,
        "injury": "ACTIVE",
        "name": "Josh Allen",
        "pos": "QB",
@@ -5372,7 +5372,7 @@
       },
       {
        "espn_id": 4685472,
-       "espn_proj": 14.95,
+       "espn_proj": 14.99,
        "injury": "ACTIVE",
        "name": "Tetairoa McMillan",
        "pos": "WR",
@@ -5422,7 +5422,7 @@
       },
       {
        "espn_id": 15818,
-       "espn_proj": 8.62,
+       "espn_proj": 14.73,
        "injury": "ACTIVE",
        "name": "Keenan Allen",
        "pos": "WR",
@@ -5442,7 +5442,7 @@
       },
       {
        "espn_id": 12483,
-       "espn_proj": 11.77,
+       "espn_proj": 11.83,
        "injury": "ACTIVE",
        "name": "Matthew Stafford",
        "pos": "QB",
@@ -5452,7 +5452,7 @@
       },
       {
        "espn_id": 3116165,
-       "espn_proj": 7.37,
+       "espn_proj": 7.4,
        "injury": "ACTIVE",
        "name": "Chris Godwin Jr.",
        "pos": "WR",
@@ -5462,7 +5462,7 @@
       },
       {
        "espn_id": -16008,
-       "espn_proj": 4.53,
+       "espn_proj": 4.71,
        "injury": "NORMAL",
        "name": "Lions D/ST",
        "pos": "DST",
@@ -5525,7 +5525,7 @@
       },
       {
        "espn_id": 4426354,
-       "espn_proj": 19.95,
+       "espn_proj": 19.94,
        "injury": "ACTIVE",
        "name": "George Pickens",
        "pos": "WR",
@@ -5555,7 +5555,7 @@
       },
       {
        "espn_id": 3040151,
-       "espn_proj": 13.13,
+       "espn_proj": 14.1,
        "injury": "ACTIVE",
        "name": "George Kittle",
        "pos": "TE",
@@ -5575,7 +5575,7 @@
       },
       {
        "espn_id": 3121023,
-       "espn_proj": 6.62,
+       "espn_proj": 6.73,
        "injury": "ACTIVE",
        "name": "Dallas Goedert",
        "pos": "TE",
@@ -5585,7 +5585,7 @@
       },
       {
        "espn_id": 4373678,
-       "espn_proj": 13.47,
+       "espn_proj": 14.51,
        "injury": "ACTIVE",
        "name": "Khalil Shakir",
        "pos": "WR",
@@ -5595,7 +5595,7 @@
       },
       {
        "espn_id": 4695883,
-       "espn_proj": 11.33,
+       "espn_proj": 11.36,
        "injury": "ACTIVE",
        "name": "Jalen Coker",
        "pos": "WR",
@@ -6818,7 +6818,7 @@
       },
       {
        "espn_id": 4373678,
-       "espn_proj": 13.47,
+       "espn_proj": 14.51,
        "injury": "ACTIVE",
        "name": "Khalil Shakir",
        "pos": "WR",
@@ -6868,7 +6868,7 @@
       },
       {
        "espn_id": 4428718,
-       "espn_proj": 8.51,
+       "espn_proj": 8.52,
        "injury": "ACTIVE",
        "name": "Tre Tucker",
        "pos": "WR",
@@ -6908,7 +6908,7 @@
       },
       {
        "espn_id": 4430871,
-       "espn_proj": 16.99,
+       "espn_proj": 17.01,
        "injury": "ACTIVE",
        "name": "Sean Tucker",
        "pos": "RB",
@@ -7041,7 +7041,7 @@
       },
       {
        "espn_id": -16034,
-       "espn_proj": 4.89,
+       "espn_proj": 4.9,
        "injury": "NORMAL",
        "name": "Texans D/ST",
        "pos": "DST",
@@ -7081,7 +7081,7 @@
       },
       {
        "espn_id": 3116165,
-       "espn_proj": 7.37,
+       "espn_proj": 7.4,
        "injury": "ACTIVE",
        "name": "Chris Godwin Jr.",
        "pos": "WR",
@@ -7145,7 +7145,7 @@
       {
        "espn_id": 4361307,
        "espn_proj": 14.69,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Trey McBride",
        "pos": "TE",
        "pts": null,
@@ -7154,7 +7154,7 @@
       },
       {
        "espn_id": 3918298,
-       "espn_proj": 23.36,
+       "espn_proj": 23.35,
        "injury": "ACTIVE",
        "name": "Josh Allen",
        "pos": "QB",
@@ -7174,7 +7174,7 @@
       },
       {
        "espn_id": -16026,
-       "espn_proj": 6.12,
+       "espn_proj": 6.08,
        "injury": "NORMAL",
        "name": "Seahawks D/ST",
        "pos": "DST",
@@ -7184,7 +7184,7 @@
       },
       {
        "espn_id": 4366031,
-       "espn_proj": 7.82,
+       "espn_proj": 7.9,
        "injury": "QUESTIONABLE",
        "name": "Tank Dell",
        "pos": "WR",
@@ -7194,7 +7194,7 @@
       },
       {
        "espn_id": 15818,
-       "espn_proj": 8.62,
+       "espn_proj": 14.73,
        "injury": "ACTIVE",
        "name": "Keenan Allen",
        "pos": "WR",
@@ -7264,7 +7264,7 @@
       },
       {
        "espn_id": 4595348,
-       "espn_proj": 15.92,
+       "espn_proj": 15.91,
        "injury": "ACTIVE",
        "name": "Malik Nabers",
        "pos": "WR",
@@ -7357,7 +7357,7 @@
       },
       {
        "espn_id": 4567750,
-       "espn_proj": 10.03,
+       "espn_proj": 10.07,
        "injury": "ACTIVE",
        "name": "Emeka Egbuka",
        "pos": "WR",
@@ -7377,7 +7377,7 @@
       },
       {
        "espn_id": 3915416,
-       "espn_proj": 14.43,
+       "espn_proj": 0.0,
        "injury": "OUT",
        "name": "DJ Moore",
        "pos": "WR",
@@ -7407,7 +7407,7 @@
       },
       {
        "espn_id": 4385690,
-       "espn_proj": 8.99,
+       "espn_proj": 9.3,
        "injury": "QUESTIONABLE",
        "name": "Dalton Kincaid",
        "pos": "TE",
@@ -7447,7 +7447,7 @@
       },
       {
        "espn_id": 4597500,
-       "espn_proj": 5.87,
+       "espn_proj": 5.88,
        "injury": "ACTIVE",
        "name": "Adonai Mitchell",
        "pos": "WR",
@@ -7487,7 +7487,7 @@
       },
       {
        "espn_id": -16021,
-       "espn_proj": 2.46,
+       "espn_proj": 2.35,
        "injury": "NORMAL",
        "name": "Eagles D/ST",
        "pos": "DST",
@@ -7520,7 +7520,7 @@
      "roster": [
       {
        "espn_id": 4361370,
-       "espn_proj": 14.72,
+       "espn_proj": 14.71,
        "injury": "ACTIVE",
        "name": "Chris Olave",
        "pos": "WR",
@@ -7530,7 +7530,7 @@
       },
       {
        "espn_id": 4426354,
-       "espn_proj": 19.95,
+       "espn_proj": 19.94,
        "injury": "ACTIVE",
        "name": "George Pickens",
        "pos": "WR",
@@ -7560,7 +7560,7 @@
       },
       {
        "espn_id": 4695883,
-       "espn_proj": 11.33,
+       "espn_proj": 11.36,
        "injury": "ACTIVE",
        "name": "Jalen Coker",
        "pos": "WR",
@@ -7580,7 +7580,7 @@
       },
       {
        "espn_id": 4361050,
-       "espn_proj": 15.79,
+       "espn_proj": 15.78,
        "injury": "ACTIVE",
        "name": "Isaiah Likely",
        "pos": "TE",
@@ -7620,8 +7620,8 @@
       },
       {
        "espn_id": 3126486,
-       "espn_proj": 13.8,
-       "injury": "QUESTIONABLE",
+       "espn_proj": 0.0,
+       "injury": "OUT",
        "name": "Deebo Samuel Sr.",
        "pos": "WR",
        "pts": null,
@@ -7680,7 +7680,7 @@
       },
       {
        "espn_id": 5220680,
-       "espn_proj": 10.29,
+       "espn_proj": 10.33,
        "injury": "ACTIVE",
        "name": "Ted Hurst III",
        "pos": "WR",
@@ -7713,7 +7713,7 @@
      "roster": [
       {
        "espn_id": 4379399,
-       "espn_proj": 17.07,
+       "espn_proj": 17.15,
        "injury": "ACTIVE",
        "name": "James Cook III",
        "pos": "RB",
@@ -7733,7 +7733,7 @@
       },
       {
        "espn_id": 3040151,
-       "espn_proj": 13.13,
+       "espn_proj": 14.1,
        "injury": "ACTIVE",
        "name": "George Kittle",
        "pos": "TE",
@@ -7753,7 +7753,7 @@
       },
       {
        "espn_id": 4361741,
-       "espn_proj": 22.17,
+       "espn_proj": 22.19,
        "injury": "ACTIVE",
        "name": "Brock Purdy",
        "pos": "QB",
@@ -7764,7 +7764,7 @@
       {
        "espn_id": 4426385,
        "espn_proj": 16.26,
-       "injury": "QUESTIONABLE",
+       "injury": "ACTIVE",
        "name": "Zach Charbonnet",
        "pos": "RB",
        "pts": null,
@@ -7793,7 +7793,7 @@
       },
       {
        "espn_id": 5081432,
-       "espn_proj": 10.95,
+       "espn_proj": 10.97,
        "injury": "ACTIVE",
        "name": "Antonio Williams",
        "pos": "WR",
@@ -7823,7 +7823,7 @@
       },
       {
        "espn_id": -16027,
-       "espn_proj": 4.9,
+       "espn_proj": 4.79,
        "injury": "NORMAL",
        "name": "Buccaneers D/ST",
        "pos": "DST",
@@ -7833,7 +7833,7 @@
       },
       {
        "espn_id": -16012,
-       "espn_proj": 8.42,
+       "espn_proj": 8.43,
        "injury": "NORMAL",
        "name": "Chiefs D/ST",
        "pos": "DST",
@@ -7883,7 +7883,7 @@
       },
       {
        "espn_id": 4431466,
-       "espn_proj": 2.87,
+       "espn_proj": 8.59,
        "injury": "ACTIVE",
        "name": "Jordan Watkins",
        "pos": "WR",
@@ -7916,7 +7916,7 @@
       },
       {
        "espn_id": 4890973,
-       "espn_proj": 19.44,
+       "espn_proj": 22.27,
        "injury": "ACTIVE",
        "name": "Ashton Jeanty",
        "pos": "RB",
@@ -8016,7 +8016,7 @@
       },
       {
        "espn_id": -16016,
-       "espn_proj": 4.97,
+       "espn_proj": 4.95,
        "injury": "NORMAL",
        "name": "Vikings D/ST",
        "pos": "DST",
@@ -8046,7 +8046,7 @@
       },
       {
        "espn_id": 4837248,
-       "espn_proj": 19.25,
+       "espn_proj": 19.33,
        "injury": "ACTIVE",
        "name": "Fernando Mendoza",
        "pos": "QB",
@@ -8129,7 +8129,7 @@
       },
       {
        "espn_id": 12483,
-       "espn_proj": 11.77,
+       "espn_proj": 11.83,
        "injury": "ACTIVE",
        "name": "Matthew Stafford",
        "pos": "QB",
@@ -8229,7 +8229,7 @@
       },
       {
        "espn_id": 4243331,
-       "espn_proj": 6.92,
+       "espn_proj": 6.94,
        "injury": "ACTIVE",
        "name": "Cade Otton",
        "pos": "TE",
@@ -8282,8 +8282,8 @@
       },
       {
        "espn_id": 16737,
-       "espn_proj": 13.24,
-       "injury": "QUESTIONABLE",
+       "espn_proj": 0.0,
+       "injury": "OUT",
        "name": "Mike Evans",
        "pos": "WR",
        "pts": null,
@@ -8302,7 +8302,7 @@
       },
       {
        "espn_id": 2577417,
-       "espn_proj": 21.21,
+       "espn_proj": 21.2,
        "injury": "ACTIVE",
        "name": "Dak Prescott",
        "pos": "QB",
@@ -8322,7 +8322,7 @@
       },
       {
        "espn_id": -16008,
-       "espn_proj": 4.53,
+       "espn_proj": 4.71,
        "injury": "NORMAL",
        "name": "Lions D/ST",
        "pos": "DST",
@@ -8342,7 +8342,7 @@
       },
       {
        "espn_id": 4239996,
-       "espn_proj": 13.06,
+       "espn_proj": 13.05,
        "injury": "ACTIVE",
        "name": "Travis Etienne Jr.",
        "pos": "RB",
@@ -8372,7 +8372,7 @@
       },
       {
        "espn_id": 2976212,
-       "espn_proj": 9.32,
+       "espn_proj": 9.33,
        "injury": "QUESTIONABLE",
        "name": "Stefon Diggs",
        "pos": "WR",
@@ -8392,7 +8392,7 @@
       },
       {
        "espn_id": 3929645,
-       "espn_proj": 8.26,
+       "espn_proj": 8.25,
        "injury": "ACTIVE",
        "name": "Juwan Johnson",
        "pos": "TE",
@@ -8402,7 +8402,7 @@
       },
       {
        "espn_id": 4569618,
-       "espn_proj": 14.02,
+       "espn_proj": 14.03,
        "injury": "ACTIVE",
        "name": "Garrett Wilson",
        "pos": "WR",
@@ -8456,7 +8456,7 @@
       {
        "espn_id": 3117251,
        "espn_proj": 0.0,
-       "injury": "DOUBTFUL",
+       "injury": "OUT",
        "name": "Christian McCaffrey",
        "pos": "RB",
        "pts": null,
@@ -8465,7 +8465,7 @@
       },
       {
        "espn_id": 4432665,
-       "espn_proj": 17.46,
+       "espn_proj": 18.13,
        "injury": "ACTIVE",
        "name": "Brock Bowers",
        "pos": "TE",
@@ -8475,8 +8475,8 @@
       },
       {
        "espn_id": 4241478,
-       "espn_proj": 14.48,
-       "injury": "QUESTIONABLE",
+       "espn_proj": 0.0,
+       "injury": "OUT",
        "name": "DeVonta Smith",
        "pos": "WR",
        "pts": null,
@@ -8555,7 +8555,7 @@
       },
       {
        "espn_id": 4685472,
-       "espn_proj": 14.95,
+       "espn_proj": 14.99,
        "injury": "ACTIVE",
        "name": "Tetairoa McMillan",
        "pos": "WR",
@@ -8605,7 +8605,7 @@
       },
       {
        "espn_id": 4710855,
-       "espn_proj": 11.33,
+       "espn_proj": 11.32,
        "injury": "ACTIVE",
        "name": "Konata Mumpfield",
        "pos": "WR",
@@ -8625,7 +8625,7 @@
       },
       {
        "espn_id": 4696044,
-       "espn_proj": 15.98,
+       "espn_proj": 16.53,
        "injury": "ACTIVE",
        "name": "Kaelon Black",
        "pos": "RB",
@@ -8641,5 +8641,5 @@
    ]
   }
  ],
- "updated": "2027-01-01T19:46:57+00:00"
+ "updated": "2027-01-02T06:00:19+00:00"
 }
